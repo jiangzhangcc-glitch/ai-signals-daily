@@ -1,5 +1,5 @@
 {
- "date": "2026-10-18",
+ "date": "2026-10-19",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Why Russia’s Tsar Lost Control - Sarah Paine",
-   "url": "https://www.youtube.com/watch?v=GbV0Aiw7_RU"
+   "title": "Gemini 4 Argon Really Surprised Me",
+   "url": "https://www.youtube.com/watch?v=LWxX6vvHfrc"
   },
   {
    "source": "siliconvalley",
@@ -27,8 +27,8 @@
    "github": 20,
    "huggingface": 49,
    "youtube": 22,
-   "siliconvalley": 23,
-   "arxiv": 60,
+   "siliconvalley": 31,
+   "arxiv": 70,
    "hardware": 25,
    "compass": 151
   },
@@ -54,15 +54,15 @@
     7
    ],
    [
-    "Dwarkesh Clips",
-    6
-   ],
-   [
     "storytold",
     5
    ],
    [
     "black-forest-labs",
+    5
+   ],
+   [
+    "Dwarkesh Clips",
     5
    ],
    [
@@ -74,7 +74,7 @@
     5
    ]
   ],
-  "total": 350
+  "total": 368
  },
  "source": {
   "name": "Signals 4 (Signals API)",
