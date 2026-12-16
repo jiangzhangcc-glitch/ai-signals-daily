@@ -1,5 +1,5 @@
 {
- "date": "2026-11-18",
+ "date": "2026-11-19",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "America’s AI Lead Over China Is 12 Hours Not 12 Months – Paul Christiano",
-   "url": "https://www.youtube.com/watch?v=6BxzNgQGj6E"
+   "title": "Robberies in GTA 6 - jewelry thief explains | Larry Lawton and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=13Ryd1dClGI"
   },
   {
    "source": "siliconvalley",
@@ -26,11 +26,11 @@
   "by_source": {
    "github": 20,
    "huggingface": 48,
-   "youtube": 19,
+   "youtube": 20,
    "siliconvalley": 31,
-   "arxiv": 54,
+   "arxiv": 66,
    "hardware": 25,
-   "compass": 151
+   "compass": 150
   },
   "top_orgs": [
    [
@@ -62,19 +62,19 @@
     5
    ],
    [
-    "Anthropic",
-    5
-   ],
-   [
     "DeepSeek",
     5
    ],
    [
     "Kimi",
     5
+   ],
+   [
+    "Google Gemini",
+    5
    ]
   ],
-  "total": 348
+  "total": 360
  },
  "source": {
   "name": "Signals 4 (Signals API)",
