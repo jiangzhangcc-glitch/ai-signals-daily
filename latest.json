@@ -1,5 +1,5 @@
 {
- "date": "2026-09-24",
+ "date": "2026-09-25",
  "picks": [
   {
    "source": "github",
@@ -18,41 +18,41 @@
   },
   {
    "source": "siliconvalley",
-   "title": "Would We Send Our Kids to HAA?",
-   "url": "https://www.notboring.co/p/haa"
+   "title": "Weekly Dose of Optimism #212",
+   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-212"
   }
  ],
  "stats": {
   "by_source": {
    "github": 20,
-   "huggingface": 49,
-   "youtube": 25,
-   "siliconvalley": 31,
-   "arxiv": 62,
-   "arena": 45,
+   "huggingface": 50,
+   "youtube": 23,
+   "siliconvalley": 29,
+   "arxiv": 60,
+   "arena": 48,
    "hardware": 25,
    "compass": 151
   },
   "top_orgs": [
    [
     "Anthropic",
-    20
+    21
+   ],
+   [
+    "Google",
+    16
    ],
    [
     "Lex Clips",
     15
    ],
    [
-    "Google",
+    "OpenAI",
     15
    ],
    [
     "The Robot Report",
     15
-   ],
-   [
-    "OpenAI",
-    14
    ],
    [
     "AMD News",
@@ -64,18 +64,18 @@
    ],
    [
     "Dwarkesh Clips",
-    7
+    6
    ],
    [
     "DeepSeek",
     6
    ],
    [
-    "NVIDIA",
+    "Meta",
     5
    ]
   ],
-  "total": 408
+  "total": 406
  },
  "source": {
   "name": "Signals 4 (Signals API)",
