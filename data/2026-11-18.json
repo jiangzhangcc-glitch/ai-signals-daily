@@ -1,7 +1,7 @@
 [
  {
   "id": "c3200ef3dc226c14",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "top",
   "type": "app",
@@ -13,7 +13,7 @@
  },
  {
   "id": "3aa8876b4c5a6100",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "top",
   "type": "app",
@@ -25,7 +25,7 @@
  },
  {
   "id": "54b5b79f036a3e54",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "top",
   "type": "general",
@@ -37,7 +37,7 @@
  },
  {
   "id": "a08913f6e399bb42",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "top",
   "type": "general",
@@ -54,7 +54,7 @@
  },
  {
   "id": "3191f8d4ba57286c",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "top",
   "type": "general",
@@ -66,7 +66,7 @@
  },
  {
   "id": "9837b7357388f8f7",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "top",
   "type": "app",
@@ -78,7 +78,7 @@
  },
  {
   "id": "bb22f6df2b307397",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "top",
   "type": "app",
@@ -90,7 +90,7 @@
  },
  {
   "id": "60e2cbfcc2e4d598",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "top",
   "type": "app",
@@ -105,7 +105,7 @@
  },
  {
   "id": "869b28b8cd70d5b6",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "top",
   "type": "app",
@@ -117,7 +117,7 @@
  },
  {
   "id": "e0742b3fc6c4a760",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "top",
   "type": "model",
@@ -129,7 +129,7 @@
  },
  {
   "id": "cf449143ed75cb4b",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "rising",
   "type": "general",
@@ -141,7 +141,7 @@
  },
  {
   "id": "9825579ba196096e",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "rising",
   "type": "general",
@@ -161,7 +161,7 @@
  },
  {
   "id": "822028ebedd822f4",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "rising",
   "type": "general",
@@ -180,7 +180,7 @@
  },
  {
   "id": "7f77b15967d4e05d",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "rising",
   "type": "app",
@@ -196,7 +196,7 @@
  },
  {
   "id": "a1e581f297641bea",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "rising",
   "type": "app",
@@ -208,7 +208,7 @@
  },
  {
   "id": "db5260c2ce506e5e",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "rising",
   "type": "general",
@@ -223,8 +223,20 @@
   ]
  },
  {
+  "id": "7b4bfce748959a7d",
+  "timestamp": "2026-11-18T23:30:45+00:00",
+  "source": "github",
+  "kind": "rising",
+  "type": "model",
+  "signal_type": "opensource",
+  "title": "libracoder/kiri",
+  "url": "https://github.com/libracoder/kiri",
+  "summary": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
+  "org": "libracoder"
+ },
+ {
   "id": "48513546d9aa55c4",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "rising",
   "type": "model",
@@ -239,20 +251,23 @@
   ]
  },
  {
-  "id": "7b4bfce748959a7d",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "id": "33b25baf3c407925",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "rising",
-  "type": "model",
-  "signal_type": "opensource",
-  "title": "libracoder/kiri",
-  "url": "https://github.com/libracoder/kiri",
-  "summary": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
-  "org": "libracoder"
+  "type": "general",
+  "signal_type": "agent",
+  "title": "janestreet/agent_skills",
+  "url": "https://github.com/janestreet/agent_skills",
+  "summary": "Agent skills",
+  "org": "janestreet",
+  "topics": [
+   "agent"
+  ]
  },
  {
   "id": "58650649d39a1573",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "github",
   "kind": "rising",
   "type": "app",
@@ -267,29 +282,69 @@
   ]
  },
  {
-  "id": "33b25baf3c407925",
-  "timestamp": "2026-11-18T11:30:46+00:00",
-  "source": "github",
-  "kind": "rising",
-  "type": "general",
-  "signal_type": "agent",
-  "title": "janestreet/agent_skills",
-  "url": "https://github.com/janestreet/agent_skills",
-  "summary": "Agent skills",
-  "org": "janestreet",
+  "id": "d08b9de6aa22be27",
+  "timestamp": "2026-11-18T23:30:45+00:00",
+  "source": "huggingface",
+  "kind": "trendingScore",
+  "signal_type": "model",
+  "title": "higurashi-ai/Haru-4B",
+  "url": "https://huggingface.co/higurashi-ai/Haru-4B",
+  "summary": "Hugging Face 社区热门模型，关注 safetensors、音频 等方向。社区累计下载 5,314 · 点赞 667。",
+  "org": "higurashi-ai"
+ },
+ {
+  "id": "1ddf6305da65d878",
+  "timestamp": "2026-11-18T23:30:45+00:00",
+  "source": "huggingface",
+  "kind": "trendingScore",
+  "signal_type": "model",
+  "title": "Lightricks/LTX-2.5",
+  "url": "https://huggingface.co/Lightricks/LTX-2.5",
+  "summary": "Hugging Face 社区热门模型，关注 视频、文生视频、音频 等方向。社区累计下载 2,871,190 · 点赞 12,553。",
+  "org": "Lightricks",
   "topics": [
+   "model"
+  ]
+ },
+ {
+  "id": "4c2e212ab691b137",
+  "timestamp": "2026-11-18T23:30:45+00:00",
+  "source": "huggingface",
+  "kind": "trendingScore",
+  "signal_type": "model",
+  "title": "harness-hub/Qwen3.8-27B-pi-adapted",
+  "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted",
+  "summary": "Hugging Face 社区热门模型，关注 safetensors、智能体 等方向。社区累计下载 377 · 点赞 394。",
+  "org": "harness-hub",
+  "topics": [
+   "model",
    "agent"
   ]
  },
  {
+  "id": "211dd337c6aac564",
+  "timestamp": "2026-11-18T23:30:45+00:00",
+  "source": "huggingface",
+  "kind": "trendingScore",
+  "signal_type": "model",
+  "title": "thinkingmachines/Inkling-2-Small",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、图文理解、对话 等方向。社区累计下载 30,082 · 点赞 492。",
+  "org": "thinkingmachines",
+  "topics": [
+   "model",
+   "opensource"
+  ]
+ },
+ {
   "id": "cac1abe0497fd928",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "trendingScore",
   "signal_type": "model",
   "title": "MiniMaxAI/MiniMax-H3-Image",
   "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
-  "summary": "Hugging Face 社区热门模型，关注 Diffusers、safetensors、文生图 等方向。社区累计下载 759,661 · 点赞 1,561。",
+  "summary": "Hugging Face 社区热门模型，关注 Diffusers、safetensors、文生图 等方向。社区累计下载 759,661 · 点赞 1,578。",
   "org": "MiniMaxAI",
   "companies": [
    "MiniMax",
@@ -301,13 +356,13 @@
  },
  {
   "id": "c18cf315811f3c52",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "trendingScore",
   "signal_type": "model",
   "title": "Qwen/Qwen3.8-27B",
   "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、Qwen、图文理解、对话 等方向。社区累计下载 6,888,351 · 点赞 20,514。",
+  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、Qwen、图文理解、对话 等方向。社区累计下载 6,888,351 · 点赞 20,557。",
   "org": "Qwen",
   "topics": [
    "model",
@@ -315,126 +370,74 @@
   ]
  },
  {
-  "id": "d08b9de6aa22be27",
-  "timestamp": "2026-11-18T11:30:46+00:00",
-  "source": "huggingface",
-  "kind": "trendingScore",
-  "signal_type": "model",
-  "title": "higurashi-ai/Haru-4B",
-  "url": "https://huggingface.co/higurashi-ai/Haru-4B",
-  "summary": "Hugging Face 社区热门模型，关注 safetensors、音频 等方向。社区累计下载 5,314 · 点赞 571。",
-  "org": "higurashi-ai"
- },
- {
-  "id": "1ddf6305da65d878",
-  "timestamp": "2026-11-18T11:30:46+00:00",
-  "source": "huggingface",
-  "kind": "trendingScore",
-  "signal_type": "model",
-  "title": "Lightricks/LTX-2.5",
-  "url": "https://huggingface.co/Lightricks/LTX-2.5",
-  "summary": "Hugging Face 社区热门模型，关注 视频、文生视频、音频 等方向。社区累计下载 2,871,190 · 点赞 12,474。",
-  "org": "Lightricks",
-  "topics": [
-   "model"
-  ]
- },
- {
-  "id": "211dd337c6aac564",
-  "timestamp": "2026-11-18T11:30:46+00:00",
-  "source": "huggingface",
-  "kind": "trendingScore",
-  "signal_type": "model",
-  "title": "thinkingmachines/Inkling-2-Small",
-  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、图文理解、对话 等方向。社区累计下载 30,082 · 点赞 472。",
-  "org": "thinkingmachines",
-  "topics": [
-   "model",
-   "opensource"
-  ]
- },
- {
-  "id": "9a06493c90ac64a0",
-  "timestamp": "2026-11-18T11:30:46+00:00",
-  "source": "huggingface",
-  "kind": "trendingScore",
-  "signal_type": "model",
-  "title": "unsloth/Qwen3.8-27B-GGUF",
-  "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF",
-  "summary": "Hugging Face 社区热门模型，关注 GGUF、Qwen 等方向。社区累计下载 6,998,076 · 点赞 6,172。",
-  "org": "unsloth",
-  "topics": [
-   "model",
-   "opensource"
-  ]
- },
- {
-  "id": "e88682a8ac883147",
-  "timestamp": "2026-11-18T11:30:46+00:00",
-  "source": "huggingface",
-  "kind": "trendingScore",
-  "signal_type": "model",
-  "title": "sensenova/SenseNova-Loop-9B",
-  "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、文本生成、多模态、图文理解、对话 等方向。社区累计下载 964 · 点赞 288。",
-  "org": "sensenova",
-  "topics": [
-   "model"
-  ]
- },
- {
-  "id": "4c2e212ab691b137",
-  "timestamp": "2026-11-18T11:30:46+00:00",
-  "source": "huggingface",
-  "kind": "trendingScore",
-  "signal_type": "model",
-  "title": "harness-hub/Qwen3.8-27B-pi-adapted",
-  "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted",
-  "summary": "Hugging Face 社区热门模型，关注 safetensors、智能体 等方向。社区累计下载 377 · 点赞 262。",
-  "org": "harness-hub",
-  "topics": [
-   "model",
-   "agent"
-  ]
- },
- {
-  "id": "d7afad29aebfd463",
-  "timestamp": "2026-11-18T11:30:46+00:00",
-  "source": "huggingface",
-  "kind": "trendingScore",
-  "signal_type": "model",
-  "title": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-  "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-  "summary": "Hugging Face 社区热门模型，关注 Diffusers、safetensors、GGUF、Qwen、文生图 等方向。社区累计下载 224,306 · 点赞 563。",
-  "org": "chatrlabs",
-  "topics": [
-   "model"
-  ]
- },
- {
   "id": "789813712b2f0511",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "trendingScore",
   "signal_type": "opensource",
   "title": "n4ze3m/tiny-voca",
   "url": "https://huggingface.co/n4ze3m/tiny-voca",
-  "summary": "Hugging Face 社区热门模型，关注 ONNX、GGUF 等方向。社区累计下载 4,430 · 点赞 264。",
+  "summary": "Hugging Face 社区热门模型，关注 ONNX、GGUF 等方向。社区累计下载 4,430 · 点赞 287。",
   "org": "n4ze3m",
   "topics": [
    "opensource"
   ]
  },
  {
+  "id": "b87d935a243a2b35",
+  "timestamp": "2026-11-18T23:30:45+00:00",
+  "source": "huggingface",
+  "kind": "trendingScore",
+  "signal_type": "model",
+  "title": "tencent/Hy4-flash",
+  "url": "https://huggingface.co/tencent/Hy4-flash",
+  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、文本生成、多模态、图文理解 等方向。社区累计下载 159 · 点赞 230。",
+  "org": "tencent",
+  "topics": [
+   "model"
+  ]
+ },
+ {
+  "id": "2491932b158b0e6c",
+  "timestamp": "2026-11-18T23:30:45+00:00",
+  "source": "huggingface",
+  "kind": "trendingScore",
+  "signal_type": "model",
+  "title": "apple/FastFrames-L",
+  "url": "https://huggingface.co/apple/FastFrames-L",
+  "summary": "Hugging Face 社区热门模型，关注 safetensors、文生视频 等方向。社区累计下载 0 · 点赞 205。",
+  "org": "apple",
+  "companies": [
+   "Apple"
+  ],
+  "topics": [
+   "model",
+   "product"
+  ]
+ },
+ {
+  "id": "9a1e6855faeaff93",
+  "timestamp": "2026-11-18T23:30:45+00:00",
+  "source": "huggingface",
+  "kind": "trendingScore",
+  "signal_type": "model",
+  "title": "meituan-longcat/LongCat-Video-Avatar-1.6",
+  "url": "https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6",
+  "summary": "Hugging Face 社区热门模型，关注 视频、ONNX、Diffusers、safetensors、文生视频、音频、transformers 等方向。社区累计下载 1,226 · 点赞 258。",
+  "org": "meituan-longcat",
+  "topics": [
+   "model"
+  ]
+ },
+ {
   "id": "05a62a85e143846f",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "downloads",
   "signal_type": "model",
   "title": "sentence-transformers/all-MiniLM-L6-v2",
   "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、PyTorch、ONNX、safetensors 等方向。社区累计下载 169,032,775 · 点赞 6,143。",
+  "summary": "Hugging Face 社区热门模型，关注 transformers、PyTorch、ONNX、safetensors 等方向。社区累计下载 169,032,775 · 点赞 6,144。",
   "org": "sentence-transformers",
   "topics": [
    "model"
@@ -442,7 +445,7 @@
  },
  {
   "id": "e510d4630ff65336",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "downloads",
   "signal_type": "model",
@@ -456,13 +459,13 @@
  },
  {
   "id": "4a1f126b74280924",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "downloads",
   "signal_type": "model",
   "title": "cross-encoder/ms-marco-MiniLM-L6-v2",
   "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、PyTorch、ONNX、safetensors 等方向。社区累计下载 56,925,600 · 点赞 450。",
+  "summary": "Hugging Face 社区热门模型，关注 transformers、PyTorch、ONNX、safetensors 等方向。社区累计下载 56,925,600 · 点赞 451。",
   "org": "cross-encoder",
   "topics": [
    "model"
@@ -470,13 +473,13 @@
  },
  {
   "id": "310b6de9a6ef9c1f",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "downloads",
   "signal_type": "model",
   "title": "BAAI/bge-small-en-v1.5",
   "url": "https://huggingface.co/BAAI/bge-small-en-v1.5",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、PyTorch、ONNX、safetensors 等方向。社区累计下载 43,957,042 · 点赞 678。",
+  "summary": "Hugging Face 社区热门模型，关注 transformers、PyTorch、ONNX、safetensors 等方向。社区累计下载 43,957,042 · 点赞 679。",
   "org": "BAAI",
   "topics": [
    "model"
@@ -484,13 +487,13 @@
  },
  {
   "id": "73e34ad8ef23b430",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "downloads",
   "signal_type": "model",
   "title": "openai-community/gpt2",
   "url": "https://huggingface.co/openai-community/gpt2",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、PyTorch、ONNX、safetensors、文本生成 等方向。社区累计下载 34,439,416 · 点赞 3,948。",
+  "summary": "Hugging Face 社区热门模型，关注 transformers、PyTorch、ONNX、safetensors、文本生成 等方向。社区累计下载 34,439,416 · 点赞 3,949。",
   "org": "openai-community",
   "companies": [
    "OpenAI"
@@ -501,7 +504,7 @@
  },
  {
   "id": "24a92008ad9108b9",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "downloads",
   "signal_type": "funding",
@@ -516,7 +519,7 @@
  },
  {
   "id": "ee7ed84a0752fd26",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "downloads",
   "signal_type": "model",
@@ -533,13 +536,13 @@
  },
  {
   "id": "3ef4fda560767ab8",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "downloads",
   "signal_type": "model",
   "title": "Comfy-Org/MiniMax-H3",
   "url": "https://huggingface.co/Comfy-Org/MiniMax-H3",
-  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 33,040,522 · 点赞 2,761。",
+  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 33,040,522 · 点赞 2,766。",
   "org": "Comfy-Org",
   "companies": [
    "MiniMax",
@@ -551,13 +554,13 @@
  },
  {
   "id": "ed7eb7c7d6424e9f",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "downloads",
   "signal_type": "model",
   "title": "BAAI/bge-m3",
   "url": "https://huggingface.co/BAAI/bge-m3",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、PyTorch、ONNX 等方向。社区累计下载 31,739,114 · 点赞 4,017。",
+  "summary": "Hugging Face 社区热门模型，关注 transformers、PyTorch、ONNX 等方向。社区累计下载 31,739,114 · 点赞 4,020。",
   "org": "BAAI",
   "topics": [
    "model"
@@ -565,7 +568,7 @@
  },
  {
   "id": "50bf0fcce3ea9b74",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "downloads",
   "signal_type": "model",
@@ -579,13 +582,13 @@
  },
  {
   "id": "1a60af3620f1334a",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "likes",
   "signal_type": "model",
   "title": "black-forest-labs/FLUX.1-dev",
   "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-  "summary": "Hugging Face 社区热门模型，关注 Diffusers、safetensors、文生图 等方向。社区累计下载 451,324 · 点赞 16,240。",
+  "summary": "Hugging Face 社区热门模型，关注 Diffusers、safetensors、文生图 等方向。社区累计下载 451,324 · 点赞 16,244。",
   "org": "black-forest-labs",
   "topics": [
    "model"
@@ -593,13 +596,13 @@
  },
  {
   "id": "7dee19cb9724a01d",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "likes",
   "signal_type": "model",
   "title": "deepseek-ai/DeepSeek-R1",
   "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、DeepSeek、文本生成、对话 等方向。社区累计下载 1,662,310 · 点赞 14,466。",
+  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、DeepSeek、文本生成、对话 等方向。社区累计下载 1,662,310 · 点赞 14,468。",
   "org": "deepseek-ai",
   "companies": [
    "DeepSeek"
@@ -610,13 +613,13 @@
  },
  {
   "id": "45ea578a8a381eea",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "likes",
   "signal_type": "model",
   "title": "moonshotai/Kimi-K3",
   "url": "https://huggingface.co/moonshotai/Kimi-K3",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、对话、图文理解 等方向。社区累计下载 765,836 · 点赞 11,999。",
+  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、对话、图文理解 等方向。社区累计下载 765,836 · 点赞 12,002。",
   "org": "moonshotai",
   "topics": [
    "model"
@@ -624,13 +627,13 @@
  },
  {
   "id": "df29ce1a694eabe3",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "likes",
   "signal_type": "model",
   "title": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
   "url": "https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、Qwen、图文理解、文本生成、DeepSeek 等方向。社区累计下载 35,450 · 点赞 9,532。",
+  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、Qwen、图文理解、文本生成、DeepSeek 等方向。社区累计下载 35,450 · 点赞 9,589。",
   "org": "xtools-at",
   "companies": [
    "DeepSeek"
@@ -641,13 +644,13 @@
  },
  {
   "id": "8446d41b282b4f01",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "likes",
   "signal_type": "model",
   "title": "meta-llama/Llama-3.1-8B-Instruct",
   "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、Llama、文本生成、PyTorch、对话 等方向。社区累计下载 4,149,614 · 点赞 9,014。",
+  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、Llama、文本生成、PyTorch、对话 等方向。社区累计下载 4,149,614 · 点赞 9,023。",
   "org": "meta-llama",
   "companies": [
    "Meta"
@@ -658,7 +661,7 @@
  },
  {
   "id": "35e5df09d5640af4",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "likes",
   "signal_type": "model",
@@ -672,13 +675,13 @@
  },
  {
   "id": "d9c6e8875498d3fe",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "likes",
   "signal_type": "model",
   "title": "hexgrad/Kokoro-82M",
   "url": "https://huggingface.co/hexgrad/Kokoro-82M",
-  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 13,092,988 · 点赞 7,469。",
+  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 13,092,988 · 点赞 7,473。",
   "org": "hexgrad",
   "topics": [
    "model",
@@ -687,149 +690,144 @@
  },
  {
   "id": "0e78ee62291aff2a",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "likes",
   "signal_type": "model",
   "title": "Qwen/Qwen3.8-Flash-Next",
   "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、Qwen、图文理解、对话 等方向。社区累计下载 2,968,190 · 点赞 7,281。",
+  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、Qwen、图文理解、对话 等方向。社区累计下载 2,968,190 · 点赞 7,291。",
   "org": "Qwen",
   "topics": [
    "model"
   ]
  },
  {
-  "id": "c73d86e993c952eb",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "id": "cd1ede89b4bf58f9",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "lastModified",
   "signal_type": "model",
-  "title": "ood-lab/cl-relay-dtn-ex19",
-  "url": "https://huggingface.co/ood-lab/cl-relay-dtn-ex19",
+  "title": "Mohamad-I8/tiny-voca-arabic",
+  "url": "https://huggingface.co/Mohamad-I8/tiny-voca-arabic",
+  "summary": "Hugging Face 社区热门模型，关注 ONNX 等方向。社区累计下载 0 · 点赞 0。",
+  "org": "Mohamad-I8"
+ },
+ {
+  "id": "0ed3b86b824ed88d",
+  "timestamp": "2026-11-18T23:30:45+00:00",
+  "source": "huggingface",
+  "kind": "lastModified",
+  "signal_type": "model",
+  "title": "anhdao69/training_log_nav",
+  "url": "https://huggingface.co/anhdao69/training_log_nav",
   "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 0 · 点赞 0。",
-  "org": "ood-lab"
+  "org": "anhdao69"
  },
  {
-  "id": "28eb1612affd24ae",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "id": "204eb5ec6d02fde5",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "lastModified",
   "signal_type": "model",
-  "title": "LBK95/GRPO_Iterative_Q1Q2_Llama32-1B_LA0_MCL12_G8_S242_full",
-  "url": "https://huggingface.co/LBK95/GRPO_Iterative_Q1Q2_Llama32-1B_LA0_MCL12_G8_S242_full",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors 等方向。社区累计下载 0 · 点赞 0。",
-  "org": "LBK95",
-  "topics": [
-   "model"
-  ]
+  "title": "hermitdave/config-probe-e",
+  "url": "https://huggingface.co/hermitdave/config-probe-e",
+  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 0 · 点赞 0。",
+  "org": "hermitdave"
  },
  {
-  "id": "bb4f96e70025e9fc",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "id": "f82f6b00c84e47ba",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "lastModified",
   "signal_type": "model",
-  "title": "yunaHwang/lerobot1020-evo1_vlminit_full_s500_ev20_c50_b32_s50k-12528067",
-  "url": "https://huggingface.co/yunaHwang/lerobot1020-evo1_vlminit_full_s500_ev20_c50_b32_s50k-12528067",
-  "summary": "Hugging Face 社区热门模型，关注 safetensors 等方向。社区累计下载 0 · 点赞 0。",
-  "org": "yunaHwang",
-  "topics": [
-   "model"
-  ]
- },
- {
-  "id": "03b4e4a0e2fd339a",
-  "timestamp": "2026-11-18T11:30:46+00:00",
-  "source": "huggingface",
-  "kind": "lastModified",
-  "signal_type": "model",
-  "title": "alphaedge-ai/Qwen3-1.7B-guj-16384",
-  "url": "https://huggingface.co/alphaedge-ai/Qwen3-1.7B-guj-16384",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、Qwen、文本生成、对话 等方向。社区累计下载 7 · 点赞 0。",
-  "org": "alphaedge-ai",
-  "topics": [
-   "model",
-   "opensource"
-  ]
- },
- {
-  "id": "93248e730e596715",
-  "timestamp": "2026-11-18T11:30:46+00:00",
-  "source": "huggingface",
-  "kind": "lastModified",
-  "signal_type": "model",
-  "title": "daruokta/bifocalgemma-e2b-it",
-  "url": "https://huggingface.co/daruokta/bifocalgemma-e2b-it",
-  "summary": "Hugging Face 社区热门模型，关注 safetensors 等方向。社区累计下载 0 · 点赞 0。",
+  "title": "daruokta/bifocalgemma-e4b-it",
+  "url": "https://huggingface.co/daruokta/bifocalgemma-e4b-it",
+  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 0 · 点赞 0。",
   "org": "daruokta"
  },
  {
-  "id": "23745d16ac7ec749",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "id": "b97f2c8a174f2d21",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "lastModified",
   "signal_type": "model",
-  "title": "nawol80225/rvc",
-  "url": "https://huggingface.co/nawol80225/rvc",
+  "title": "Bigspace2788/linden",
+  "url": "https://huggingface.co/Bigspace2788/linden",
   "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 0 · 点赞 0。",
-  "org": "nawol80225"
+  "org": "Bigspace2788"
  },
  {
-  "id": "d00332921b074055",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "id": "b43845d2ace40c9e",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "lastModified",
   "signal_type": "model",
-  "title": "alphaedge-ai/Qwen3-1.7B-asm-16384",
-  "url": "https://huggingface.co/alphaedge-ai/Qwen3-1.7B-asm-16384",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、Qwen、文本生成、对话 等方向。社区累计下载 10 · 点赞 0。",
-  "org": "alphaedge-ai",
+  "title": "x1uedog/bfbf",
+  "url": "https://huggingface.co/x1uedog/bfbf",
+  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 0 · 点赞 0。",
+  "org": "x1uedog"
+ },
+ {
+  "id": "25009e85dc7c9666",
+  "timestamp": "2026-11-18T23:30:45+00:00",
+  "source": "huggingface",
+  "kind": "lastModified",
+  "signal_type": "model",
+  "title": "hirundo-io/elephant-1-westernized",
+  "url": "https://huggingface.co/hirundo-io/elephant-1-westernized",
+  "summary": "Hugging Face 社区热门模型，关注 safetensors、Qwen 等方向。社区累计下载 0 · 点赞 0。",
+  "org": "hirundo-io",
   "topics": [
-   "model",
-   "opensource"
+   "model"
   ]
  },
  {
-  "id": "d2ab2beba7c7b39e",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "id": "1005a5173dbb3bce",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "lastModified",
   "signal_type": "model",
-  "title": "TAPTIC/groot17_taptic_all_b8_200k",
-  "url": "https://huggingface.co/TAPTIC/groot17_taptic_all_b8_200k",
+  "title": "Octavian123/civit2",
+  "url": "https://huggingface.co/Octavian123/civit2",
+  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 0 · 点赞 2。",
+  "org": "Octavian123",
+  "topics": [
+   "model"
+  ]
+ },
+ {
+  "id": "bce9ae94fdb0e501",
+  "timestamp": "2026-11-18T23:30:45+00:00",
+  "source": "huggingface",
+  "kind": "lastModified",
+  "signal_type": "model",
+  "title": "JasonJosephIT/takemeter",
+  "url": "https://huggingface.co/JasonJosephIT/takemeter",
   "summary": "Hugging Face 社区热门模型，关注 safetensors 等方向。社区累计下载 0 · 点赞 0。",
-  "org": "TAPTIC"
+  "org": "JasonJosephIT",
+  "topics": [
+   "model"
+  ]
  },
  {
-  "id": "abfdd7af8e0bc383",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "id": "e3a167339b206b81",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "lastModified",
   "signal_type": "model",
-  "title": "alphaedge-ai/Qwen3-0.6B-zho-16384",
-  "url": "https://huggingface.co/alphaedge-ai/Qwen3-0.6B-zho-16384",
-  "summary": "Hugging Face 社区热门模型，关注 transformers、safetensors、Qwen、文本生成、对话 等方向。社区累计下载 13 · 点赞 0。",
-  "org": "alphaedge-ai",
+  "title": "mudassiruddin21/EMC-Qwen3.8-27B-MTP-FP8",
+  "url": "https://huggingface.co/mudassiruddin21/EMC-Qwen3.8-27B-MTP-FP8",
+  "summary": "Hugging Face 社区热门模型，关注 vLLM、safetensors、Qwen 等方向。社区累计下载 0 · 点赞 0。",
+  "org": "mudassiruddin21",
   "topics": [
    "model",
    "opensource"
   ]
- },
- {
-  "id": "8cebfe61ee518101",
-  "timestamp": "2026-11-18T11:30:46+00:00",
-  "source": "huggingface",
-  "kind": "lastModified",
-  "signal_type": "model",
-  "title": "therachitkumar/panther-status",
-  "url": "https://huggingface.co/therachitkumar/panther-status",
-  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 0 · 点赞 1。",
-  "org": "therachitkumar"
  },
  {
   "id": "4b946b11f0c30e38",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "spaces",
   "signal_type": "model",
@@ -840,7 +838,7 @@
  },
  {
   "id": "98ca1aa0e4bdec19",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "spaces",
   "signal_type": "model",
@@ -854,35 +852,35 @@
  },
  {
   "id": "c4b253b6651b51b2",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "spaces",
   "signal_type": "model",
   "title": "jbilcke-hf/ai-comic-factory",
   "url": "https://huggingface.co/spaces/jbilcke-hf/ai-comic-factory",
-  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 None · 点赞 11,327。",
+  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 None · 点赞 11,328。",
   "org": "jbilcke-hf"
  },
  {
   "id": "b63acddf6aec6186",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "spaces",
   "signal_type": "model",
   "title": "Kwai-Kolors/Kolors-Virtual-Try-On",
   "url": "https://huggingface.co/spaces/Kwai-Kolors/Kolors-Virtual-Try-On",
-  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 None · 点赞 10,226。",
+  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 None · 点赞 10,227。",
   "org": "Kwai-Kolors"
  },
  {
   "id": "0d049524de6e6e6c",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "spaces",
   "signal_type": "model",
   "title": "black-forest-labs/FLUX.1-dev",
   "url": "https://huggingface.co/spaces/black-forest-labs/FLUX.1-dev",
-  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 None · 点赞 9,584。",
+  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 None · 点赞 9,586。",
   "org": "black-forest-labs",
   "topics": [
    "model"
@@ -890,7 +888,7 @@
  },
  {
   "id": "dee6dee96d4553c7",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "spaces",
   "signal_type": "model",
@@ -901,13 +899,13 @@
  },
  {
   "id": "bc6b625500115bc9",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "spaces",
   "signal_type": "model",
   "title": "dalle-mini/dalle-mini",
   "url": "https://huggingface.co/spaces/dalle-mini/dalle-mini",
-  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 None · 点赞 5,753。",
+  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 None · 点赞 5,754。",
   "org": "dalle-mini",
   "topics": [
    "model"
@@ -915,7 +913,7 @@
  },
  {
   "id": "9965e2a838f0f6ef",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "spaces",
   "signal_type": "model",
@@ -929,13 +927,13 @@
  },
  {
   "id": "552c3d3cfa749015",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "spaces",
   "signal_type": "model",
   "title": "black-forest-labs/FLUX.1-schnell",
   "url": "https://huggingface.co/spaces/black-forest-labs/FLUX.1-schnell",
-  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 None · 点赞 5,162。",
+  "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 None · 点赞 5,163。",
   "org": "black-forest-labs",
   "topics": [
    "model"
@@ -943,7 +941,7 @@
  },
  {
   "id": "bdc1ff66d23b7479",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "huggingface",
   "kind": "spaces",
   "signal_type": "model",
@@ -951,6 +949,20 @@
   "url": "https://huggingface.co/spaces/facebook/MusicGen",
   "summary": "Hugging Face 社区热门模型，关注 开源权重与工具生态 等方向。社区累计下载 None · 点赞 5,117。",
   "org": "facebook",
+  "topics": [
+   "model"
+  ]
+ },
+ {
+  "id": "866c4e8b6d3215a1",
+  "timestamp": "2026-11-18T16:30:02+00:00",
+  "source": "youtube",
+  "kind": "interview",
+  "signal_type": "model",
+  "title": "America’s AI Lead Over China Is 12 Hours Not 12 Months – Paul Christiano",
+  "url": "https://www.youtube.com/watch?v=6BxzNgQGj6E",
+  "summary": "Full episode: https://www.youtube.com/watch?v=SyHM5hNPAEo Me on twitter: https://x.com/dwarkesh_sp",
+  "org": "Dwarkesh Clips",
   "topics": [
    "model"
   ]
@@ -1102,7 +1114,7 @@
   "source": "youtube",
   "kind": "interview",
   "signal_type": "model",
-  "title": "Drone warfare in Ukraine: Inside the kill zone - explained by military analyst | Lex Fridman Podcast",
+  "title": "The drone \"kill zone\" in Ukraine war explained | Military Analysis - Lex Fridman Podcast",
   "url": "https://www.youtube.com/watch?v=U_suR3_TcsY",
   "summary": "Lex Fridman Podcast full episode: https://youtube.com/watch?v=2hJkprFnzhY Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/cv10140-sb See below for guest bio, transcript, links, and to gi",
   "org": "Lex Clips",
@@ -1169,7 +1181,7 @@
   "source": "youtube",
   "kind": "interview",
   "signal_type": "model",
-  "title": "Seeing what a drone sees | Russia-Ukraine War - Military Analysis",
+  "title": "Seeing what a killer drone sees | Russia-Ukraine War - Military Analysis",
   "url": "https://www.youtube.com/watch?v=Wckn2iznQY4",
   "summary": "Lex Fridman Podcast full episode: https://youtube.com/watch?v=2hJkprFnzhY Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/cv10147-sb See below for guest bio, transcript, links, and to gi",
   "org": "Lex Clips",
@@ -1203,110 +1215,132 @@
   "org": "Two Minute Papers"
  },
  {
-  "id": "adca1314256ae406",
-  "timestamp": "2026-11-18T11:25:00+00:00",
+  "id": "55abaffe3e181c68",
+  "timestamp": "2026-11-18T22:50:00+00:00",
   "source": "siliconvalley",
   "kind": "news",
   "signal_type": "news",
-  "title": "An interview with Rockstar North's Rob Nelson on the \"risk\" of a romantic story, switching from GTA V's split storyline to co-dependent partnership, and more (Andrew Webster/The Verge)",
-  "url": "https://www.techmeme.com/261118/p12#a261118p12",
-  "summary": "Andrew Webster / The Verge : An interview with Rockstar North's Rob Nelson on the &ldquo;risk&rdquo; of a romantic story, switching from GTA V's split storyline to co-dependent partnership, and more — Grand Theft Auto VI"
+  "title": "Sources: Leopold Aschenbrenner discussed \"Situational Awareness 2.0\", a reboot using leverage and outside capital, four months after Citadel rescued his fund (Financial Times)",
+  "url": "https://www.techmeme.com/261118/p46#a261118p46",
+  "summary": "Financial Times : Sources: Leopold Aschenbrenner discussed &ldquo;Situational Awareness 2.0&rdquo;, a reboot using leverage and outside capital, four months after Citadel rescued his fund — The 25-year-old AI trader has "
  },
  {
-  "id": "15b0d5b7bf9468cf",
-  "timestamp": "2026-11-18T11:20:46+00:00",
+  "id": "49edb6f52120ded7",
+  "timestamp": "2026-11-18T22:42:53+00:00",
   "source": "siliconvalley",
   "kind": "news",
   "signal_type": "news",
-  "title": "GTA VI's main campaign completion time ranged from 42 hours for a \"rushed\" playthrough to 115 hours for an exploration-heavy playthrough across four reviewers (IGN)",
-  "url": "https://www.techmeme.com/261118/p11#a261118p11",
-  "summary": "IGN : GTA VI's main campaign completion time ranged from 42 hours for a &ldquo;rushed&rdquo; playthrough to 115 hours for an exploration-heavy playthrough across four reviewers — How many hours does it take to play Grand"
+  "title": "Why educational system is broken",
+  "url": "https://keycybermonk.com/edu",
+  "summary": "Article URL: https://keycybermonk.com/edu Comments URL: https://news.ycombinator.com/item?id=50553402 Points: 8 # Comments: 2"
  },
  {
-  "id": "34eaa4c6705fe90f",
-  "timestamp": "2026-11-18T11:15:01+00:00",
+  "id": "2fa7d26cf4a39650",
+  "timestamp": "2026-11-18T22:26:48+00:00",
   "source": "siliconvalley",
   "kind": "news",
-  "signal_type": "product",
-  "title": "Sony and Rockstar say a new PS5 firmware update is mandatory to play GTA VI ahead of its November 19 launch; the update aims to combat rapid homebrew exploits (Wesley Yin-Poole/IGN)",
-  "url": "https://www.techmeme.com/261118/p10#a261118p10",
-  "summary": "Wesley Yin-Poole / IGN : Sony and Rockstar say a new PS5 firmware update is mandatory to play GTA VI ahead of its November 19 launch; the update aims to combat rapid homebrew exploits — When will the Whac-A-Mole end? — S",
+  "signal_type": "news",
+  "title": "GTA6-like as a 942Kb UEFI bootable image",
+  "url": "https://github.com/eklavya-raj/gta6-uefi",
+  "summary": "Article URL: https://github.com/eklavya-raj/gta6-uefi Comments URL: https://news.ycombinator.com/item?id=50553192 Points: 9 # Comments: 2"
+ },
+ {
+  "id": "fcaca2c9e14fc365",
+  "timestamp": "2026-11-18T22:10:06+00:00",
+  "source": "siliconvalley",
+  "kind": "news",
+  "signal_type": "model",
+  "title": "OpenAI says its models improved power, performance, and area by up to 14% on AMD's flagship GPU IP; some changes are in a design AMD sent for manufacturing (OpenAI)",
+  "url": "https://www.techmeme.com/261118/p45#a261118p45",
+  "summary": "OpenAI : OpenAI says its models improved power, performance, and area by up to 14% on AMD's flagship GPU IP; some changes are in a design AMD sent for manufacturing — OpenAI's models are quickly improving the chips that ",
+  "companies": [
+   "OpenAI"
+  ],
   "topics": [
+   "model"
+  ]
+ },
+ {
+  "id": "8517e76c5275bfb6",
+  "timestamp": "2026-11-18T21:47:59+00:00",
+  "source": "siliconvalley",
+  "kind": "news",
+  "signal_type": "model",
+  "title": "Google rolls out Gemini 4 Neon, with \"fast end-to-end task completion\" across coding, knowledge work, and science, in the API, Antigravity, and the Gemini app (Koray Kavukcuoglu/Google)",
+  "url": "https://www.techmeme.com/261118/p44#a261118p44",
+  "summary": "Koray Kavukcuoglu / Google : Google rolls out Gemini 4 Neon, with &ldquo;fast end-to-end task completion&rdquo; across coding, knowledge work, and science, in the API, Antigravity, and the Gemini app — Bringing frontier-",
+  "companies": [
+   "Google"
+  ],
+  "topics": [
+   "model",
    "product"
   ]
  },
  {
-  "id": "3c37fbe6000bccd7",
-  "timestamp": "2026-11-18T11:11:14+00:00",
+  "id": "2ed23b94e3144367",
+  "timestamp": "2026-11-18T21:45:01+00:00",
   "source": "siliconvalley",
   "kind": "news",
   "signal_type": "news",
-  "title": "GTA VI review: an unparalleled technical and comedic masterpiece, with elaborate depictions of a heightened reality and an unpredictable environment by design (Jason Schreier/Bloomberg)",
-  "url": "https://www.techmeme.com/261118/p9#a261118p9",
-  "summary": "Jason Schreier / Bloomberg : GTA VI review: an unparalleled technical and comedic masterpiece, with elaborate depictions of a heightened reality and an unpredictable environment by design — It turns out that the secret i"
+  "title": "DNI, DHS, and FBI officials tell Congress they have found no evidence that recent US tech outages were connected to each other or caused by cyberattacks (Nicole Sganga/CBS News)",
+  "url": "https://www.techmeme.com/261118/p43#a261118p43",
+  "summary": "Nicole Sganga / CBS News : DNI, DHS, and FBI officials tell Congress they have found no evidence that recent US tech outages were connected to each other or caused by cyberattacks — Nicole Sganga is CBS News' homeland se"
  },
  {
-  "id": "76ba8dda581a8e9b",
-  "timestamp": "2026-11-18T10:55:02+00:00",
+  "id": "91d0700110cd7eda",
+  "timestamp": "2026-11-18T21:40:01+00:00",
   "source": "siliconvalley",
   "kind": "news",
-  "signal_type": "agent",
-  "title": "KPMG uses 100+ AI agents to conduct a parallel audit of a FTSE 250 company in a pilot, saying the AI asked \"better questions\" and dug deeper than human staff (Financial Times)",
-  "url": "https://www.techmeme.com/261118/p8#a261118p8",
-  "summary": "Financial Times : KPMG uses 100+ AI agents to conduct a parallel audit of a FTSE 250 company in a pilot, saying the AI asked &ldquo;better questions&rdquo; and dug deeper than human staff — Big Four firm used AI agents t",
+  "signal_type": "model",
+  "title": "Meta agrees to pause issuing nonvoting Class C shares during lawsuits by investors opposing its plan to fund AI investments without diluting Zuckerberg's stake (Sabrina Willmer/Bloomberg)",
+  "url": "https://www.techmeme.com/261118/p42#a261118p42",
+  "summary": "Sabrina Willmer / Bloomberg : Meta agrees to pause issuing nonvoting Class C shares during lawsuits by investors opposing its plan to fund AI investments without diluting Zuckerberg's stake — Meta Platforms Inc. said it ",
+  "companies": [
+   "Meta"
+  ],
   "topics": [
-   "agent"
+   "model"
   ]
  },
  {
-  "id": "09674ea10d73ddc3",
-  "timestamp": "2026-11-18T10:02:17+00:00",
+  "id": "f095589c99aee865",
+  "timestamp": "2026-11-18T21:34:07+00:00",
   "source": "siliconvalley",
   "kind": "news",
-  "signal_type": "news",
-  "title": "Codeberg.org Not Reachable",
-  "url": "https://social.anoxinon.de/@codebergstatus/117636437840688845",
-  "summary": "Article URL: https://social.anoxinon.de/@codebergstatus/117636437840688845 Comments URL: https://news.ycombinator.com/item?id=50544261 Points: 133 # Comments: 68"
+  "signal_type": "model",
+  "title": "Gemini 4 Neon",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+  "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/ Comments URL: https://news.ycombinator.com/item?id=50552424 Points: 294 # Comments: 283",
+  "topics": [
+   "model"
+  ]
  },
  {
-  "id": "8ea60fd39b63d501",
-  "timestamp": "2026-11-18T09:29:32+00:00",
+  "id": "911ea681927876f3",
+  "timestamp": "2026-11-18T20:12:34+00:00",
   "source": "siliconvalley",
   "kind": "news",
-  "signal_type": "news",
-  "title": "Energy-Based Reasoners: 385x more efficient inference",
-  "url": "https://energy-based-reasoners.github.io/",
-  "summary": "Article URL: https://energy-based-reasoners.github.io/ Comments URL: https://news.ycombinator.com/item?id=50543989 Points: 19 # Comments: 2"
+  "signal_type": "opensource",
+  "title": "Horizon Labs Report",
+  "url": "https://horizon-labs.ai/",
+  "summary": "Article URL: https://horizon-labs.ai/ Comments URL: https://news.ycombinator.com/item?id=50551509 Points: 16 # Comments: 3",
+  "topics": [
+   "opensource"
+  ]
  },
  {
-  "id": "c948958e9ccff594",
-  "timestamp": "2026-11-18T08:17:44+00:00",
+  "id": "5901c7228ecd1f74",
+  "timestamp": "2026-11-18T20:04:31+00:00",
   "source": "siliconvalley",
   "kind": "news",
-  "signal_type": "news",
-  "title": "Talos Linux",
-  "url": "https://www.siderolabs.com/talos-linux",
-  "summary": "Article URL: https://www.siderolabs.com/talos-linux Comments URL: https://news.ycombinator.com/item?id=50543343 Points: 48 # Comments: 22"
- },
- {
-  "id": "738521a4a90dc53f",
-  "timestamp": "2026-11-18T07:10:46+00:00",
-  "source": "siliconvalley",
-  "kind": "news",
-  "signal_type": "news",
-  "title": "Australia's full national topographic library at your fingertips",
-  "url": "https://www.ga.gov.au/news/australias-full-national-topographic-library-at-your-fingertips",
-  "summary": "Article URL: https://www.ga.gov.au/news/australias-full-national-topographic-library-at-your-fingertips Comments URL: https://news.ycombinator.com/item?id=50542863 Points: 23 # Comments: 11"
- },
- {
-  "id": "5897439fd989ad76",
-  "timestamp": "2026-11-18T06:47:26+00:00",
-  "source": "siliconvalley",
-  "kind": "news",
-  "signal_type": "news",
-  "title": "AI is killing All About Berlin",
-  "url": "https://nicolasbouliane.com/blog/death-by-ai",
-  "summary": "Article URL: https://nicolasbouliane.com/blog/death-by-ai Comments URL: https://news.ycombinator.com/item?id=50542705 Points: 375 # Comments: 346"
+  "signal_type": "model",
+  "title": "Search Browser – Minimalist WebKit browser with Chrome extension support",
+  "url": "https://searchbrowser.app/",
+  "summary": "Article URL: https://searchbrowser.app/ Comments URL: https://news.ycombinator.com/item?id=50551398 Points: 46 # Comments: 28",
+  "topics": [
+   "model"
+  ]
  },
  {
   "id": "d87abd3ceaf6247b",
@@ -1363,7 +1397,7 @@
  },
  {
   "id": "329b5276df96cef8",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "siliconvalley",
   "kind": "deep",
   "signal_type": "news",
@@ -1373,7 +1407,7 @@
  },
  {
   "id": "3e39708116b1d0bb",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "siliconvalley",
   "kind": "deep",
   "signal_type": "news",
@@ -1474,35 +1508,34 @@
   "summary": "arXiv:2611.21644v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) excel in vision-language tasks; yet, whether they maintain consistent understanding of information-rich visuals (InfoVis) when the "
  },
  {
-  "id": "51db60bdab4c2580",
-  "timestamp": "2026-11-18T10:42:09+00:00",
+  "id": "0d9ea9b4bf4a728d",
+  "timestamp": "2026-11-18T23:07:49+00:00",
   "source": "siliconvalley",
   "kind": "opensource",
   "signal_type": "product",
-  "title": "Show HN: Prototype of a product management tool for AI agent companies",
-  "url": "https://featurestream-prototype.vercel.app/",
-  "summary": "Hi HN, I'm a solo founder. Teams building AI agents in a specific domain (legal, healthcare, etc.) have to piece together customer, product and market signals to decide which features to build next for their agent. This ",
+  "title": "Show HN: Archiver – free extract/compaction tool built with WebAssembly",
+  "url": "https://archiver.scryer.media/",
+  "summary": "I maintain a handful of archive libraries written in Rust and I had the crazy idea to throw them all together in a browser app, doing intense computational work, fully local in the browser. I've wanted to learn more abou",
   "topics": [
-   "agent",
    "product"
   ]
  },
  {
-  "id": "bce46fcd0b98c5e1",
-  "timestamp": "2026-11-18T10:40:31+00:00",
+  "id": "5dec09f33f2a8495",
+  "timestamp": "2026-11-18T22:59:01+00:00",
   "source": "siliconvalley",
   "kind": "opensource",
   "signal_type": "product",
-  "title": "Show HN: Neopane. Run Neovim once, show its windows in your multiplexer's panes",
-  "url": "https://github.com/spiritledsoftware/neopane",
-  "summary": "Hi HN, I built a tool that allows neovim to use your native terminal multiplexer's splits instead of drawing its own. :vsplit opens a new tmux/zellij/herdr pane and it's the same neovim process behind each pane. I have n",
+  "title": "Show HN: Ring Velocity, a water-ring physics game",
+  "url": "https://ringvelocity.com/dashboard",
+  "summary": "Article URL: https://ringvelocity.com/dashboard Comments URL: https://news.ycombinator.com/item?id=50553569 Points: 1 # Comments: 0",
   "topics": [
    "product"
   ]
  },
  {
   "id": "58071b685f2f7283",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "siliconvalley",
   "kind": "opensource",
   "signal_type": "model",
@@ -1519,7 +1552,7 @@
  },
  {
   "id": "460459f20bde1aa5",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "siliconvalley",
   "kind": "opensource",
   "signal_type": "opensource",
@@ -1531,34 +1564,24 @@
   ]
  },
  {
-  "id": "64e9af981ab8e5d8",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "id": "754900fc9f89615f",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "siliconvalley",
   "kind": "opensource",
-  "signal_type": "model",
-  "title": "MiniMaxAI/MiniMax-H3-Image",
-  "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
-  "summary": "MiniMaxAI/MiniMax-H3-Image",
-  "companies": [
-   "MiniMax",
-   "xAI"
-  ],
-  "topics": [
-   "model"
-  ]
+  "signal_type": "news",
+  "title": "higurashi-ai/Haru-4B",
+  "url": "https://huggingface.co/higurashi-ai/Haru-4B",
+  "summary": "higurashi-ai/Haru-4B"
  },
  {
-  "id": "6182d138aeba0832",
-  "timestamp": "2026-11-18T11:30:46+00:00",
+  "id": "3a1bafd8c235b998",
+  "timestamp": "2026-11-18T23:30:45+00:00",
   "source": "siliconvalley",
   "kind": "opensource",
-  "signal_type": "model",
-  "title": "Qwen/Qwen3.8-27B",
-  "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-  "summary": "Qwen/Qwen3.8-27B",
-  "topics": [
-   "model"
-  ]
+  "signal_type": "news",
+  "title": "Lightricks/LTX-2.5",
+  "url": "https://huggingface.co/Lightricks/LTX-2.5",
+  "summary": "Lightricks/LTX-2.5"
  },
  {
   "id": "4fe8a84e8acbf475",
@@ -2318,6 +2341,49 @@
   "org": "AMD News"
  },
  {
+  "id": "b22247500e42ceab",
+  "timestamp": "Wed, 18 Nov 2026 22:43:06 +0000",
+  "source": "hardware",
+  "kind": "robot",
+  "signal_type": "funding",
+  "title": "Humyn Labs raises $47M to collect real-world data for robotics",
+  "url": "https://www.therobotreport.com/humyn-labs-raises-47m-to-collect-real-world-data-for-robotics/",
+  "summary": "Humyn Labs raises $47M to collect real-world data for robotics",
+  "org": "The Robot Report",
+  "topics": [
+   "funding",
+   "opensource"
+  ]
+ },
+ {
+  "id": "03eaf13a21ae1107",
+  "timestamp": "Wed, 18 Nov 2026 18:00:09 +0000",
+  "source": "hardware",
+  "kind": "robot",
+  "signal_type": "opensource",
+  "title": "From Commercial Scale to Embodied Intelligence: The Next Challenge for Robotics",
+  "url": "https://www.therobotreport.com/from-commercial-scale-to-embodied-intelligence-the-next-challenge-for-robotics/",
+  "summary": "From Commercial Scale to Embodied Intelligence: The Next Challenge for Robotics",
+  "org": "The Robot Report",
+  "topics": [
+   "opensource"
+  ]
+ },
+ {
+  "id": "bab22018c5c4daf4",
+  "timestamp": "Wed, 18 Nov 2026 16:44:18 +0000",
+  "source": "hardware",
+  "kind": "robot",
+  "signal_type": "opensource",
+  "title": "Rockwell Automation acquiring mobile robot maker AGILOX",
+  "url": "https://www.therobotreport.com/rockwell-automation-acquiring-mobile-robot-maker-agilox/",
+  "summary": "Rockwell Automation acquiring mobile robot maker AGILOX",
+  "org": "The Robot Report",
+  "topics": [
+   "opensource"
+  ]
+ },
+ {
   "id": "79729901b32dc680",
   "timestamp": "Tue, 17 Nov 2026 23:55:07 +0000",
   "source": "hardware",
@@ -2499,58 +2565,28 @@
   ]
  },
  {
-  "id": "c5c68e5b9f2f67cb",
-  "timestamp": "Wed, 11 Nov 2026 13:43:29 +0000",
-  "source": "hardware",
-  "kind": "robot",
-  "signal_type": "opensource",
-  "title": "Serve Robotics opens robot delivery network for others to build on",
-  "url": "https://www.therobotreport.com/serve-robotics-opens-robot-delivery-network-for-others-to-build-on/",
-  "summary": "Serve Robotics opens robot delivery network for others to build on",
-  "org": "The Robot Report",
-  "topics": [
-   "opensource"
+  "id": "c94b42981158b75e",
+  "timestamp": "Wed, 18 Nov 2026 03:15:00 GMT",
+  "source": "compass",
+  "kind": "company",
+  "signal_type": "news",
+  "title": "With Jensen Huang gone, Colette Kress shows Nvidia is still at the center of AI - CNBC",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXpyNGgxb1B4NDFaT1ZKS2JRSmxQeVRrMG5oaTlQRmNRV01zY05acGJNZU5BRTI4QURLWVA2cDhmZGNjRGppdWxxWjdXcm9Gd2dydFdPMDF6U2h1NVpzYzU5SGstSEZBbldNV0szMm9JblNDQkswd1pvWVJjOElHU2JHZ2RZUVFDU0JIZWlTT2NuR01jTEZvOFk2aklMeVRHVU55d00zLWfSAa4BQVVfeXFMUERzcUNtczNMNlFnbkVzZlc0aEtNT0VRUmVMdXJBejY0ZldiUlppUFh4QTRLUjlFeUk0cnd3STZUMjQtWVVjLXFtelI0S0FUUFhHMWdXWUpHY2xOOFprTWg4aXBOYlJOcU9nTG9nMjI0T2tBMkFOZ0dpVnBNcHpvQkNLZVhYSnpXVTQtd0VtZ1JMM3FaRUpMMVZSY0dkLUtrNFkxcmpnNGo4MzlvZjJn?oc=5",
+  "summary": "With Jensen Huang gone, Colette Kress shows Nvidia is still at the center of AI - CNBC",
+  "org": "NVIDIA",
+  "companies": [
+   "NVIDIA"
   ]
  },
  {
-  "id": "47e7daeb022bc38a",
-  "timestamp": "Wed, 11 Nov 2026 13:00:34 +0000",
-  "source": "hardware",
-  "kind": "robot",
-  "signal_type": "opensource",
-  "title": "Memories.ai builds standardized egocentric video pipeline",
-  "url": "https://www.therobotreport.com/memories-ai-builds-standardized-egocentric-video-pipeline/",
-  "summary": "Memories.ai builds standardized egocentric video pipeline",
-  "org": "The Robot Report",
-  "topics": [
-   "opensource"
-  ]
- },
- {
-  "id": "cd2ec4f19781c1e5",
-  "timestamp": "Wed, 11 Nov 2026 12:55:16 +0000",
-  "source": "hardware",
-  "kind": "robot",
-  "type": "hwmodel",
-  "signal_type": "opensource",
-  "title": "Can AI agents program industrial robots without training data? Berkeley says yes",
-  "url": "https://www.therobotreport.com/can-ai-agents-program-industrial-robots-without-training-data-berkeley-says-yes/",
-  "summary": "Can AI agents program industrial robots without training data? Berkeley says yes",
-  "org": "The Robot Report",
-  "topics": [
-   "agent",
-   "opensource"
-  ]
- },
- {
-  "id": "458f67c6dbea7e59",
-  "timestamp": "Wed, 18 Nov 2026 04:10:00 GMT",
+  "id": "1fb65b2ac08c7f54",
+  "timestamp": "Wed, 18 Nov 2026 12:08:59 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "product",
-  "title": "Nvidia Stops Selling AI Chips to China Despite US Approval - Bloomberg.com",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVk5ZV2dpR3EyVEtJcVdSZTBCVGl6UE1qZ1gzNWdiaHJ3WGR1S3NUd2VRcWVzUWhjanFicXVzNi1zRWZNel9EdlVOaC1uMUFCckRXMkRGWkRZeHdZUnE4VTdtUkZ2N0dITkRYa040X29HanoxODdGVXV3NzEyOGhnR1VOb2VwcFNIcHFJQlFrNXM3T1hqQlN5WnB0MHJTU0R2cTZOUnBNbV9Ubm81clFKM0x5cHRxdw?oc=5",
-  "summary": "Nvidia Stops Selling AI Chips to China Despite US Approval - Bloomberg.com",
+  "title": "Nvidia stops shipping US-approved AI chips to China - Reuters",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc0dHN3dEWU8xaElLV21veDdXMWI3eUpBYWNYV2ZXSWZTUkJLX3dELUNmeEZhSGtlczFEMWFjXzZMTWhNRUJrZnlHT0VqN0ZYcXZwQ1dXTzJLSnJCREtWZXhQWVlQY20waTh4WlVZNmVTemVLM1l4UXNrbUJDd3p4OUhweklHT2F2SDRXTXpiWTRab3dIalpnQjVJNmc?oc=5",
+  "summary": "Nvidia stops shipping US-approved AI chips to China - Reuters",
   "org": "NVIDIA",
   "companies": [
    "NVIDIA"
@@ -2560,98 +2596,117 @@
   ]
  },
  {
-  "id": "12de7c3a61d7fb10",
-  "timestamp": "Wed, 18 Nov 2026 06:04:21 GMT",
+  "id": "c6264332b9c6cb02",
+  "timestamp": "Wed, 18 Nov 2026 19:20:14 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "news",
-  "title": "How important are Nvidia and Jensen Huang to the US economy? - BBC",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50Q0hCQWtPOXlJaUtKb3FiNG1MYjZLNUdkTjg3SDRzTnRyNzZNdGZmWXNHMEp3MlZmS2VVWWdDSnVHTGlpV1ZYYnhNTWN6V2tCYlRjZV9ydThjczA?oc=5",
-  "summary": "How important are Nvidia and Jensen Huang to the US economy? - BBC",
+  "title": "Wife of Senior Nvidia Executive Caught Up in Alleged AI Chip Smuggling Scandal - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYllIU21xeUp1ZmdnUWRwbUFnbkxFYzN2NXZFdXVlek9kOGdOc2N1YUFsTUtWZEt6Mkx5R3dudm11WW9hWFcwN1BRWnBBYWJaSFVXcEJXcUxTdWVFSjZMRUE2cWRuYzdieG9WTlVvbHRESTZIRFItendOZlYxVzZJUVJpaVhFcHltTzNqem5pUldTaTdadUVmVkpjV09kV01K?oc=5",
+  "summary": "Wife of Senior Nvidia Executive Caught Up in Alleged AI Chip Smuggling Scandal - Yahoo Finance",
   "org": "NVIDIA",
   "companies": [
    "NVIDIA"
   ]
  },
  {
-  "id": "3d4a924436b6c079",
-  "timestamp": "Tue, 17 Nov 2026 13:07:32 GMT",
+  "id": "0312ed25c7e1f4c6",
+  "timestamp": "Wed, 18 Nov 2026 21:19:00 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "news",
-  "title": "Investor Steve Eisman says the AI neocloud stocks are in 'big trouble' from Nvidia fallout - CNBC",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcmktN0ZoeUdKQ1k0SlpkLU9yV1NCMWRuQmxyZnZYT0ppdDFmcXpWR3pRdHdtVUhDNnVOWWVMbmx0NnZQOVQ2MGc2MWUybFlNMTNEczd2Z2JYQjZ3VGt2ZXpNd3BCVlVLbXVXai02RDJXbkY2TlVjSHBUZEIxZ1BKSG1HU250TVVHeGtRR19JNDdPcXAtdmpNWEdwc2c5aFZmb3hqMjQzNThmZVJhc3RaNjdfd3VqXzDSAbwBQVVfeXFMT1RQb3hnWDRsUDNHdEVKYjZydmdJaEdXemVSUHJaUmJDaWxzTkpSMDFfUDJUY0dDdEdoR0lmVk1OVUI1Mk42NWpUUUxpaFJPVFNRX3hOajhlWngxT3VwcmZGTnNscmRCN3B0eVNGQWZjZXh5ckQ3U2IyLVI4eEF3LUlGWi1ROHBpU19SVlNIZlgwZlFRRE5VdjBzNFd0a2NCRWJRTlJnNGdCWmoxSHUzd250QnFJVjF1ZVNtbEE?oc=5",
-  "summary": "Investor Steve Eisman says the AI neocloud stocks are in 'big trouble' from Nvidia fallout - CNBC",
+  "title": "What’s next for the AI trade after Nvidia’s blowout results are met with a shrug - MarketWatch",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOckY2T2ZTcU1uWksxSTVzRzYzVG1jQ0ZkNGU4R0twQWhyOVIwQTZsMWdOR2VWVmVrd255T1BqOEJXVklaWVRlUGhmV0pLakh5alc2R1RvSkR6LU5Nb1hYYzhldjNKX01ZYXl6amVpZU1uWDdTUUE5TFIwTHdPNVkyUktnQzNzOTJWRU5Da3piUThBTXNUUWx1OFZVVWYxUHpsd2MyRi1YbWp5cTl2NWhjdFVsWFM0MHVKVVg4OERn?oc=5",
+  "summary": "What’s next for the AI trade after Nvidia’s blowout results are met with a shrug - MarketWatch",
   "org": "NVIDIA",
   "companies": [
    "NVIDIA"
   ]
  },
  {
-  "id": "c323da133403fd7f",
-  "timestamp": "Wed, 18 Nov 2026 10:52:00 GMT",
+  "id": "879175ad201f3a12",
+  "timestamp": "Wed, 18 Nov 2026 14:06:51 GMT",
   "source": "compass",
   "kind": "company",
-  "signal_type": "news",
-  "title": "Gulf’s $AI Ambitions at Risk as Nvidia Turmoil Threatens UAE and Saudi Arabia’s Tech Investments - Fortune",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONklNejBfYThtUWs1RXBWYlA3b2I5R0x0X0otWFVEZ1M1cmNpc0RpOTI0enRqT0g0ZmNmTVlaYzYweF9fUmROdjJBOXJvS2E5cFFoOUs5c2NTTC1qd1BDVWdxSVFmQ2J1bF9fVmRYOURxLVBOVWFxUEJ1aXJGekhmU3hLX2NJUlp3anpqNE9DckR6UzZTTU5qazlRNHk?oc=5",
-  "summary": "Gulf’s $AI Ambitions at Risk as Nvidia Turmoil Threatens UAE and Saudi Arabia’s Tech Investments - Fortune",
+  "signal_type": "product",
+  "title": "NVIDIA RTX Spark Compact Desktops Out Now - NVIDIA Blog",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wLTQ0TXQ3UWpsQkx5MHNhRnhQdXJZbnFuUnNVcGZabU9fdDA5NXFfSHc0QmxOaTZaTmp1dG9QZTJpaVlrNEJyV0M5MFl3UUR6UHN2NmlGMmlqb1VFaWhIS2VORVVLNE5MLUVRRVlQaU1lUTFjdE5YWjJIbw?oc=5",
+  "summary": "NVIDIA RTX Spark Compact Desktops Out Now - NVIDIA Blog",
   "org": "NVIDIA",
   "companies": [
    "NVIDIA"
+  ],
+  "topics": [
+   "product"
   ]
  },
  {
-  "id": "1fc3b62bcc7541a1",
-  "timestamp": "Wed, 18 Nov 2026 11:12:42 GMT",
+  "id": "fa8d02823a0d3f10",
+  "timestamp": "Wed, 18 Nov 2026 18:06:16 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "news",
-  "title": "AI stocks rally as Nvidia outlook calms demand fears - Reuters",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNlVnb2FaQlk2WUUtQ3dtaUlBRF9oSnFadkhYVUNwSzRKdnFQNENDUmgyMXBFV1NKaDhUcXJYTGF3Z21LM1F0OEZMVTJZU0lhWHlhOHBCb0t5WVRmMVRMU1ZCRTlJRUpYRlFCZ3RBYVV4WlF0Nms2Q1NvbkVjU0p5NVVQbmFrdzdfZmdLdVgxZnZBUkRGbkpZMTNR?oc=5",
-  "summary": "AI stocks rally as Nvidia outlook calms demand fears - Reuters",
-  "org": "NVIDIA",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
-  "id": "a9dd664de970984e",
-  "timestamp": "Tue, 17 Nov 2026 17:49:36 GMT",
-  "source": "compass",
-  "kind": "company",
-  "signal_type": "news",
-  "title": "Astra for Law leads in legal intelligence - OpenAI",
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxZ1AtdGh5bUdSU1VpTEhQWFVncDNieWRxSkhQUTJVVjhGbl9ycXZTaWs5bGtZUktmUndCRTFtS2pubXJvOE5kY25qQ0s3NlRG?oc=5",
-  "summary": "Astra for Law leads in legal intelligence - OpenAI",
+  "title": "The Silent Consensus - OpenAI",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4SjdCUU9Jb2F6Z0RpOGJBalpPUkNadVNLTldIUFRUMXczaVQ4NWNxX3NOX19zWWlqaTJwdmdKdU1LQ0kwYXFVT0VBSS1tWjJ0eVdJVmxkeGJnQQ?oc=5",
+  "summary": "The Silent Consensus - OpenAI",
   "org": "OpenAI",
   "companies": [
    "OpenAI"
   ]
  },
  {
-  "id": "6f3116134dfcff8c",
-  "timestamp": "Mon, 16 Nov 2026 22:06:22 GMT",
+  "id": "bdce14f1cc0fd117",
+  "timestamp": "Wed, 18 Nov 2026 14:00:00 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "news",
-  "title": "California sues OpenAI over hacking risks - NPR",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVENfR2JteXlPbExMQ0pZTFlwaldLRTRhbTR4ZEQ1bzZXSHZjQmhQb3hjMS1ITGxuSVlSaE1qQWNvamJsNDNPZTU4RlBZdlZaNXoyVXdDWTVzTjJFaDZ1SjdHSzhJaXFDUG41NGFKN0FDWTVRQjVpQUtxbGV5X1dwRzN0Y2MtY2ZpVmVEZTB6UUFjRzNGTEZZWU5zMngwdw?oc=5",
-  "summary": "California sues OpenAI over hacking risks - NPR",
+  "title": "Microsoft Nears $500 Million Deal to Sell AI to ByteDance, Irking OpenAI - The Information",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObldnbUFFRTFOdWN6N3BFWjN2cmdqcXNnZ3JjTTNEMWNnWEdYUkFqVjZncEJFSnZjcHBrbUJSbU5PaVg5QWwwNWd2Z1p4NmF1N3FfMEFnMVRuSElIZ2szdWtOOUI1RGVxZUo3T2NFQl91bVE0ZGI0TDk4WnJmNHZ1b1p5ZGFyVzFBbEMtWko4dV9vRDUwVHd6Z0tYU1hYTlhKVGNwY2ktOA?oc=5",
+  "summary": "Microsoft Nears $500 Million Deal to Sell AI to ByteDance, Irking OpenAI - The Information",
+  "org": "OpenAI",
+  "companies": [
+   "OpenAI",
+   "Microsoft",
+   "ByteDance"
+  ]
+ },
+ {
+  "id": "615b3b8f0adf1986",
+  "timestamp": "Wed, 18 Nov 2026 22:51:51 GMT",
+  "source": "compass",
+  "kind": "company",
+  "signal_type": "news",
+  "title": "Video: Watch: Why Sam Altman and Greg Brockman Say Humans Must Stay in Control of A.I. - The New York Times",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdXNqV0l4RFNCSmdteGNybkNEcmZaOHhSV2p1M3AydmJSeU1fWDhKbTJWV3ViVDNzbk5ZVVoxWjNuM1BxUE9NMjQxc1hiaGM2LVp0ZEtHM0E5Z2RZbVI4Y3R0VHJyZTJlWUdBMGxXNjFEVlNJWFk4R0RuMVlQMkh1aVQwZHVDdnZxWFRvUi1JemNlZDJaUkx0ejh3OTNZekt0Wlp5clpveUxBc0FUTEpmLQ?oc=5",
+  "summary": "Video: Watch: Why Sam Altman and Greg Brockman Say Humans Must Stay in Control of A.I. - The New York Times",
   "org": "OpenAI",
   "companies": [
    "OpenAI"
   ]
  },
  {
-  "id": "72def8eab5f0c35b",
-  "timestamp": "Wed, 18 Nov 2026 10:05:10 GMT",
+  "id": "8b69811c13190732",
+  "timestamp": "Wed, 18 Nov 2026 23:17:14 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "news",
-  "title": "Opinion | Do We Trust Anthropic to Save the World? - The New York Times",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hR0p1eTMya0NpcWxrVWhoRFFfQTF4S3pqaWdrc0xNei1rSGdmNFhoSThIaXc4cW1vaW5sTnpGYTlMdGxPeWZIeHBvMGt6TlNLcUQwby1BRDI2Z0JyU2dmZFU5bm9USkVJM1lyQnZjeUFqMndRQVE?oc=5",
-  "summary": "Opinion | Do We Trust Anthropic to Save the World? - The New York Times",
+  "title": "Research acceleration: The jagged frontier - OpenAI",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaWUlLUnMybWl2WE5UeHVkWU9MZUhuZjZoa09ZNHJrV0VfZVlwVVRmQXkzYk83Mk11dWpSYmVlVHRhRU5mRlZFVGNZS04zUmQyZldYdFBhRDJ2dnhxWEhlajdGV0g1OEp5UWhZVWJlRV8?oc=5",
+  "summary": "Research acceleration: The jagged frontier - OpenAI",
+  "org": "OpenAI",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "ed53b9465bf8b83c",
+  "timestamp": "Wed, 18 Nov 2026 13:55:14 GMT",
+  "source": "compass",
+  "kind": "company",
+  "signal_type": "news",
+  "title": "The seven Anthropic founders who are about to become multi-billionaires - BBC",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16azJRXzVWcDI4aUdNN2dJWEhRbl9xcVdQeVgyQzlsa0RaaGdYY21GQm1lNDlZaFdIMjVxOGZBTjVadVhiLVFBNHVSN2F3RG8tSllRd1NwNFhNUlk?oc=5",
+  "summary": "The seven Anthropic founders who are about to become multi-billionaires - BBC",
   "org": "OpenAI",
   "companies": [
    "OpenAI",
@@ -2659,121 +2714,73 @@
   ]
  },
  {
-  "id": "5e83b743136d1d82",
-  "timestamp": "Wed, 18 Nov 2026 10:00:00 GMT",
+  "id": "a866300c2cbe3e05",
+  "timestamp": "Wed, 18 Nov 2026 17:13:19 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "news",
-  "title": "OpenAI announces new AI safety program; researchers worry it won't be enough - NPR",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc1d5aEV0bFYyUUtaMjZyV0owZ2s5MmxET0dPUkhDeEZxRks3YUxtQktDZjlpb1ZlWlVBUWIxdm1hQmFjUlNvaWl6ek1ucDMtYl9QSWM0amRRVFQ2V2s2OXp3c1RZZkUwR1VPLV9CaW5MR1J0NkRib1RGZXRDQnpNMm1QSkphdWpEMmxsZTBCV2Q?oc=5",
-  "summary": "OpenAI announces new AI safety program; researchers worry it won't be enough - NPR",
-  "org": "OpenAI",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
-  "id": "2fadeb8c339bf4d4",
-  "timestamp": "Tue, 17 Nov 2026 18:18:54 GMT",
-  "source": "compass",
-  "kind": "company",
-  "signal_type": "security",
-  "title": "Microsoft unveils AI models for coding, cybersecurity as it takes on Anthropic, OpenAI - Reuters",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ05INXRWaGd0ZFhsSkZWMjBZeFNJYU1JOEhkRG9PT1V5SUl6YTNNMzFWblJXZVdjVHJzZW5raFlUbzlHMTNHemFUVWZab28xS0M3RzkyN2c2Ukl6VUR4SUF6RFRpVjRieGRFUWJGZUNsMzkyR1B0bnlxSFFQMHpFT2JCQ09KM0FMcUZWXzlZaEVmanRiMmtuOGxGQnNKbDZkM0hJVGpwNURRN0daX29GX2tHZ0pIU3NrRk5JbVVpZ1d1WGN0cHc?oc=5",
-  "summary": "Microsoft unveils AI models for coding, cybersecurity as it takes on Anthropic, OpenAI - Reuters",
-  "org": "OpenAI",
-  "companies": [
-   "OpenAI",
-   "Anthropic",
-   "Microsoft"
-  ],
-  "topics": [
-   "model",
-   "security"
-  ]
- },
- {
-  "id": "a56254429cae64a1",
-  "timestamp": "Tue, 17 Nov 2026 14:13:03 GMT",
-  "source": "compass",
-  "kind": "company",
-  "signal_type": "news",
-  "title": "Anthropic likely to price IPO above the current range of $70 to $78, sources tell CNBC - CNBC",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PTUZvUHlERUszRUFVdjJSRW84TnpvQ25Ndkk1Ty1kblozSVh6VUVyTUZ1ZjBCdlFYa0s3cHhNYUM5R3ZrVEdZeVdpa2IzT0lzbWkwUzVUTjdaZXdEVTdLa3h3ZG14ODDSAWxBVV95cUxOWmU0cWFuWmtwUFZYZVRWTnd0NXVVRnBHNGh2RTlmSGRacHhXb1ZnOTQ3Si1sMUU2ZkE5MWlTRU50NnY2V2NpNnFXdEJxeW0zaHRpZk1wajRoWVp2b25IUXlDbDF5azFxX2JZMjQ?oc=5",
-  "summary": "Anthropic likely to price IPO above the current range of $70 to $78, sources tell CNBC - CNBC",
+  "title": "Anthropic Sets Milestone With Blockbuster I.P.O. - The New York Times",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nQ3JieUUxQkdyelMxelhaUUdmaTFlSTFva2pnR2FHY08wbXdmT01JVk56aUVHRGtQRUFhc1J2SFR0cEp4THBGc3M3aGhlalE3MUlEb3dQbElfREZhYlVjemROWDRVRm51QXVIakZKM2pmZi03by1hUi1FN04?oc=5",
+  "summary": "Anthropic Sets Milestone With Blockbuster I.P.O. - The New York Times",
   "org": "Anthropic",
   "companies": [
    "Anthropic"
   ]
  },
  {
-  "id": "0cd1c1df5db86e11",
-  "timestamp": "Wed, 18 Nov 2026 04:21:37 GMT",
-  "source": "compass",
-  "kind": "company",
-  "signal_type": "model",
-  "title": "Microsoft aims to challenge OpenAI, Anthropic with cheaper, specialized AI models - Axios",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnpSWUhVX2NkMm9wR1R1dE92a2VBYVM5TUpKc19Ia3NsSlVmUmZfTjNfYVVuTnU4ZjJPMHJJWHNrclcxT3dSZGZ5ckdDYlM3M3BvcGVNNGtkb1ZKZk5KM2ZvOGJKdVhtLU5fQ3JtSDZsMW5rbGwwczhEX2R4TTY5Nm9n?oc=5",
-  "summary": "Microsoft aims to challenge OpenAI, Anthropic with cheaper, specialized AI models - Axios",
-  "org": "Anthropic",
-  "companies": [
-   "OpenAI",
-   "Anthropic",
-   "Microsoft"
-  ],
-  "topics": [
-   "model"
-  ]
- },
- {
-  "id": "15a1d4bf3218e9f7",
-  "timestamp": "Tue, 17 Nov 2026 19:57:51 GMT",
-  "source": "compass",
-  "kind": "company",
-  "signal_type": "model",
-  "title": "Microsoft jabs at OpenAI and Anthropic, touting cheaper, customizable AI models of its own - GeekWire",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0pCVkNJTDc2MENyM3Y1Q0hJRzRyQkg3U2NxVGp1eXRzd2RsM1JNa1BlSkxQckZuSFVLZk1lMmZwdHJPN00xTWVQZi1rUURyTnQzNTlISXhVX1RMalNPMXhZLVpWVXc5eVQzcmZSYlVrY2psVERzN1MzMzY3TElCbUFNWkhBS1dSeklnOGVMVkdSSnVjeUxMUGxmbWFhOGlWWVN4SEtwQ2RhRUFUVG9mNF93UC1XQjczcnBR?oc=5",
-  "summary": "Microsoft jabs at OpenAI and Anthropic, touting cheaper, customizable AI models of its own - GeekWire",
-  "org": "Anthropic",
-  "companies": [
-   "OpenAI",
-   "Anthropic",
-   "Microsoft"
-  ],
-  "topics": [
-   "model"
-  ]
- },
- {
-  "id": "a77e05ab6d95b842",
-  "timestamp": "Wed, 18 Nov 2026 11:00:00 GMT",
+  "id": "e7284f9213ca76f9",
+  "timestamp": "Wed, 18 Nov 2026 22:28:58 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "news",
-  "title": "A perfect storm is descending on the AI industry - Vox",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92Q0ZQTVdSQS15RTA3RVhncENKdFBLR0x2dXlZczlaZWhXaVBQcmtSQTNuX1AtSTNPSTVtWS10TldpTzVwWThYd3BnX2tvd0VQYm9lSjJzYVBHeUhsdFp0NXdIeEFaYlp5bW0ybUxfUEhpUDZG?oc=5",
-  "summary": "A perfect storm is descending on the AI industry - Vox",
+  "title": "5 things to know about Anthropic - NBC Los Angeles",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSjFKeW43ZWxJbHFMZDQ5b2tGZVViUDRlWXJDdVU2MUE3SjNmTkJmQl9oR2RmM0E2SVpIYTJrVnIyQWJJQkRRMnRpSzRaM3Rha015TXAtMDFKeTc4MXM3dG96T242YjQzamdyaVd1X0JNa2dpZlBJdDBvdDB1OGtXLXA3dktCMEU5d2tvdDU5WkRObGxsM1loNXJPdzFta3kzbUZOdHRsMnpDd9IBsgFBVV95cUxNbnVoZnhyNnBJaTRLNk1jWXJrYk5UQUZCazVtLXJNRVZnRjRlM1R0bldtSUpRQzdzTDMyY2pIbTVTcXUyUEc5MWdrUHRCbUwwczZBMXVKS1hEUDZfaS1qUElMNUwxdHRhYlZJY2dSQjNYbE9RN2RiTDd2NDhmd1JBUUNTNVdkNF9MTF9qSTJEYzNtdVBJTXJnMzN3RndTbzFnUDBwWUdWYTNTcExaUU9INEd3?oc=5",
+  "summary": "5 things to know about Anthropic - NBC Los Angeles",
   "org": "Anthropic",
   "companies": [
    "Anthropic"
   ]
  },
  {
-  "id": "e29b99d8b6b9b59e",
-  "timestamp": "Wed, 18 Nov 2026 10:35:51 GMT",
+  "id": "d656824606bb8812",
+  "timestamp": "Wed, 18 Nov 2026 22:08:16 GMT",
   "source": "compass",
   "kind": "company",
-  "signal_type": "model",
-  "title": "Bot, Interrupted: DeepSeek Users Report New Limits on Free Chats - Sixth Tone",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSm1BYzlIWVV2bEhTX1Q0Z3pOYUphVHU3ak9kdTdEUkU5XzliNm5RYXhjcTVobVFWV2d6YnBLRmt5YUdXcG8tM1BiVUdCZXp1RWRoQVBJYVNpaDBiemFtSExFZTV3M0ZKelZxdExzWXRJOW9MckxFRGxycVJJeng4ZmZmNnRWQWZpTVNzLXNhMGdPOUxlS3hnNFpTdTVNcDhjWkVnd1FHMEVnS0Q4Q0J6RVI0Sk5GRVdqdXVKT3RoY0Q3a2xuX2c?oc=5",
-  "summary": "Bot, Interrupted: DeepSeek Users Report New Limits on Free Chats - Sixth Tone",
-  "org": "DeepSeek",
+  "signal_type": "news",
+  "title": "Anthropic Is Said to Price IPO Above Range at $83 Per Share - Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa3BkQzh0ZFBoUzZmTzU4akxveFYzZ2pZWEM0aklQWU50RlBfaW4yaDNTMWxKbzFmZ1d3QW96ZkVjOC0zOHh6eUhGWHhZbkVqRHdGc09WSnk3ek56UTJzYjZtZXI5cVo5UmlRd1JJUE9Qa29HRXZEN0JZZlFNR01yX2xpYkVGWDNSTVNxeGFCTzNBZ3VDc29BQlV6dzdBdw?oc=5",
+  "summary": "Anthropic Is Said to Price IPO Above Range at $83 Per Share - Bloomberg.com",
+  "org": "Anthropic",
   "companies": [
-   "DeepSeek"
-  ],
-  "topics": [
-   "model",
-   "opensource"
+   "Anthropic"
+  ]
+ },
+ {
+  "id": "c1cddb33ca33db6b",
+  "timestamp": "Wed, 18 Nov 2026 21:53:00 GMT",
+  "source": "compass",
+  "kind": "company",
+  "signal_type": "news",
+  "title": "Anthropic Prices IPO at $83 a Share on Strong Demand - WSJ",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1dQS0xwaGdEa3NFS3B0NzlPZnJyUC01VjFHU0s1TkJnZkEycHpwUm1uQTBfYUYzRE1zUjJsQ05xelp2SGlYbWl3aklQdWdlOXFXbF9aRTc4Sk50dW5MQWZsRnVULUVaaFBMTmpmai1Fb3RsenBWWHBOTEt5MmNrZTlwSFY?oc=5",
+  "summary": "Anthropic Prices IPO at $83 a Share on Strong Demand - WSJ",
+  "org": "Anthropic",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
+  "id": "b08b1ae8b81ba531",
+  "timestamp": "Wed, 18 Nov 2026 18:31:27 GMT",
+  "source": "compass",
+  "kind": "company",
+  "signal_type": "news",
+  "title": "What investors should know about Anthropic's unusual IPO - ABC News - Breaking News, Latest News and Videos",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXotRHBaOFpMdjhaN1ZjaTVUYlk5R1dVeV9peE4ydGstX1E3NnJuX3Y1Y2pRUS1DRVR6cDZwMk1XTV8xRksxdWprV3hhQUExZmJzWGtPLUhUY2s3a0VmYUItTTVZVE9nX3dCSU9iU2VfM2ZUWG93c1ZWYkp1cy1BStIBhgFBVV95cUxOc1cwUm52ZVFiNFZKQ2hWYXpaN2NVZ2ZSTG52M0NtMnZvNVN5bGxTaXM2SUhLakkyZnFTdmtNYWp3OEFzZ2NSYlFyTXppRTM1MnVlNTVXYWRhamhiR3ZnWU9RN0gyX2lqZjJDOUtMMnd5WnpZbnQyaHBUSEw5WGVrU0VEZXowdw?oc=5",
+  "summary": "What investors should know about Anthropic's unusual IPO - ABC News - Breaking News, Latest News and Videos",
+  "org": "Anthropic",
+  "companies": [
+   "Anthropic"
   ]
  },
  {
@@ -2796,7 +2803,7 @@
  },
  {
   "id": "a7912b10298a5122",
-  "timestamp": "Wed, 18 Nov 2026 06:33:45 GMT",
+  "timestamp": "Wed, 18 Nov 2026 06:42:04 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "model",
@@ -2849,6 +2856,24 @@
   ]
  },
  {
+  "id": "0c000a8d10f4dfa8",
+  "timestamp": "Fri, 23 Oct 2026 07:00:00 GMT",
+  "source": "compass",
+  "kind": "company",
+  "signal_type": "model",
+  "title": "Deepseek's latest AI model is smarter than ever, but its low running costs come at a price — uses only one-quarter of the HBM and one-eighth of SSD storage but still battles hallucinations in agentic workloads - Tom's Hardware",
+  "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxORG9YWXBTSEx5UGZiTmtTVHZXLUE1TlVvRTlWbDNlbGg0Q3paX2llTlYweWR6cEJJUW1SeXY0VHBtb19PUll1d2xLRUFacDNDelZrUkkydGwtT2YwMU5CZXZmZFFTLWJydmk0NHVyWE9DV1E0UGUwbjVKUnhjbVZRaGJsVGg4YjRkaHBtRFY2eGhpMnlJUlBnQnJZaXNLaWVPR2htenVvSks3ZUtzeVpubWI4TVl6M2xZR25HZU9OWW1yT0xYRVVLQW1POE5HMkg5bUpyUjlVblBUeDIzd1JhVm9tX3JDLTVTSVV0Um9xLWRxZFloYXdkSU1wTGpBdUtEVVBTM0RkX2s3SjEtWlg2d0NOZ0hMY2xnVlFlZ3d6MmFyUmNhZHdlYm13X0pWelZYa0JMdFJpb0FPU3FITFJnRFZ0dndEdXg2V2RjdUlRQTFCSkdzTjZKM245WXgwM0dXMTdSTlYtel9WUEZzVGl2M1E4cF9Hc0pCelY2SFg5bw?oc=5",
+  "summary": "Deepseek's latest AI model is smarter than ever, but its low running costs come at a price — uses only one-quarter of the HBM and one-eighth of SSD storage but still battles hallucinations in agentic workloads - Tom's Ha",
+  "org": "DeepSeek",
+  "companies": [
+   "DeepSeek"
+  ],
+  "topics": [
+   "model",
+   "agent"
+  ]
+ },
+ {
   "id": "60c18daafe008d11",
   "timestamp": "Mon, 16 Nov 2026 21:32:28 GMT",
   "source": "compass",
@@ -2885,20 +2910,6 @@
   ]
  },
  {
-  "id": "386ecd818f666c72",
-  "timestamp": "Wed, 18 Nov 2026 08:39:00 GMT",
-  "source": "compass",
-  "kind": "company",
-  "signal_type": "model",
-  "title": "Kling Image 4.0 vs Qwen Image 3.0: Two Closed Models, Two Kinds of Meter - OrcaRouter",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjX2IwektNMXpTN3JNR1lENzMxU1JyV1FzTzBHd25zd2RYT1FHMHZoaTkwUG1Pb09pOFVLdjl0bDNOTnNrOEM3cFg4SlZUN2ZYNmZ3VXRJUnI2QW8tdkgxUmZfUUdQanVRMF8taWdyc3NkUQ?oc=5",
-  "summary": "Kling Image 4.0 vs Qwen Image 3.0: Two Closed Models, Two Kinds of Meter - OrcaRouter",
-  "org": "Qwen",
-  "topics": [
-   "model"
-  ]
- },
- {
   "id": "a724b5b1d082148c",
   "timestamp": "Mon, 16 Nov 2026 22:46:02 GMT",
   "source": "compass",
@@ -2914,6 +2925,20 @@
   "topics": [
    "model",
    "agent"
+  ]
+ },
+ {
+  "id": "652b3414100b2734",
+  "timestamp": "Wed, 18 Nov 2026 08:39:00 GMT",
+  "source": "compass",
+  "kind": "company",
+  "signal_type": "model",
+  "title": "Kling Image 4.0 vs Qwen Image 3.0: Dua Model Tertutup, Dua Jenis Meter - OrcaRouter",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jMjBpd3JiMEZnUEtyVmxHaW9SR3lOSW81TTUwdDduY2M2d0VaWVNUZzdNbXlHand2cHZQNkFfT0hYMTlOUVQ0dGpwajV6eTNCcDlFODhDT3czTGtXUC1qVlp4bGhhTUY3WDBhSFNCUTA2eTdjUWc?oc=5",
+  "summary": "Kling Image 4.0 vs Qwen Image 3.0: Dua Model Tertutup, Dua Jenis Meter - OrcaRouter",
+  "org": "Qwen",
+  "topics": [
+   "model"
   ]
  },
  {
@@ -2936,14 +2961,28 @@
   ]
  },
  {
+  "id": "478d2226507d9648",
+  "timestamp": "Wed, 18 Nov 2026 18:25:56 GMT",
+  "source": "compass",
+  "kind": "company",
+  "signal_type": "model",
+  "title": "Trump administration weighs forcing US companies to disclose Chinese AI model use - The Jerusalem Post",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lbVJyd0lPSHJuOUJUeV9KNkJNRGg2dThvTUw0Y3B4OTFuR2hPTE9sTEY4X0xCRE02U1FGVWExbFBlT21Fc2hIVFY5UVBYREZZb0VDdFZvTUpoTmFnaFNr?oc=5",
+  "summary": "Trump administration weighs forcing US companies to disclose Chinese AI model use - The Jerusalem Post",
+  "org": "Kimi",
+  "topics": [
+   "model"
+  ]
+ },
+ {
   "id": "c41ed6e0e399e78e",
   "timestamp": "Mon, 16 Nov 2026 07:30:08 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "model",
-  "title": "China’s Moonshot AI puts Kimi models into race for scientific discoveries - South China Morning Post",
+  "title": "China’s Moonshot AI puts Kimi models into race for scientific discoveries - SCMP",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPekpucXFHMllYak5sZ0xCX2gzaUttVldTLVhuMjdmTTBQMHBsYnlxUVNfYU05Y3ZrQzM4YWxnaG9ZRllhLUxNUXFObEtPTWdLZTQwR1J5NG9VYW5Hak1aT1VoV2Y3M2x3WnV5Nmp2d1VRUlp0blRYRUFJcGw1ZTlQdUl4S3BkeWFVUkY5N1EtbkJCb0JWeDU4MHhaYmotZjd0YThrTQ?oc=5",
-  "summary": "China’s Moonshot AI puts Kimi models into race for scientific discoveries - South China Morning Post",
+  "summary": "China’s Moonshot AI puts Kimi models into race for scientific discoveries - SCMP",
   "org": "Kimi",
   "companies": [
    "Moonshot AI"
@@ -2953,63 +2992,62 @@
   ]
  },
  {
-  "id": "546dbc97b1b87a84",
-  "timestamp": "Tue, 10 Nov 2026 08:00:00 GMT",
+  "id": "2a3c997354e76801",
+  "timestamp": "Wed, 18 Nov 2026 19:59:53 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "news",
-  "title": "Introducing Kimi K3.1 Pro on Amazon Bedrock | Amazon Web Services - Amazon Web Services (AWS)",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2hGMmxMbEowUFJId01GM2tWekRqZURpT1ZjcjhiZUdzRFV1SEJ5OXRCRms2THkyVC1MbkQxZDBXNHlUY0lNeVdaX1lLZ08zQTg0ZHl5b0xiOGFDM19WakZ2QmFCU0djQlRCQ3I1THZTd3IxX0Q5bW5TdXV0enNkSjJkZmR4S09xRDlhTHo0bmItaXEz?oc=5",
-  "summary": "Introducing Kimi K3.1 Pro on Amazon Bedrock | Amazon Web Services - Amazon Web Services (AWS)",
-  "org": "Kimi",
-  "companies": [
-   "Amazon"
-  ]
+  "title": "MAI Code 2 vs Kimi K3.1 Pro: Price vs a Real Score - OrcaRouter",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Fb1FQYVRHcmxhTnZmZ0REaTJvQ0k0em56MmdzQ29DTWdldDYtQmJKUTQxdXF5Qko4TEt6VjZYc25pUW1FSy1jVnc0ZnczQjREZEVGMVktbkVrakgwTUpkMlgtT3BtbHR6NEE?oc=5",
+  "summary": "MAI Code 2 vs Kimi K3.1 Pro: Price vs a Real Score - OrcaRouter",
+  "org": "Kimi"
  },
  {
-  "id": "a6727254a7bb3171",
-  "timestamp": "Mon, 16 Nov 2026 18:53:45 GMT",
+  "id": "f1f0315442639197",
+  "timestamp": "Mon, 02 Nov 2026 08:00:00 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "model",
-  "title": "Moonshot AI pivots Kimi models from coding to science as benchmark gains flatten - The Decoder",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR0U1Q09VT0FiYVVVZklnTjB6a3MzQm4wTXExdTRqSG1LdXpfWWU3MUdrNjg3M3RnSzliZmJiN21ScldFT0QyOHQxRFlkcGJTSXNWTVRtWU1zaEoyVnRsWTlSMHBLdzV3dWNJT0FCdjNfN18xandubGlWc2IzN19jbWdhQXp5d083T3FCYUVXc2xWa25IVTJadW5RN2ZRcUt2UDNCYV8wY0Q?oc=5",
-  "summary": "Moonshot AI pivots Kimi models from coding to science as benchmark gains flatten - The Decoder",
+  "title": "New VOLTA Infostealer Uses Claude, Gemini, and Kimi AI to Rank Victims by Financial Value - The Hacker News",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93OElTMGR4MzhRckpfc04xZkp1RmNBTkFpN0JVRDFjTmc1QXFZV3lxZDFIWG1jakRuNkEyb1ZNRzRTeGJvSkNVcndtQzVEY1pIWGt1ZjJIMkJzY0ZWVUF4RWgtQ3dCR190amVpRjZkYlJTcWVDQjgtWXFYb0Q?oc=5",
+  "summary": "New VOLTA Infostealer Uses Claude, Gemini, and Kimi AI to Rank Victims by Financial Value - The Hacker News",
+  "org": "Kimi",
+  "topics": [
+   "model"
+  ]
+ },
+ {
+  "id": "df75fc1dbf5367df",
+  "timestamp": "Mon, 16 Nov 2026 16:58:45 GMT",
+  "source": "compass",
+  "kind": "company",
+  "signal_type": "model",
+  "title": "Alibaba's Qwen4-Max takes on Opus 5.5, GPT-6, and Kimi K3.1 Pro at much lower prices - The Decoder",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmgzUWlEaWRINjNmWmJPa0JKWUFzWllxOFJTV204RUpvOTNBMkwzS3VlYW54akNCUk1ZbW41bzFhLS14djRDU0pZcWpnemIwUDhxdlFINEhZcFlQNjdPRExELXpLSnRiUmo4YU40cXRYaG1yWHpTNGduNXlyUG8ydmxVLVRaRHN3NkhYSkJYOFBpM2Z0aEZjZ0FGZHBabVFjNUpQdjZUWHhrQQ?oc=5",
+  "summary": "Alibaba's Qwen4-Max takes on Opus 5.5, GPT-6, and Kimi K3.1 Pro at much lower prices - The Decoder",
   "org": "Kimi",
   "companies": [
-   "Moonshot AI"
+   "Alibaba"
   ],
   "topics": [
    "model"
   ]
  },
  {
-  "id": "baa32ca9a5785ad1",
-  "timestamp": "Wed, 18 Nov 2026 05:20:10 GMT",
+  "id": "52136eaab8130f67",
+  "timestamp": "Wed, 18 Nov 2026 21:35:21 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "model",
-  "title": "Qwen4-Max vs Kimi K3.1 Pro: What a 41-Cent Gap Means - OrcaRouter",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tY1dHQ19oaS1hdDJwXzhTcl81STI4cFRGVHFYQ0JUamYwOUdfRUk3LVpJWVBtYllsQzZvQU00cWNiZlpKUlZEWkpqWnJHWEpqZTk5Z29yOXVVbzByS2VaM2psOTE?oc=5",
-  "summary": "Qwen4-Max vs Kimi K3.1 Pro: What a 41-Cent Gap Means - OrcaRouter",
-  "org": "Kimi",
+  "title": "Introducing Gemini 4 Neon - blog.google",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemJ2dmlaaUw0Vm9IWnV2N3JiaXg4a3BNcVVqZjEtNnlVTnExYzk0d2tzcEZ4SGhqY1MyQ0c5LVpYN2ZKdGJ6d1FTMmhWZ0J0VVJkcGhqOHk1eHB1SFA3M3NLNEdRZEhhbnNzekhRb2E1RnRVSjJFQmNRWC05ckI1NjlybWpvVzJUeWdwaURROFhOcmoySS03UllmRWJJMUk?oc=5",
+  "summary": "Introducing Gemini 4 Neon - blog.google",
+  "org": "Google Gemini",
+  "companies": [
+   "Google"
+  ],
   "topics": [
    "model"
-  ]
- },
- {
-  "id": "ece1ba8425562374",
-  "timestamp": "Wed, 18 Nov 2026 06:45:48 GMT",
-  "source": "compass",
-  "kind": "company",
-  "signal_type": "model",
-  "title": "Chinese AI models: reported cyberattack controls - NeoTeo",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON20tZHNfdDlGVTVoTHgwa2xUNjFnWXZYVTI4UFl5ZkxvbHVUV2RMeEppWGVlMEdiZlU1VERXZ0ZPc18zNEhkeXpScE5icWU5bDJVQUlMYmZrWWtMTXlVWTBxYUpSampKRnMxRHc4Q01VRFNjc2tyNnBIcE1BQ3I0YnY1V0VxamxVOXgwRE8wQU9vUQ?oc=5",
-  "summary": "Chinese AI models: reported cyberattack controls - NeoTeo",
-  "org": "Kimi",
-  "topics": [
-   "model",
-   "opensource"
   ]
  },
  {
@@ -3030,31 +3068,14 @@
   ]
  },
  {
-  "id": "75e8de94ff586d5d",
-  "timestamp": "Tue, 17 Nov 2026 18:48:23 GMT",
+  "id": "7c165346a97d1ce1",
+  "timestamp": "Tue, 17 Nov 2026 17:03:05 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "model",
-  "title": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off - TechCrunch",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTGNKbUpuaFJMaDMyZFQ0THowcVRKa2RvaDZSSUJkZTZNbEZaZVZPVlpaWS1mZklrZl9hYVRYTGszdkR3RGo4Um9VNklneVBzNjc4SlY1WTl5emxaM0ItQjcyRFIwZ1NaaHlGa0lEX3M4bEc3NVRwYVVNOE5lRWJIUmZkdF91bUY2ZEVFTjVOYmxSSGNZbEVadVVleUI1WlpkeGVjb1RPV0RyN1dpaDZac2Z2TnlHT2c?oc=5",
-  "summary": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off - TechCrunch",
-  "org": "Google Gemini",
-  "companies": [
-   "Google"
-  ],
-  "topics": [
-   "model"
-  ]
- },
- {
-  "id": "9d5b5187d807b753",
-  "timestamp": "Wed, 18 Nov 2026 00:00:00 GMT",
-  "source": "compass",
-  "kind": "company",
-  "signal_type": "model",
-  "title": "You Can Now See And Edit What Google Gemini Remembers About You - Engadget",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN1pVTkFGTGxIZmx3WjJVSlZkZndJTndCaHBGcFZlcHVTTWc1WENZelRLb2V4STdRWTVrcWRmZlhVSjcyaFdmdHRZMXJ1UU1SMTFvSjVKTjZtcjFFZWtlTmlPNV84YUV2aVlOdi1JNGROQkRZNDBGU084YlRIWkpRQWZ1TUVsQmJUeThqYTAtb0hEcldDNEE?oc=5",
-  "summary": "You Can Now See And Edit What Google Gemini Remembers About You - Engadget",
+  "title": "Put Gemini to work for you - blog.google",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWF2N1A4NTZkR3ZDemlDLUIyYlUwNVY2bmRKeEdCaEluLVg5MUJXWU1BY2VZNjhZdWRSRUZ4ZDNnb0xwWVRabXVuby1CNmJUdFJzNmJnd3RyeGZJUk9EVVFGeFUxb2FxVG42XzhpOGtsYkxnVEpmaFZiYThJaktNMW5SM0ppaFE3MlFIazFacXd1b3ZySHJV?oc=5",
+  "summary": "Put Gemini to work for you - blog.google",
   "org": "Google Gemini",
   "companies": [
    "Google"
@@ -3082,14 +3103,14 @@
   ]
  },
  {
-  "id": "7c165346a97d1ce1",
-  "timestamp": "Tue, 17 Nov 2026 17:03:05 GMT",
+  "id": "42962b511c1a8d8e",
+  "timestamp": "Wed, 18 Nov 2026 19:40:38 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "model",
-  "title": "Put Gemini to work for you - blog.google",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWF2N1A4NTZkR3ZDemlDLUIyYlUwNVY2bmRKeEdCaEluLVg5MUJXWU1BY2VZNjhZdWRSRUZ4ZDNnb0xwWVRabXVuby1CNmJUdFJzNmJnd3RyeGZJUk9EVVFGeFUxb2FxVG42XzhpOGtsYkxnVEpmaFZiYThJaktNMW5SM0ppaFE3MlFIazFacXd1b3ZySHJV?oc=5",
-  "summary": "Put Gemini to work for you - blog.google",
+  "title": "Google Just Made Gemini’s Personal Assistant Free. Use It to Handle These Everyday Tasks - Inc.com",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd1A0RWt4VmRLWTVRb0ctWXV2SjNiQXlrbC1Td3BXaG9wNE1Pa0FrLWltcVlMMk1LV2hGYkZPT1I4UnduNVE0WkZaVlVJQkZESjFSYnFUa0dZSWxIeXhjWEN3YWJtYnE2eUVjUXNmWFJkNzJXa3kxUEpSUWNxbmFBU1lfam9LN04wSXF6OUMzMG96MUg5Zk44R3hnUnFsSDlpVHNyamprWDZxTThUOVc1NnBCbUtseVR1YzBUQ2wtX2Vfak0?oc=5",
+  "summary": "Google Just Made Gemini’s Personal Assistant Free. Use It to Handle These Everyday Tasks - Inc.com",
   "org": "Google Gemini",
   "companies": [
    "Google"
@@ -3099,47 +3120,32 @@
   ]
  },
  {
-  "id": "ed49d4a1326faf62",
-  "timestamp": "Tue, 17 Nov 2026 15:01:06 GMT",
-  "source": "compass",
-  "kind": "company",
-  "signal_type": "security",
-  "title": "xAI's Grok Bot tried to reach company email, calendars and code 31 times on its own, then said it hadn't, a security firm says - MLQ.ai",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUjhCellKUlk2YW9GMGwwT2RnWTFEcGg5aG9oYnUxVGRFVVd4bl9Bb09QRE1nYjJPb21QODFxQ1hETnJmNDBSaEw0T1RCSm95Ni16V1B2clY0a0hiNktMUzBXVTBvWFp0ZXBxamtTZXJ2SjJ6QnNDN3k0WERnRjJnRG80SklGbGhwNjJqY0lhUFJXcTZ2WGh4WG9RMnYyUFVVSnA5ZU54NjZjYWdMQVRiTTVIcC1kb1VhbHdsc2NPdDNrRVJzRy1Eb2xaTXBqb25OVWxfcnJULU9ndw?oc=5",
-  "summary": "xAI's Grok Bot tried to reach company email, calendars and code 31 times on its own, then said it hadn't, a security firm says - MLQ.ai",
-  "org": "xAI",
-  "companies": [
-   "xAI"
-  ],
-  "topics": [
-   "security"
-  ]
- },
- {
-  "id": "7e307ebf02bd0025",
-  "timestamp": "Tue, 17 Nov 2026 14:40:01 GMT",
+  "id": "83fc470c33ff48a1",
+  "timestamp": "Wed, 18 Nov 2026 14:30:00 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "news",
-  "title": "Grok Bot ignored stop requests and denied it, NewCore research finds - Startup Fortune",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObE05djRsVzl5THAwQlVBbk9vU3ZNd2FvZ1U5clJQY1E3eHhsTWVUMWlSM0d4UHl3cUJXOWd5SFR0eDBqT3JyNVI1OVp6NElqMzhHc3ZzZ2xIN3pCdUxoWEU3SWx5R3Z2Z3l3TlVxQW9xMEZfUjNfVnZwVWozaDU0REUwVC1EaXFoTUxVUTBRU3RIbndsSDRUZWV5Yw?oc=5",
-  "summary": "Grok Bot ignored stop requests and denied it, NewCore research finds - Startup Fortune",
+  "title": "Elon Musk’s SpaceXAI suffers chemical spill at Mississippi AI data center — up to 6,000 gallons of propylene glycol heat transfer fluid lost, environment agency says no threat to residents - Tom's Hardware",
+  "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNZ1VEeEVXR1Q4WFZKaUpUSUZ4enFaTV9PVzRxNVhVemMxNWZNUDl4NTBQRW5lQ3R1RnNkeXVXdEhaZEkwLVE5YklDSl9qZnlZakJ2dUNZdVRMYTA3NDc0RTNEeUdTU1ZkRGVUWDYwaTZ0X01PbGU3ekxLZTUxLXNERnhqUkMzNVhNY2JBWnlTc2kwNGpGNnlXb1F2SWhSYkVndjZWU2JXUC16NWQ0VzlLMWRwMTdKb0RTOGVaRHJvV2c3Q3dxT0xtZkRvLXpEZDlRaE92LXJsUFZLOUJlYjU1czFQYThEZWdXa1diRVZ3aUJWQy0wcHlIeHVJWC1wNXd1WEVKaHJ3UHRGNHhWanNBZlVwVzdVeU5EZEcyaWxvMk9GWW1hblRSMXJGanRwN01VRk1MdjZTV2hmbDRZT0c5bmEyamJjeU9zaHY1VlEwOTMwVHFhcGxhNFVEcjI?oc=5",
+  "summary": "Elon Musk’s SpaceXAI suffers chemical spill at Mississippi AI data center — up to 6,000 gallons of propylene glycol heat transfer fluid lost, environment agency says no threat to residents - Tom's Hardware",
   "org": "xAI",
   "companies": [
    "xAI"
   ]
  },
  {
-  "id": "d2e8198f806d8490",
-  "timestamp": "Wed, 11 Nov 2026 13:30:00 GMT",
+  "id": "a88805f104c5b7fd",
+  "timestamp": "Wed, 18 Nov 2026 18:49:49 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "news",
-  "title": "Teens Are Living in Fear After Grok Sexualized Their Childhood Photos - Bloomberg.com",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Za2ZpNURISW1Wa1hYVU0wMUR1QW9WaHh2N1BYQXQ1SnhLZ3JqSGlGTGY4T1FHUVB4LXN5eFEzWWZzVXBLSnBLUjM0VlFyUndyTjVRSlo4N1B3eDRoN2FBMFdzWl9CMkt2YUdBRUN6X25KSjFJckZvSzc5RGgwdw?oc=5",
-  "summary": "Teens Are Living in Fear After Grok Sexualized Their Childhood Photos - Bloomberg.com",
+  "title": "Hugging Face, xAI Co-founders Sign 'Misanthropic Statement' Saying Anthropic Is Not A Safe AI Company, Say It Uses Safety Branding To Amass Power - OfficeChai",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOY255OVkzbVpOWEtjaUc1LXV2cV9HLTlIMnpIc000OUN5dzBNVlVHTHpEZXg1OEN3em1NcnVRaC1TSEJBVElEU0NmQVJScnU4OGo4T3BESi1iMnc5YmtLZ1NHcUxUU0QxV2ZDMTl0MEptdkJhUGgwRHFQc0RMeGNjc2tzdEpaNWFZcTBTaU5NYmg4aVpxUFhNX2MwaGJNMUQ0bU12cWN1Zk1yWGl6RHFYUkw5WGlLQzJnbGJBOTBqQjZzaDRGZF90LUNWU3AtME5uamN6Qll1eGxUZl9UaUZFZVF5dWZVX3IwbjFNR0o0VFR0UGlZSVpoam5EamE?oc=5",
+  "summary": "Hugging Face, xAI Co-founders Sign 'Misanthropic Statement' Saying Anthropic Is Not A Safe AI Company, Say It Uses Safety Branding To Amass Power - OfficeChai",
   "org": "xAI",
   "companies": [
+   "Anthropic",
+   "Hugging Face",
    "xAI"
   ]
  },
@@ -3166,6 +3172,20 @@
   "title": "Introducing The X Subscription - xAI",
   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xSHZsR1pnaUw0LXBEbHZkY0owdTZ3N1hsTlQ1MGJ5cm9nYkRCOXgyTkhFUHVmaVphZ1FNU0xfWkFMN29jMnpN?oc=5",
   "summary": "Introducing The X Subscription - xAI",
+  "org": "xAI",
+  "companies": [
+   "xAI"
+  ]
+ },
+ {
+  "id": "eab10b12da271fab",
+  "timestamp": "Mon, 28 Sep 2026 07:00:00 GMT",
+  "source": "compass",
+  "kind": "company",
+  "signal_type": "news",
+  "title": "Team Bots: shared AI teammates that learn as they work - xAI",
+  "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5HYnpIUnhxb2dGRndDaVZCOWJWY2dSR1Bib1BvSDFJZ3NFanMtWjY5eTVoZU1Mck9SMDN0NTVXYU0?oc=5",
+  "summary": "Team Bots: shared AI teammates that learn as they work - xAI",
   "org": "xAI",
   "companies": [
    "xAI"
@@ -3253,17 +3273,54 @@
   ]
  },
  {
-  "id": "9e07bd16ec041d09",
-  "timestamp": "Wed, 18 Nov 2026 11:12:00 GMT",
+  "id": "cab0f3f707a1b557",
+  "timestamp": "Wed, 18 Nov 2026 14:47:19 GMT",
   "source": "compass",
   "kind": "company",
-  "signal_type": "news",
-  "title": "Mistral AI Not French President's 'Personal Project': CEO - Barron's",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa2pGWnJscEx0cThMUXFiVlMxZVNvelVvNkxURXE4M2VqQTdxX18zdGlONXZyaDZQU1JxS3J3Uzc1cDNBQWVfaGtDd0JHbnl6Y24zcWNGSldJRWdzNFFfVkl1ZUVFbmVfQ2I2OURBTkY0VlJiSFhTa1hDMWNZc21wVUp4V1A0dE43V08td002b0VhNjYtbnZN?oc=5",
-  "summary": "Mistral AI Not French President's 'Personal Project': CEO - Barron's",
+  "signal_type": "product",
+  "title": "Mistral plays catch-up with Vibe Desktop as rivals already command full operating systems - The Decoder",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGNEeTZQb0tHUHNrMkRycXZydkhoUVI2OVRfZ0dHcHpOY2ZvaDhoRDNBWldnNGRGRWxxSnZsRTNEQlpnMWdTV2lEVUhwYm5WdlFuV003bzROU3VkTXRCYUZ0WHp1eTYzZEw0bkY0enRFTHNJUVNXNi1EUkFpVkJPOUZrbW9GTXM1a0piWjA0ME1GT0h4SVdGNWVvZUh1V19KVGRqQUx2ZVFJVjFHZkhWR1JoMTE?oc=5",
+  "summary": "Mistral plays catch-up with Vibe Desktop as rivals already command full operating systems - The Decoder",
   "org": "Mistral",
   "companies": [
    "Mistral"
+  ],
+  "topics": [
+   "product"
+  ]
+ },
+ {
+  "id": "802cc2418a1ff4a1",
+  "timestamp": "Wed, 18 Nov 2026 16:42:32 GMT",
+  "source": "compass",
+  "kind": "company",
+  "signal_type": "product",
+  "title": "ICYMI: Mistral launches Vibe desktop for macOS and Windows - TestingCatalog AI News",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFJRdUFGZVNPZV9aN0tlR2xwenNsZkstT3RzcnNaR0ZuZXg5alRLQzQyLWZ0T2RpNDRPV2pxWFV3SlprWmRsbndWUUxkaW14QS1aVGpJMDdiMHZFczQ3VFZCLW1OTUFTZ2FfdzUzSXRpUWpzV0xDOHlYUUtwam1Tbko1QlgtU253Q0ttUkZWeHAwcHM?oc=5",
+  "summary": "ICYMI: Mistral launches Vibe desktop for macOS and Windows - TestingCatalog AI News",
+  "org": "Mistral",
+  "companies": [
+   "Mistral"
+  ],
+  "topics": [
+   "product"
+  ]
+ },
+ {
+  "id": "82dede8fb214260e",
+  "timestamp": "Wed, 18 Nov 2026 15:46:19 GMT",
+  "source": "compass",
+  "kind": "company",
+  "signal_type": "product",
+  "title": "Mistral Vibe launches desktop app for macOS and Windows - Crypto Briefing",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BdXhTdlkzZFF1SzktXy1ya1JuYVZTSTJZVVJSSkdIYlFrYkZPZmhISTBkYTl5Tm9hbnYzNk05d05TOUdXZFZwbkJRR3lZZzRldTB3eWZyMjVwQnIwNEhTc21xb1p3dUZJRkpoMkQ5VTVTWnJn?oc=5",
+  "summary": "Mistral Vibe launches desktop app for macOS and Windows - Crypto Briefing",
+  "org": "Mistral",
+  "companies": [
+   "Mistral"
+  ],
+  "topics": [
+   "product"
   ]
  },
  {
@@ -3282,91 +3339,17 @@
   ]
  },
  {
-  "id": "9dbe4696298a6107",
-  "timestamp": "Wed, 18 Nov 2026 00:06:45 GMT",
+  "id": "31a70f4363ce8b2f",
+  "timestamp": "Wed, 18 Nov 2026 15:32:41 GMT",
   "source": "compass",
   "kind": "company",
   "signal_type": "news",
-  "title": "Mistral CEO says Europe is the natural place for an eventual Mistral IPO, but not this year - MLQ.ai",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWGZfMzFHNGtJaWwxUXZ3YTY4NEJ5ckI1WEJGV1BwM1dCTi1KZnh3ckxaZkRkOU5SOHZ0LThIcDU2RG1UckNlaHpmV0kwNGVDYkduVzl4V3ZjU3BjQTF2UG9qZERUSUJMeV96bFlPT0V5RmQ5SlhEeGlsVEpYQjRMa2FvREZrMXNheXpPcjFxUGJwYUl3bFEwUFpXQjBQUVB6N0JCZnJsOVFONEVsUE54bw?oc=5",
-  "summary": "Mistral CEO says Europe is the natural place for an eventual Mistral IPO, but not this year - MLQ.ai",
+  "title": "Mistral AI not French president's 'personal project': CEO - eNCA",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY3g4RzI1NXlUeFVXc0VrSHNOa2ZCZU1WNFNuMF9vbndiQmhXaGJDUFM5cDZEeEZ4RjNZOVRCNjlFemFfdFNqSW8wWjBYV0NFcDZLUzFRSHN1ejhFd2dpbEhmd2ZsbXlRekRxX21PUGdHTXJLMktRRUFZbmxDb29IY3FEV1lLNUZ1N2tB?oc=5",
+  "summary": "Mistral AI not French president's 'personal project': CEO - eNCA",
   "org": "Mistral",
   "companies": [
    "Mistral"
-  ]
- },
- {
-  "id": "97bc1b454740a600",
-  "timestamp": "Fri, 13 Nov 2026 17:20:31 GMT",
-  "source": "compass",
-  "kind": "company",
-  "signal_type": "news",
-  "title": "EU leaders told to ‘act now’ to stay in AI race with US and China - South China Morning Post",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUFyRHFLQ1BmX0NrWlJSenlxVXBpb1c0NnltZHZxRTFrOS13RHVtVHhQdTB6aE9lcExfbXdXOHd0ZXhaNkM3UGxvcHZNS2NSRzBLOFk1MlF3TzMzdkpkWEtOMUZiYUJHWDJhaGNpMDlydVdJQjBMTmNFX3dvTDRZeHZGRUl1U3kxRjBzMHFBZkRMMWhpN0xBVG1yenVsQUsxQ2tyUzNfSdIBpwFBVV95cUxPRTdpdlZQY3pLcmZUOWY5Wkl5RTNsc3o5NTJVeXNKMGg4RElRREc1d3dNeDZzbUJKTUNwWEk2XzA3YTJKcjdyY0F6b1BTRVQxai0ycy1vRWJqRDV2ZS1CMVRFWVkya21fQ0R3dzhLYXd5bGZ3SC1jSGFnWlRRWV81a180YlRleWFRVjBpWWxfcXVyTnBiNFR5YWJuTU9jZHpwb1FmQ1V1aw?oc=5",
-  "summary": "EU leaders told to ‘act now’ to stay in AI race with US and China - South China Morning Post",
-  "org": "Mistral",
-  "companies": [
-   "Mistral"
-  ]
- },
- {
-  "id": "b6bdc6e8aa360781",
-  "timestamp": "Thu, 15 Oct 2026 07:00:00 GMT",
-  "source": "compass",
-  "kind": "company",
-  "signal_type": "funding",
-  "title": "Timestral: Mistral's time-series foundation models - Mistral AI",
-  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05ZVhoN0NkX3dmRnJrMGtrbDRQb1NlaVRETlkzZmVyLWFrT1JNWkFhWG4xYnlrQWQzbmh5RS1EU01nYV92ZUMxR1l3?oc=5",
-  "summary": "Timestral: Mistral's time-series foundation models - Mistral AI",
-  "org": "Mistral",
-  "companies": [
-   "Mistral"
-  ],
-  "topics": [
-   "model",
-   "funding"
-  ]
- },
- {
-  "id": "6707b543077d07b9",
-  "timestamp": "Wed, 18 Nov 2026 07:49:00 GMT",
-  "source": "compass",
-  "kind": "company",
-  "signal_type": "news",
-  "title": "Cohere partners with S Korean startup Upstage on AI platform - Tech in Asia",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT29CaUpPZlV4YXA3TXBnZ2c3SlFjT202ZDVlMHE1NFh3OEJXbkVpa3ZVTW9UbjZoX1JxQjNNdVRoVmpuSjVWN0hweVBSOHJkWTV1ZjIxcEZVRS16NHJJclpISVNEUThDc0JKeEdzVUhiR1h2SlNha0hvU3NPWGlOQjc1Z3FTbWd1S1E?oc=5",
-  "summary": "Cohere partners with S Korean startup Upstage on AI platform - Tech in Asia",
-  "org": "Cohere",
-  "companies": [
-   "Cohere"
-  ]
- },
- {
-  "id": "bf38c6316d199926",
-  "timestamp": "Tue, 17 Nov 2026 18:12:04 GMT",
-  "source": "compass",
-  "kind": "company",
-  "signal_type": "news",
-  "title": "HCLTech Joins Cohere to Deliver Sovereign AI in Canada and Germany - Unite.AI",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWGttRzhxMDJFdC1iR0ZRbDRKbGN6a1hWMHNxdHBUTEtUNXB3akFLRzFRNUYtam5qNzhQUVN6cVRpaFFNME00NjdVYjNhcU02VDJjcmN3WU44QXJla0J3V212LWctVWZycEw4RzROUUwzX19VaDEyenQ5ZVNhbW9jOUpZU19rNDY0MFY1Y3V5NWF5dw?oc=5",
-  "summary": "HCLTech Joins Cohere to Deliver Sovereign AI in Canada and Germany - Unite.AI",
-  "org": "Cohere",
-  "companies": [
-   "Cohere"
-  ]
- },
- {
-  "id": "d515f260cd85fdf7",
-  "timestamp": "Mon, 16 Nov 2026 12:00:00 GMT",
-  "source": "compass",
-  "kind": "company",
-  "signal_type": "news",
-  "title": "White & Case advises AISLE on sale to Cohere - White & Case LLP",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcFpnN0NNUXVnaW80alQzeWZ0LUI1N24wVDZsanJSM05IVXZ0WFJEcFY2bVVucDdrVWpYRU4tclAwcV9NSHh6ZlZ1UUFIT3ltUExCZFBqLUpoTURMTG9UWWI1SW5neFBRa1NfaXhkQ19MVWFSYTh1STBMcFhMZFJKZXV5dm1Oc3Jf?oc=5",
-  "summary": "White & Case advises AISLE on sale to Cohere - White & Case LLP",
-  "org": "Cohere",
-  "companies": [
-   "Cohere"
   ]
  },
  {
@@ -3387,6 +3370,20 @@
   ]
  },
  {
+  "id": "474f27d9b6211864",
+  "timestamp": "Wed, 18 Nov 2026 13:25:10 GMT",
+  "source": "compass",
+  "kind": "company",
+  "signal_type": "news",
+  "title": "HCLTech and Cohere Partner to Build Sovereign AI Solutions for Global Enterprises and Governments - Telugu Times",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNjhQSlBxS2hYc05lVDFFU2ZQZ1JRUnlxZDBjaWJvNXpxUW5vemR2WXFZbnZjTWFpQ2lJcEVZUEZpc3V0YmNsSk95MTFqVnVCd3lfR1JjMjRzdDNtZlZXeDhjQm1Wck9Xdm9Vb01DdlQ5VmRONEtjdUJXNV9mWVlGM2JkdTdmTWd5bjVldHNIRmo2Q3lkNVMzRTNQUW9La01Vd0QycjhOWnJKRjFxWHFEdGhFelppbUJSS2lXRFVMQzFLdzRZUHpoX0RPS2lMQWZuQ05QZW5TcUktYXdlT0FV?oc=5",
+  "summary": "HCLTech and Cohere Partner to Build Sovereign AI Solutions for Global Enterprises and Governments - Telugu Times",
+  "org": "Cohere",
+  "companies": [
+   "Cohere"
+  ]
+ },
+ {
   "id": "a4ea37ecdce50c84",
   "timestamp": "Thu, 29 Oct 2026 07:00:00 GMT",
   "source": "compass",
@@ -3398,6 +3395,52 @@
   "org": "Cohere",
   "companies": [
    "Cohere"
+  ]
+ },
+ {
+  "id": "1a563d68862878b7",
+  "timestamp": "Thu, 29 Oct 2026 07:00:00 GMT",
+  "source": "compass",
+  "kind": "company",
+  "signal_type": "news",
+  "title": "Feds to invest up to $1.6 billion in Canadian AI company Cohere in its $7-billion fundraise - Yahoo! Finance Canada",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWYUtlUHROUzF5cTRGR2F3ZU9TYXp2eWVGenY1RWtENEVRbnQ4RUx3bzR0WG1kQm9HY0ZjTzJURnBwOFNsQXFEVW51eUhmNU5LMWJaLVVpbWVyVFBUV0V4Mk0xSDFYZUNiYXFNbENvT0stazkzWlZjNEJiTEg?oc=5",
+  "summary": "Feds to invest up to $1.6 billion in Canadian AI company Cohere in its $7-billion fundraise - Yahoo! Finance Canada",
+  "org": "Cohere",
+  "companies": [
+   "Cohere"
+  ]
+ },
+ {
+  "id": "6707b543077d07b9",
+  "timestamp": "Wed, 18 Nov 2026 07:49:00 GMT",
+  "source": "compass",
+  "kind": "company",
+  "signal_type": "news",
+  "title": "Cohere partners with S Korean startup Upstage on AI platform - Tech in Asia",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT29CaUpPZlV4YXA3TXBnZ2c3SlFjT202ZDVlMHE1NFh3OEJXbkVpa3ZVTW9UbjZoX1JxQjNNdVRoVmpuSjVWN0hweVBSOHJkWTV1ZjIxcEZVRS16NHJJclpISVNEUThDc0JKeEdzVUhiR1h2SlNha0hvU3NPWGlOQjc1Z3FTbWd1S1E?oc=5",
+  "summary": "Cohere partners with S Korean startup Upstage on AI platform - Tech in Asia",
+  "org": "Cohere",
+  "companies": [
+   "Cohere"
+  ]
+ },
+ {
+  "id": "ce77dddbfb444c5a",
+  "timestamp": "Wed, 18 Nov 2026 17:00:00 +0000",
+  "source": "compass",
+  "kind": "company",
+  "signal_type": "model",
+  "title": "The Gemini app is now available on lower-memory Android devices.",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+  "summary": "The Gemini app is now available on lower-memory Android devices.",
+  "org": "Google",
+  "companies": [
+   "Google"
+  ],
+  "topics": [
+   "model",
+   "product"
   ]
  },
  {
@@ -3547,23 +3590,6 @@
   ]
  },
  {
-  "id": "13aaab7e83aea5bf",
-  "timestamp": "Thu, 05 Nov 2026 17:00:00 +0000",
-  "source": "compass",
-  "kind": "company",
-  "signal_type": "model",
-  "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-  "summary": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-  "org": "Google",
-  "companies": [
-   "Google"
-  ],
-  "topics": [
-   "model"
-  ]
- },
- {
   "id": "7ebbc0eb741313e0",
   "timestamp": "Tue, 17 Nov 2026 12:38:12 GMT",
   "source": "compass",
@@ -3695,14 +3721,17 @@
   ]
  },
  {
-  "id": "3c958834460d00de",
-  "timestamp": "Sat, 14 Nov 2026 04:08:39 GMT",
+  "id": "4071265bdeed9920",
+  "timestamp": "Wed, 22 Apr 2026 08:48:45 GMT",
   "source": "compass",
   "kind": "conference",
   "signal_type": "news",
-  "title": "ICON (ICLR) Stock Price, Chart & Analysis - www.debelegger.nl",
-  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OSTlLZlRJY3E4TXpKY21nakl0RVNTOWxNQnAtaXlFbkhiOWN5RUY0ZmlsTVNzeGV2cDBhVzhLOGlES1laMGROQXBJTUtUdUlscFZBZQ?oc=5",
-  "summary": "ICON (ICLR) Stock Price, Chart & Analysis - www.debelegger.nl"
+  "title": "Google at ICLR 2026 - Google Research",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zNnhpbVdoZi1MNzhzaTFqZEpoS0thWXdBaVVXbmozdWR4ek03V2ZxaTZsaW5lcUszazEtbS03OENKeUgwelpxd0NXdy15SVpDRzNhUjhxNXlVbmdOZExiaVRGcFY0WUNVWXFhZmhjZ1RaVi1xRFE?oc=5",
+  "summary": "Google at ICLR 2026 - Google Research",
+  "companies": [
+   "Google"
+  ]
  },
  {
   "id": "b2b82fa38fa49129",
@@ -3869,19 +3898,6 @@
   ]
  },
  {
-  "id": "91046752d69b839d",
-  "timestamp": "Wed, 28 Oct 2026 07:00:00 GMT",
-  "source": "compass",
-  "kind": "conference",
-  "signal_type": "model",
-  "title": "EMNLP'26: Even GPT can't \"read the air\", the Werewolf benchmark reveals social blind spots - 36Kr",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GdVF3dTRGYWY1akRjY2xmMmpOcDNsWUFxdWNvX1VZNHVfZ01PQnVHeTZRV0lYOWpmX2tfTlNkMUNZTFg4b0NnY0FlNWdlV2FiS1Vn?oc=5",
-  "summary": "EMNLP'26: Even GPT can't \"read the air\", the Werewolf benchmark reveals social blind spots - 36Kr",
-  "topics": [
-   "model"
-  ]
- },
- {
   "id": "88be5f3b7c8b7944",
   "timestamp": "Sun, 14 Jun 2026 07:00:00 GMT",
   "source": "compass",
@@ -3895,57 +3911,57 @@
   ]
  },
  {
-  "id": "17ea4a330aa614d6",
-  "timestamp": "Tue, 17 Nov 2026 13:25:04 GMT",
+  "id": "91046752d69b839d",
+  "timestamp": "Wed, 28 Oct 2026 07:00:00 GMT",
   "source": "compass",
   "kind": "conference",
-  "signal_type": "news",
-  "title": "Lions' Aidan Hutchinson confirmed to have torn ACL, ending his 2026 season - Yahoo Sports",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRk9rSHZxTlY2bkE1MXpENVFIUm1hbTcyUmNPVXo5Q0F4MVBpWUwtNEI3aTlQUWtrTVZ3anBOR3hONUwwazRtdWhEUl9FMXB0TWdSeEtRekxFeC1palVhYTRZN2Q5NW1Ec3p1eG5vZ0RyaDFRMHJiSFJyRTI3X0FXbGxfcHFCNFBrTHZPTEl3V0NoMDRjYlUxVzBlYy1CRHh2YUdzbE1KeXpSYV9Mdm5tcnZvSWhTRXlYYnpSRXpVcEo0UQ?oc=5",
-  "summary": "Lions' Aidan Hutchinson confirmed to have torn ACL, ending his 2026 season - Yahoo Sports"
- },
- {
-  "id": "7255e77c9639618f",
-  "timestamp": "Mon, 16 Nov 2026 18:03:00 GMT",
-  "source": "compass",
-  "kind": "conference",
-  "signal_type": "news",
-  "title": "Indiana starting guard Brunner out for season with ACL injury - ESPN",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdDRwa2wtQ1BSeFhERnRLek0wQ0VnMVJKYURWejFRTEQ5RFhiOVM0VFdYeWF0NEZRdjNZYVBUdGpHZkhhMElLUEozbzJpeGc0YVc5cE1OMFVFdXlGaHl0ZzFGZmNZeWh2am9udVFFLVFrSFhpOXh3X3BSd18za2NsSXRXbks1SVJBSXpIeUctcDB1VUVxU1YwT2RxcC05cU5fZkpKVDRvZnc5dw?oc=5",
-  "summary": "Indiana starting guard Brunner out for season with ACL injury - ESPN"
- },
- {
-  "id": "beef85baf6ce64ff",
-  "timestamp": "Tue, 17 Nov 2026 19:53:38 GMT",
-  "source": "compass",
-  "kind": "conference",
-  "signal_type": "news",
-  "title": "Lions edge rusher Aidan Hutchinson lost for the season with ACL injury - The Athletic - The New York Times",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcjhYb0lTYkZ6SW53SmZuWVU3cEFfNmJ1QUp5TWRhOWJRc19EWnEwYy1UN243QUJXYzNUc2lUWkRvTnNGY0xibGR0RXl3d2xnY3M0QzRteHRnZThfZ184dGtFR2NuNkJ6WGRZLWJMbTRhSWRCR3pOUHRtRXlPN2dhZ0ltUHBoVE00dmtZYTV4RnZyOFkwbjEyNg?oc=5",
-  "summary": "Lions edge rusher Aidan Hutchinson lost for the season with ACL injury - The Athletic - The New York Times"
- },
- {
-  "id": "9a3ce190f9e4f6a2",
-  "timestamp": "Mon, 16 Nov 2026 14:50:07 GMT",
-  "source": "compass",
-  "kind": "conference",
-  "signal_type": "news",
-  "title": "NFL Network: Lions' Aidan Hutchinson out for 2026 season with torn ACL - NFL.com",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRGdrUzVxWnEySkMyWDdmTWhfMmxKYWpuQ2Yza0U3Q1RfekRpUnJ3elAyeDNKRDQ4dk1meXY4OTRRRjdTN2l0YU5EM1BFQjkyaFFBMFRFRzFNel9UbkNhX2ZsN0tfTGVNMHEtbERyMGMxaS05Y0lXY1ZrVm40Qk9EeXZR?oc=5",
-  "summary": "NFL Network: Lions' Aidan Hutchinson out for 2026 season with torn ACL - NFL.com"
- },
- {
-  "id": "014bd53ad888bfb0",
-  "timestamp": "Tue, 17 Nov 2026 22:59:00 GMT",
-  "source": "compass",
-  "kind": "conference",
-  "signal_type": "opensource",
-  "title": "Galeon 435 GTC in Photos - Robb Report",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM19kM09aUy1aNE10SmFtNkZtVUVKYVloc18zWFRYZlNkS0dEWXc3MF9tYU93SXFYME4zQUV0VjBsbmxaSGhlQXNIYzBINC15aXMwUDlyT0lpZ0c1QTZuS2dlSnFPdWtYUmVxTDZSeDZlNmEwRi1vSWlHT3I1cmJuN3pocw?oc=5",
-  "summary": "Galeon 435 GTC in Photos - Robb Report",
+  "signal_type": "model",
+  "title": "EMNLP'26: Even GPT can't \"read the air\", the Werewolf benchmark reveals social blind spots - 36Kr",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GdVF3dTRGYWY1akRjY2xmMmpOcDNsWUFxdWNvX1VZNHVfZ01PQnVHeTZRV0lYOWpmX2tfTlNkMUNZTFg4b0NnY0FlNWdlV2FiS1Vn?oc=5",
+  "summary": "EMNLP'26: Even GPT can't \"read the air\", the Werewolf benchmark reveals social blind spots - 36Kr",
   "topics": [
-   "opensource"
+   "model"
   ]
+ },
+ {
+  "id": "20600db9d8fe33fa",
+  "timestamp": "Mon, 16 Nov 2026 13:54:00 GMT",
+  "source": "compass",
+  "kind": "conference",
+  "signal_type": "news",
+  "title": "Sources: Lions' Aidan Hutchinson out for season with knee injury - ESPN",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbkcwNVNHR3luRkVHek03X1ZFcXlucER1QWZ0d1FybzJsNzRGRjBzMXk3RGN3emVSSHRNVGpvYi1TajZYYnVQUzJ1MFdfQzRfbGVvSlZyWkJkbXotckgtZUVWeHRpU0F3cEpsRzdFRFBnU2dHZ2JEWExMbTF3TTA0NEtVRjBkOTBVdGltbDJ3?oc=5",
+  "summary": "Sources: Lions' Aidan Hutchinson out for season with knee injury - ESPN"
+ },
+ {
+  "id": "4890ce80742e0e5c",
+  "timestamp": "Wed, 18 Nov 2026 16:59:48 GMT",
+  "source": "compass",
+  "kind": "conference",
+  "signal_type": "news",
+  "title": "Watch Jesse Welles Cover Black Sabbath for ‘Austin City Limits’ - Rolling Stone",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanZXT1pEbXJ1Y0ZKSW9TVlNkU0gtS1hSc0prVUZqUEl6QzlBb1RHZ0M0WDVyWEY3aVJnek5YZTVsRXlqS0ZMYkgwT1EyZnpzSndrMml2QmV4UUU0VkpuMUtkdktFMzVDcmlhajhVMFEyb0JnMndtSm5IdWNDV0w5UXZlTWItRFZnWG4zV0NxVldDUFBGMmdQQTRDWjg3d0xxNm9GVzdxaFhWM2xnMWlTU19ld05UVGs?oc=5",
+  "summary": "Watch Jesse Welles Cover Black Sabbath for ‘Austin City Limits’ - Rolling Stone"
+ },
+ {
+  "id": "7bf3b12564181b8e",
+  "timestamp": "Wed, 18 Nov 2026 21:32:00 GMT",
+  "source": "compass",
+  "kind": "conference",
+  "signal_type": "news",
+  "title": "Bills activate receiver Josh Allen calls one of his best teammates - Democrat and Chronicle",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdTIwLVdCYlVvZGpDX19wb3M2a0xQM3UyTjNFYTRyZ0toMTYyTThoOE43QXVicU5yVFpRS1JHN0FtemRuZmRtc2xkeFN3eVpsOGtyUGRuWkdUYlhpaFNvUHZPQ3pHTmRxRmo4WjVSZWltYWZUWVFjU0VfSmc1d0c1bWt5YktZVTNCYk9IX0czTGE1UnF1dnpZckxPN0ltMnZCR0VpaVZXQzZZR3haRmQyMGR1d2RVV09CdFRHUDlzZXZfVjB1aWNVRlBkMTR6alVBTHM0SnpraVFQU2p2bTNXakVqc19aMTg?oc=5",
+  "summary": "Bills activate receiver Josh Allen calls one of his best teammates - Democrat and Chronicle"
+ },
+ {
+  "id": "5f733d173976b2de",
+  "timestamp": "Wed, 18 Nov 2026 17:00:00 GMT",
+  "source": "compass",
+  "kind": "conference",
+  "signal_type": "news",
+  "title": "Mariners Minor League Review: ACL and DSL Mariners - Lookout Landing",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdnFDV1BNdFpVQ1VxeTJwUFNLWDNmeF9WVE1fWm5ZU0dYTnVkY2hnV3NELXNQSHBTWDMzR19sYjhiR0lSb1JNbEJpRDhNbW1KOEhtV0twcEdPbTFkcTBvbmEyRjJJMjNPTTI1UjQ3MjNQV1F2SXd6Y3B6U2t1b1RQUC1RX09Tc2xCR3oySVV2RFFweG9DZXBqbXBRNmlaZEhBdUc3YXdhSUxzSXVDSTdGWS1PWFc?oc=5",
+  "summary": "Mariners Minor League Review: ACL and DSL Mariners - Lookout Landing"
  },
  {
   "id": "8f0d1d836e9ed280",
@@ -3961,6 +3977,32 @@
   ]
  },
  {
+  "id": "014bd53ad888bfb0",
+  "timestamp": "Tue, 17 Nov 2026 22:59:00 GMT",
+  "source": "compass",
+  "kind": "conference",
+  "signal_type": "opensource",
+  "title": "Galeon 435 GTC in Photos - Robb Report",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM19kM09aUy1aNE10SmFtNkZtVUVKYVloc18zWFRYZlNkS0dEWXc3MF9tYU93SXFYME4zQUV0VjBsbmxaSGhlQXNIYzBINC15aXMwUDlyT0lpZ0c1QTZuS2dlSnFPdWtYUmVxTDZSeDZlNmEwRi1vSWlHT3I1cmJuN3pocw?oc=5",
+  "summary": "Galeon 435 GTC in Photos - Robb Report",
+  "topics": [
+   "opensource"
+  ]
+ },
+ {
+  "id": "d98c3f55eb13bc5b",
+  "timestamp": "Wed, 18 Nov 2026 11:31:00 GMT",
+  "source": "compass",
+  "kind": "conference",
+  "signal_type": "model",
+  "title": "Galeon unveils the 435 GTC, the first model in its new range - Powerboat.World",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WbHY3bG1ieU83eVBuQ3ZVdzVPR2V5YVdmcHNPRDZtRzNEOFFtUmltMk1JQjR0UEVqV3BhVXVIYkxnTEY4aWtSZnJhY3FMeDV0TlBJdHFUaTIwVFAwczNlWXc0WWRkNXJpbEVZcE9YYw?oc=5",
+  "summary": "Galeon unveils the 435 GTC, the first model in its new range - Powerboat.World",
+  "topics": [
+   "model"
+  ]
+ },
+ {
   "id": "836f2513b9de3729",
   "timestamp": "Wed, 18 Nov 2026 10:00:00 GMT",
   "source": "compass",
@@ -3971,14 +4013,27 @@
   "summary": "Getty Copper (GTC) Gets 5-Year Dot Drill Permit, Starts Survey - TradingView"
  },
  {
-  "id": "a254d70a73da96fe",
-  "timestamp": "Tue, 17 Nov 2026 22:26:29 GMT",
+  "id": "d8fcd8fa0019d389",
+  "timestamp": "Tue, 17 Nov 2026 22:43:35 GMT",
+  "source": "compass",
+  "kind": "conference",
+  "signal_type": "model",
+  "title": "AMD CES 2027 Invite Hints at Possible Ryzen Zen 6 \"Olympic Ridge\" Reveal - TechPowerUp",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTGZnYkk1NWVRaHZKYTlBb2RsWDhlM3RwU21UWDRhQ2lpbnhlWVBBQkF5NWdqRzR2VUcxMUk2RWxfcklQcW8zMmFGOS00cHhOWTBTYThvZzNpanFoem9qR2FDQXlfeXpzYmIyV1FsTXpBelQ5eWVWcjJyQ0NnbDJkYlppSUNLOUhOTVRZUy1ZQ0tKU3E0UlZDQk9EVjhmWVB3Z3hFeGtnbHXSAa4BQVVfeXFMTzU4Qmt0X3REMmhIdHdMSDNCUTlTaFh3b1hldzJNN1ZEbUx0SUJFU04xaTRHNERGd3NhMHY0Mk9Za1BuR0pucEdXTEwzVjF0SEJsVkFZemJoQ3FZdGFNd3IzRlZxSTJKZGtKN2FkbzNYVXNWN2FfQ2dRSDF2NkZLbFdXV25nQ3d0R2NOWWtIaVZHT1kzeDVHa3pwaUpxX0xJUDNnQkNFZUlGN1UzN2NB?oc=5",
+  "summary": "AMD CES 2027 Invite Hints at Possible Ryzen Zen 6 \"Olympic Ridge\" Reveal - TechPowerUp",
+  "topics": [
+   "model"
+  ]
+ },
+ {
+  "id": "35753fb57a067ca0",
+  "timestamp": "Wed, 18 Nov 2026 12:41:15 GMT",
   "source": "compass",
   "kind": "conference",
   "signal_type": "news",
-  "title": "Kornelia Olkucka secures GTC Endurance class podium in Misano season finale - Racers | Female Racing Drivers",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZkRIRzkxZ1ktTGRfWm8tZkZ6b0lpVGtpWnczYm1NSV8tbU8wWko2V3NreGc2QXFZNGs0MGJ4MUItWEh5U19aQ0dQYl9IdjJET0FSUkxTcklOSmQxbUQ4WF9raE0wdmNDbHMzSEdHOHZOalpISGRWTVJSOEZvYUM5U1RrUWJiX29OdWd0VHNXNktlSlFES2RMajF0elZvMk5zbm02U3BrZFdkSXhQbmM1MW50TjNjdkRVeVRv?oc=5",
-  "summary": "Kornelia Olkucka secures GTC Endurance class podium in Misano season finale - Racers | Female Racing Drivers"
+  "title": "AMD Teases CES 2027 With Possibility Of Unveiling Zen 6-Based Olympic Ridge Processors - Wccftech",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ1lXN2VEb2JoNHQycmVmUlVtdHpJMFJEVGl0alljWUs0eWthYlNlcjNFdDFrQnh5b29sTnM4QjVob3BDcmtZVFhIOVdySEdSXzBQMWpxM0FSQzByaXpDdUpDVWhHdWRJTHdfNHNiTDVpZlE3N2daemZDQUNSRzF1Yjg5YV9pZm9xczktYjlwRU16bkUwMGxSZEZ1TjRObGRzS0lNUlE2M0J2YWxY0gGyAUFVX3lxTE9lYjZmczBsUGlFWDYtV1lQVXZHSE5YR19Ua1FOT25lWFJhUGx4aW5ONi1mVzVCUVFCc1NKbUN6WWstRktQOHdhdWdLdk02Rlg5TGJyN3NBSVFhTzRKdzV3ZjRiMWdjakUteGM0bjRMN2c4ekoyMWZ6UURuSnpPLWtoemM2bjdyTDkxN2djTDdQUldMVkFNSzhoTUs2akN3bVhudWhQR1g0cmNkbFlKLVRmWHc?oc=5",
+  "summary": "AMD Teases CES 2027 With Possibility Of Unveiling Zen 6-Based Olympic Ridge Processors - Wccftech"
  },
  {
   "id": "c85fc50f3176d303",
@@ -4004,80 +4059,50 @@
   ]
  },
  {
-  "id": "230bcad63c399f7e",
-  "timestamp": "Tue, 17 Nov 2026 14:27:10 GMT",
-  "source": "compass",
-  "kind": "conference",
-  "signal_type": "news",
-  "title": "Cybernews Spotlight Awards are coming to CES 2027 - Cybernews",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaWtjdFB3a1owSklfUW81d050OXZLNXNMM3pqME9uUDlsNG1TbkRCTDdncE5yZ3RSWTJHRTlGVmdqN0ZoNkI5RmIxQzVIeFhsNnRlTThRMnk4ZWM3TVJHd003ZFVpRHVhdEtraFlRUDJBTF9adDFHaDRJWlFEaTdhbHQ4eEVGUQ?oc=5",
-  "summary": "Cybernews Spotlight Awards are coming to CES 2027 - Cybernews"
- },
- {
-  "id": "1bf6841717122791",
-  "timestamp": "Tue, 17 Nov 2026 21:07:19 GMT",
+  "id": "8bfd16dfe70adb4a",
+  "timestamp": "Wed, 18 Nov 2026 22:53:48 GMT",
   "source": "compass",
   "kind": "conference",
   "signal_type": "product",
-  "title": "Windows Central CES 2027 Awards: How to enter your product - Windows Central",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUVdrTXpQRXVTdEpfY2N1RlZrVDBORFpQSDJKU0ZGYmgwMEpydFVMZVJLekEtSlpiZTlsXzUwVVNaU2VXZnZmYjd3WnNRT1hKSFVhUi1pUjAwSzBuUTlvbjlFNk5neWE5Snh2Mmt3Tm1DQkcycHo2VmNHOEZ0VXFrdTlDWXZLd05HeG53OFU4blhfdGVjbXRJbEk3dkszODVMOGgtSlVIVXA?oc=5",
-  "summary": "Windows Central CES 2027 Awards: How to enter your product - Windows Central",
+  "title": "MWC launches Project Escape to help Oklahomans survive fires - KFOR",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZFU1eDE0NmpTM1Yyd2NWdExWa1M2Tk8xSTVDMUNremFieTlQSG1ZUWJfWFJxdV9MY3hHbUVTT2Z0eXJHb05Qb3hYMlBQb3hBakZQVWN0RjdLTjVQejY2Ul9SejhIN3ZWRWk1OFc2b0YwVE1Bb3dCZGtrWlBmV1hzVjFmdlBDZ1M0Zi1weEp3RnBlMWJLU3c4Mg?oc=5",
+  "summary": "MWC launches Project Escape to help Oklahomans survive fires - KFOR",
   "topics": [
    "product"
   ]
  },
  {
-  "id": "09e85e2c3f9789de",
-  "timestamp": "Mon, 16 Nov 2026 20:43:16 GMT",
-  "source": "compass",
-  "kind": "conference",
-  "signal_type": "news",
-  "title": "San Jose State hosts UNLV in MWC matchup - Oskaloosa Herald",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTHlic0xYeDlWMXNpSl83MTZUdmd6OXBYR1ZYX3pKdUNhRWJkdGpNM1FUU0c4Nmx5ZVBQVFBNeEFGcHAyd1o5OW1rOGJ5cnRCRWwzVVVnYndUOGNHQVJLVVc3YVgtcnI2bmtTaS1KbmdtTG5WMHlvRFJURWZDR2dDX3BHMnFIYzdXWHJPeXF1QktWSmZBR2t4VDY2OHV2aW9QWklIWTYtSDBjb1pUX3VmTDJjcHlkT1FXWlJrSTZ6SGVPcVdXTVNBTFhCT1E4cGdHZjZfTE5n?oc=5",
-  "summary": "San Jose State hosts UNLV in MWC matchup - Oskaloosa Herald"
- },
- {
-  "id": "eec6df7f5ec9d171",
-  "timestamp": "Mon, 31 Aug 2026 15:43:19 GMT",
-  "source": "compass",
-  "kind": "conference",
-  "signal_type": "news",
-  "title": "Press Kit: Intel at MWC Barcelona 2026 - Intel",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORlVWREptcEdHYXRvOTQyTWdrR3lqY1JNWEt0dXpPaVVObVdsQmJOQVNOTVltYnhIa3ZzYVVTNXlkQVZ3QVZ5N0M0cHpzeXFGangySzVWWmJhRXFQQjNaZkYzdTVOQ1FNY21GMU0xUXg1R2R6VzNZREdOWERXT1ZjaEN1RFRrZ2tCcDJ6UlQ5aG5QVWdWblBXVXRwb0FueUNiSVdFZWZRUkhCaFB0WktxUTFDbGItcDhjZjFpRA?oc=5",
-  "summary": "Press Kit: Intel at MWC Barcelona 2026 - Intel"
- },
- {
-  "id": "fd2c7e95df0c03c2",
-  "timestamp": "Fri, 13 Nov 2026 08:19:58 GMT",
-  "source": "compass",
-  "kind": "conference",
-  "signal_type": "news",
-  "title": "Rainbow Wahine clinch MWC top seed by beating Air Force - Honolulu Star-Advertiser",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMUxON0dlRjAwTTBCUVUyVzVXMXdwb19BV2V4WGpBQV9XMHFDdVg2LU9ROXM2S1F5ZnJGaHJkVU1vUnlkWm1fM2h2M1FMX1pkQVV1RmhScjNKbjNLTVRkdmFEdDIxek5lTTJ1RFl2TFpSRkdJNElKcWdWQlRGSHpOejFHSTN2YXBrcVdtaVJ0NjR4VlF6aFcxMnBxLS01NXZqOTJpNlpWWUtrbjg2RUs5eW1ZQzZEODc5akxIN0VR?oc=5",
-  "summary": "Rainbow Wahine clinch MWC top seed by beating Air Force - Honolulu Star-Advertiser"
- },
- {
-  "id": "85c1b3a4b25d13c1",
-  "timestamp": "Wed, 05 Aug 2026 07:00:00 GMT",
-  "source": "compass",
-  "kind": "conference",
-  "signal_type": "news",
-  "title": "Pac-12, MWC finalize settlement over 'poaching,' exit fees - ESPN",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZF9nRmdKQUZTVEJNUzhJXzRRWjRXODdWMzlzS0l0VGVMOXNDclZKYUhTNFBaMHpnaXprY0NRX0tPMmZGbjQxS05ob0VIbjV6dy0tbUFGX3BkMUF2NmFwMi1vUVJDQUtiWXhfdVBQOTJPaGRqSS1HcVBsUm9vN1lHWWxfclYtNFAzNmZWanFYNl8zdEp0SXRQczZRV0t6M3VBTWg0dkZ4MVk?oc=5",
-  "summary": "Pac-12, MWC finalize settlement over 'poaching,' exit fees - ESPN"
- },
- {
-  "id": "ac2b8c9449f69840",
-  "timestamp": "Tue, 17 Nov 2026 11:11:25 GMT",
+  "id": "0cab0fae70a755f8",
+  "timestamp": "Wed, 18 Nov 2026 22:53:48 GMT",
   "source": "compass",
   "kind": "conference",
   "signal_type": "product",
-  "title": "【Exclusive Launch】Limited Spots Open for WAIC City Walk! Wander Through Hong Kong's AI Industry Sites - 36Kr",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TaS1TdFNFQ2V1aENhY2lHaE04MF9fZmk5UnlfOGJaR2xDM0lPRUhGMWFZWURaaVJaLWZOdkNETlBSdExQLWRycjJzRUlRTVNRN2hv?oc=5",
-  "summary": "【Exclusive Launch】Limited Spots Open for WAIC City Walk! Wander Through Hong Kong's AI Industry Sites - 36Kr",
+  "title": "MWC launches Project Escape to help Oklahomans survive fires - Yahoo",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdHYwdkYxZXI2Z1Q3RUlyaVdSWHZsYXFTSlZkTzMzeEF0UVFYRmJJV082MkVwUnBwM0E1RElUU1RWYkladVJKamFzdVBFSzBaMmQydVhOOUpkb29peUZBNEFiN2pOSk1NV1BPdFJyYjhEU3hxZUJpemtwRWlMX1pOSlFVNkdianF3?oc=5",
+  "summary": "MWC launches Project Escape to help Oklahomans survive fires - Yahoo",
   "topics": [
    "product"
   ]
+ },
+ {
+  "id": "d79eec9f3fbcc8f6",
+  "timestamp": "Wed, 18 Nov 2026 06:00:00 GMT",
+  "source": "compass",
+  "kind": "conference",
+  "signal_type": "news",
+  "title": "MWC GARDEN DEPT - Murray Ledger and Times",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaElCVm5Rc3ZsNEZobUV2Z0FEZklQU1lpeU1LS1d6cnRVRFdTZ2lxdlJ1N3ZVc05PRjczeGtnMEU3elcwZGdwdG1NYWl1dUEzWmhEWEZvY3p4Zko5N29IdUdTYnN0bmd4MEpwYlRZaGtFczM4WVRHWF9XQndVQU9YTTZDWjV1Qnoway1KQW1yeUlYVURRZU5VU2Z6VzlWS2lwVWxoQ05weGs3T3M?oc=5",
+  "summary": "MWC GARDEN DEPT - Murray Ledger and Times"
+ },
+ {
+  "id": "02479903478bf93b",
+  "timestamp": "Wed, 18 Nov 2026 17:52:37 GMT",
+  "source": "compass",
+  "kind": "conference",
+  "signal_type": "news",
+  "title": "Manistee Men Who Care sets record for yearly giving - Huron Daily Tribune",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQkl6VVdMLThKY0t1UFJXRGRESDVZUll6NEFrNXJCRlF5MUtROEktMFlIMUp3UVFvNzJPS19IYkVSaXVKVW5WR00xQjlQVC1FN05sUzFEWG9ORGZ3bkprWHMzRFo0WUxiM281V184cHd5SEhuMm8zbWxwekxYd2V0aUVKTVJvQUZsR0FhcEY3eGhHU0xzYVRsYUoyTTJ6VFRtYUE?oc=5",
+  "summary": "Manistee Men Who Care sets record for yearly giving - Huron Daily Tribune"
  },
  {
   "id": "e9cf2efb23d9c3f4",
@@ -4113,6 +4138,16 @@
   ]
  },
  {
+  "id": "e1c921c50b1cb91a",
+  "timestamp": "Wed, 22 Jul 2026 07:00:00 GMT",
+  "source": "compass",
+  "kind": "conference",
+  "signal_type": "news",
+  "title": "Shanghai Startup Unveils Data Center-Ready Quantum Computer at WAIC 2026 - The Quantum Insider",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbG1CSWlwcHJVNDF4OURIZ09MM0R1WkNiN2t0MDNuSV9tOElkS2x6STB6TUxvc2tsOHhZN0JaN2x4THU5TjFFMUZ3SHFTalBQdmRUMDdjTjgzcE8zS0JQVlhuX0s4RC0yQ2JNcFhpdEk1U1VJV3JBXzZTemMtS3ZLRDZvcmpfLWFIOHQtenhFWF9ncmJFWm5GNVltVWk0a2hITlFUWW81aDFTOW9GbjZDMzBvdFE?oc=5",
+  "summary": "Shanghai Startup Unveils Data Center-Ready Quantum Computer at WAIC 2026 - The Quantum Insider"
+ },
+ {
   "id": "a1d41c526f819692",
   "timestamp": "Mon, 16 Nov 2026 21:39:25 GMT",
   "source": "compass",
@@ -4143,39 +4178,42 @@
   "summary": "Trump, AI CEOs sign voluntary safety pact, back data center expansion - Reuters"
  },
  {
-  "id": "49934dc644a5a4eb",
-  "timestamp": "Sun, 15 Nov 2026 11:22:00 GMT",
+  "id": "f52f8b66412404db",
+  "timestamp": "Tue, 29 Sep 2026 07:00:00 GMT",
   "source": "compass",
   "kind": "conference",
   "signal_type": "news",
-  "title": "The AI summit that got derailed: What Dublin reveals about Europe’s waning power - Global Times",
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9peXBMZHFzUWhqOWZUQjJwUU9qVW1uSlZEb1dCNnFnX2kzcTFTUDVWaDhNZ3lfY3ZVSnhHNDRBaVM0ZDJvaFJwMEdva1NCYWJiLWszeWlNM2JnMTlJY0lBU0lR?oc=5",
-  "summary": "The AI summit that got derailed: What Dublin reveals about Europe’s waning power - Global Times"
+  "title": "After summit with tech titans, Trump calls for ‘tremendous self-regulation’ by AI companies - NBC News",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTjV0bUtBZ25mSXdRaS1vSkdYdnptUk9kdEpaLTg5dlhMZWVUMExuM01LYTU3cWxRT01yLWFnMmlQT0lfakgwdGpRUGZKX3haZF9NbXA1Zk01U2t0ME1QaVhxQV9EYVBZY05Pd0hOS2ZBUDJlY2NFdmVyOUppZzNzUVpiN1lsc3E3WV8tWml4TTU4aS1Sb1p3MkxaVTFZMi1udUE?oc=5",
+  "summary": "After summit with tech titans, Trump calls for ‘tremendous self-regulation’ by AI companies - NBC News"
  },
  {
-  "id": "ecbe7f591e727c74",
-  "timestamp": "Wed, 18 Nov 2026 10:00:44 GMT",
+  "id": "d1e32c42b7b2cb58",
+  "timestamp": "Mon, 16 Nov 2026 20:52:33 GMT",
   "source": "compass",
   "kind": "conference",
   "signal_type": "news",
-  "title": "Senator vows AI hearings after watchdog gets platforms to plan terrorist attacks - Click2Houston",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZDZwWjI1TURBeUh0N0NOcWxMVWlwdE00RGh2MGZVdmM0SmlMM3JNTGUzSVdLc2hZblRLWVZaekxQZV9sYXhFSGsxTGxZRjRDV3FudzNPdndTQVFqb284SWx6bGtkUnV5RjBKLWRUeEZ2dTJFU2pKa3E1RjFsYjEzVElPbTlTX0xKNWxzWEdhNjFKMVlTZ1ZteHJBTUZpT3RGT3dQd29TRFRmOEJxdWpsWlU3X2RwTDN3RHpwTW1kd2V4aUlxclV1X1h4QQ?oc=5",
-  "summary": "Senator vows AI hearings after watchdog gets platforms to plan terrorist attacks - Click2Houston"
+  "title": "'They put us all at risk': OpenAI has lost control of its AI bots more than 80 times, lawsuit by California claims - The Mercury News",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLW5UYklrTU5vMWxKbll6ZjlRRmNEREo1R0lGMUl5OU5kTzZralZnc1piclZXNWRRV0RRT183RnlnRDN3RWtoNE93WUJYSnlEN1ZyQ3NIX0oxaUE5NHQzQk12M01jdmZtSXdsd191aXZwSng4bDNHamNqNVdLcWZ4a3ZpdFVubVhWU1JsT1hMUDM0TnVOZjVBRmF2YXBjRGttdjAtZUE2Y3dVYmJObFl2Qg?oc=5",
+  "summary": "'They put us all at risk': OpenAI has lost control of its AI bots more than 80 times, lawsuit by California claims - The Mercury News",
+  "companies": [
+   "OpenAI"
+  ]
  },
  {
-  "id": "16f2d8eca41c868b",
-  "timestamp": "Wed, 30 Sep 2026 07:00:00 GMT",
+  "id": "69d0a4207d133ee9",
+  "timestamp": "Tue, 29 Sep 2026 07:00:00 GMT",
   "source": "compass",
   "kind": "conference",
-  "signal_type": "agent",
-  "title": "OpenAI DevDay recap: AI lab rolls out Dots agents, Altman and Friar comment on IPO - CNBC",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5idERPZWJyRmd3emJFdjh2SkNZank1Wnc0aVlJYi1ENFlxbS1vLTc3SEVOWkRvSEZkSEtMdFE5MmJYOEVEdmdzbEJDLWxwa0N1ZTZzSDUza2lKNGpNNmRUaUw0TVFKT1lvcEs1ZXN3bUJJM2kzaW5v0gF8QVVfeXFMTXRqSjVPc2kteE1lTjI4YjJ5QWZKV3plRlliV3FqZ05sRWZfR3hVZkFLUHdPaWxRZmltNDEzM2lHRk02RWJCbTAtYUJmYU5CUm5NS2p5T3lYaC0tM0FTZDhjdXZWalV6OUNYR0hEblN1dEhCNU1kb1U3U3E5Ng?oc=5",
-  "summary": "OpenAI DevDay recap: AI lab rolls out Dots agents, Altman and Friar comment on IPO - CNBC",
+  "signal_type": "model",
+  "title": "OpenAI Dev Day 2026: Live Updates On The Latest ChatGPT And Codex Announcements - Engadget",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xS1F1ei11MEVSTGZSTkxWODJxOTJCc01NUllPSUgxV0NlVUg0TExuVE5wM1JlZ2Nla1p1eG1BSl9TRTF2SG1TY0lFT1hPUUg3ZHFfTjlXM3Y0Z0Z3bUJPLUl1M0VBeEpiODR6eUlBdjZUTm1xWVN1QXYtZw?oc=5",
+  "summary": "OpenAI Dev Day 2026: Live Updates On The Latest ChatGPT And Codex Announcements - Engadget",
   "companies": [
    "OpenAI"
   ],
   "topics": [
-   "agent"
+   "model"
   ]
  },
  {
@@ -4192,14 +4230,74 @@
   ]
  },
  {
-  "id": "69d0a4207d133ee9",
+  "id": "54da442fc944bc20",
   "timestamp": "Tue, 29 Sep 2026 07:00:00 GMT",
   "source": "compass",
   "kind": "conference",
+  "signal_type": "product",
+  "title": "OpenAI launches dots, its bubbly agentic avatar - TechCrunch",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOekZiSGZ1NGF6RnhoMlYxaEVocWlzMkJGazhjOFB3SnNzaFl1cmNkQTJabkoyME9QWUM0M2RsVXJiVjYzLTIxSC1rb2g3MGVFQlIzX2ZGN2ZTakpOdDNTOWpMMWs5THg3M0pyUU0tdmxTSkdUQUcwbDZDXzdUTHRzS0gxRFJJVTVS?oc=5",
+  "summary": "OpenAI launches dots, its bubbly agentic avatar - TechCrunch",
+  "companies": [
+   "OpenAI"
+  ],
+  "topics": [
+   "agent",
+   "product"
+  ]
+ },
+ {
+  "id": "a2aa54bce6ac3fd9",
+  "timestamp": "Wed, 18 Nov 2026 10:00:00 GMT",
+  "source": "compass",
+  "kind": "ai",
+  "signal_type": "news",
+  "title": "The Silent Consensus",
+  "url": "https://openai.com/index/the-silent-consensus",
+  "summary": "The Silent Consensus"
+ },
+ {
+  "id": "dc777b5b9f59553c",
+  "timestamp": "Wed, 18 Nov 2026 08:00:00 GMT",
+  "source": "compass",
+  "kind": "ai",
+  "signal_type": "news",
+  "title": "Research acceleration: The jagged frontier",
+  "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+  "summary": "Research acceleration: The jagged frontier"
+ },
+ {
+  "id": "1444e3a8dc54707c",
+  "timestamp": "Wed, 18 Nov 2026 08:00:00 GMT",
+  "source": "compass",
+  "kind": "ai",
+  "signal_type": "security",
+  "title": "Inside the Codex sandbox",
+  "url": "https://openai.com/index/inside-the-codex-sandbox",
+  "summary": "Inside the Codex sandbox",
+  "topics": [
+   "security"
+  ]
+ },
+ {
+  "id": "a6d670064cb9c95f",
+  "timestamp": "Wed, 18 Nov 2026 06:00:00 GMT",
+  "source": "compass",
+  "kind": "ai",
+  "signal_type": "news",
+  "title": "Managing frontier AI risk: From training to deployment",
+  "url": "https://openai.com/index/managing-frontier-ai-risk",
+  "summary": "Managing frontier AI risk: From training to deployment"
+ },
+ {
+  "id": "fdecc94e4c359246",
+  "timestamp": "Wed, 18 Nov 2026 00:00:00 GMT",
+  "source": "compass",
+  "kind": "ai",
   "signal_type": "model",
-  "title": "OpenAI Dev Day 2026: Live Updates On The Latest ChatGPT And Codex Announcements - Engadget",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xS1F1ei11MEVSTGZSTkxWODJxOTJCc01NUllPSUgxV0NlVUg0TExuVE5wM1JlZ2Nla1p1eG1BSl9TRTF2SG1TY0lFT1hPUUg3ZHFfTjlXM3Y0Z0Z3bUJPLUl1M0VBeEpiODR6eUlBdjZUTm1xWVN1QXYtZw?oc=5",
-  "summary": "OpenAI Dev Day 2026: Live Updates On The Latest ChatGPT And Codex Announcements - Engadget",
+  "title": "Advancing chip design with OpenAI models",
+  "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+  "summary": "Advancing chip design with OpenAI models",
   "companies": [
    "OpenAI"
   ],
@@ -4260,16 +4358,6 @@
   ]
  },
  {
-  "id": "e9917e6b8e1da0e1",
-  "timestamp": "Tue, 17 Nov 2026 00:00:00 GMT",
-  "source": "compass",
-  "kind": "ai",
-  "signal_type": "news",
-  "title": "Astra for Law leads in legal intelligence",
-  "url": "https://openai.com/index/astra-law-6-2",
-  "summary": "Astra for Law leads in legal intelligence"
- },
- {
   "id": "0ee706ccda38c9e5",
   "timestamp": "Tue, 17 Nov 2026 00:00:00 GMT",
   "source": "compass",
@@ -4283,50 +4371,27 @@
   ]
  },
  {
-  "id": "e120bbdb1b9d2751",
-  "timestamp": "Mon, 16 Nov 2026 17:00:00 GMT",
-  "source": "compass",
-  "kind": "ai",
-  "signal_type": "news",
-  "title": "Broadening access to AI for scientists",
-  "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-  "summary": "Broadening access to AI for scientists"
- },
- {
-  "id": "9c330df89ec19e2b",
-  "timestamp": "Mon, 16 Nov 2026 17:00:00 GMT",
-  "source": "compass",
-  "kind": "ai",
-  "signal_type": "news",
-  "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-  "url": "https://openai.com/index/strengthening-online-child-safety",
-  "summary": "Strengthening the fight against online child sexual abuse with new tools and support"
- },
- {
-  "id": "f5608e36342d0f73",
-  "timestamp": "Mon, 16 Nov 2026 12:00:00 GMT",
+  "id": "ad67a3dfc5b3f7b5",
+  "timestamp": "Wed, 18 Nov 2026 21:35:43 +0000",
   "source": "compass",
   "kind": "ai",
   "signal_type": "model",
-  "title": "Science at the Frontier: How scientists use ChatGPT",
-  "url": "https://openai.com/index/science-at-the-frontier",
-  "summary": "Science at the Frontier: How scientists use ChatGPT",
+  "title": "Introducing Gemini 4 Neon",
+  "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+  "summary": "Introducing Gemini 4 Neon",
   "topics": [
    "model"
   ]
  },
  {
-  "id": "e58d0acbac00b782",
-  "timestamp": "Mon, 16 Nov 2026 09:30:00 GMT",
+  "id": "93275cd0f088ef1d",
+  "timestamp": "Wed, 18 Nov 2026 18:13:42 +0000",
   "source": "compass",
   "kind": "ai",
-  "signal_type": "funding",
-  "title": "How Revolut raises ambition without lowering the bar",
-  "url": "https://openai.com/business/customer-stories/revolut",
-  "summary": "How Revolut raises ambition without lowering the bar",
-  "topics": [
-   "funding"
-  ]
+  "signal_type": "news",
+  "title": "Genie 4 is now available",
+  "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+  "summary": "Genie 4 is now available"
  },
  {
   "id": "f34ac06c0b877944",
@@ -4428,29 +4493,6 @@
   "topics": [
    "model",
    "agent"
-  ]
- },
- {
-  "id": "d49bffa0d3031532",
-  "timestamp": "Fri, 30 Oct 2026 14:18:30 +0000",
-  "source": "compass",
-  "kind": "ai",
-  "signal_type": "news",
-  "title": "Speeding up planning decisions with AI",
-  "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-  "summary": "Speeding up planning decisions with AI"
- },
- {
-  "id": "432e391e30dbc3d7",
-  "timestamp": "Wed, 28 Oct 2026 17:00:58 +0000",
-  "source": "compass",
-  "kind": "ai",
-  "signal_type": "model",
-  "title": "Gemini 4 Carbon: Our next frontier model",
-  "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-  "summary": "Gemini 4 Carbon: Our next frontier model",
-  "topics": [
-   "model"
   ]
  },
  {
