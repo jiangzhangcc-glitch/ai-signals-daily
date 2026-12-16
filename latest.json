@@ -1,5 +1,5 @@
 {
- "date": "2026-10-25",
+ "date": "2026-10-26",
  "picks": [
   {
    "source": "github",
@@ -26,11 +26,11 @@
   "by_source": {
    "github": 20,
    "huggingface": 48,
-   "youtube": 9,
-   "siliconvalley": 23,
-   "arxiv": 64,
+   "youtube": 10,
+   "siliconvalley": 31,
+   "arxiv": 62,
    "hardware": 25,
-   "compass": 151
+   "compass": 138
   },
   "top_orgs": [
    [
@@ -70,11 +70,11 @@
     5
    ],
    [
-    "Kimi",
+    "Google Gemini",
     5
    ]
   ],
-  "total": 340
+  "total": 334
  },
  "source": {
   "name": "Signals 4 (Signals API)",
