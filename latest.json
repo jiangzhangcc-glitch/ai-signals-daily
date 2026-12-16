@@ -1,5 +1,5 @@
 {
- "date": "2026-10-19",
+ "date": "2026-10-20",
  "picks": [
   {
    "source": "github",
@@ -13,7 +13,7 @@
   },
   {
    "source": "youtube",
-   "title": "Gemini 4 Argon Really Surprised Me",
+   "title": "Gemini 4 Argon Is Not What I Expected",
    "url": "https://www.youtube.com/watch?v=LWxX6vvHfrc"
   },
   {
@@ -26,9 +26,9 @@
   "by_source": {
    "github": 20,
    "huggingface": 49,
-   "youtube": 22,
-   "siliconvalley": 31,
-   "arxiv": 70,
+   "youtube": 20,
+   "siliconvalley": 23,
+   "arxiv": 55,
    "hardware": 25,
    "compass": 151
   },
@@ -54,15 +54,7 @@
     7
    ],
    [
-    "storytold",
-    5
-   ],
-   [
     "black-forest-labs",
-    5
-   ],
-   [
-    "Dwarkesh Clips",
     5
    ],
    [
@@ -72,9 +64,17 @@
    [
     "OpenAI",
     5
+   ],
+   [
+    "Anthropic",
+    5
+   ],
+   [
+    "DeepSeek",
+    5
    ]
   ],
-  "total": 368
+  "total": 343
  },
  "source": {
   "name": "Signals 4 (Signals API)",
