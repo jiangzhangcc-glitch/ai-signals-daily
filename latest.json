@@ -1,5 +1,5 @@
 {
- "date": "2026-11-01",
+ "date": "2026-11-02",
  "picks": [
   {
    "source": "github",
@@ -8,13 +8,13 @@
   },
   {
    "source": "huggingface",
-   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+   "title": "LiquidAI/LFM3-1.7B",
+   "url": "https://huggingface.co/LiquidAI/LFM3-1.7B"
   },
   {
    "source": "youtube",
-   "title": "Can AI solve biology? | Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=8aGNgb6HX4o"
+   "title": "Do numbers exist? - mathematician explains | Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=8AgC327kk7g"
   },
   {
    "source": "siliconvalley",
@@ -27,8 +27,8 @@
    "github": 20,
    "huggingface": 49,
    "youtube": 23,
-   "siliconvalley": 23,
-   "arxiv": 60,
+   "siliconvalley": 27,
+   "arxiv": 69,
    "hardware": 25,
    "compass": 151
   },
@@ -74,7 +74,7 @@
     5
    ]
   ],
-  "total": 351
+  "total": 364
  },
  "source": {
   "name": "Signals 4 (Signals API)",
