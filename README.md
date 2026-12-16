@@ -14,6 +14,27 @@ Every day a machine writes one Markdown file here with that day's picks plus col
 - [`CITATION.cff`](CITATION.cff) · [`LICENSE`](LICENSE) — cite it / CC BY 4.0
 
 ## Days published
+- [2026-12-16](data/2026-12-16.md)
+- [2026-12-15](data/2026-12-15.md)
+- [2026-12-14](data/2026-12-14.md)
+- [2026-12-13](data/2026-12-13.md)
+- [2026-12-12](data/2026-12-12.md)
+- [2026-12-11](data/2026-12-11.md)
+- [2026-12-10](data/2026-12-10.md)
+- [2026-12-09](data/2026-12-09.md)
+- [2026-12-08](data/2026-12-08.md)
+- [2026-12-07](data/2026-12-07.md)
+- [2026-12-06](data/2026-12-06.md)
+- [2026-12-05](data/2026-12-05.md)
+- [2026-12-04](data/2026-12-04.md)
+- [2026-12-03](data/2026-12-03.md)
+- [2026-12-02](data/2026-12-02.md)
+- [2026-12-01](data/2026-12-01.md)
+- [2026-11-30](data/2026-11-30.md)
+- [2026-11-29](data/2026-11-29.md)
+- [2026-11-28](data/2026-11-28.md)
+- [2026-11-27](data/2026-11-27.md)
+- [2026-11-26](data/2026-11-26.md)
 - [2026-11-25](data/2026-11-25.md)
 - [2026-11-24](data/2026-11-24.md)
 - [2026-11-23](data/2026-11-23.md)
@@ -103,19 +124,19 @@ Every day a machine writes one Markdown file here with that day's picks plus col
 
 ## Standings (computed from our own daily snapshots)
 
-**Models** — ranked 460 of 2920 tracked, as of 2026-11-25:
+**Models** — ranked 609 of 3568 tracked, as of 2026-12-16:
 
-- sentence-transformers/all-MiniLM-L6-v2: ranked #1 of 460 by Hugging Face downloads among the entries we track; downloads -2.5% since 2026-11-18 (as of 2026-11-25). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/sentence-transformers-all-minilm-l6-v2.html
-- argmaxinc/whisperkit-coreml: ranked #2 of 460 by Hugging Face downloads among the entries we track; downloads +28.2% since 2026-11-18 (as of 2026-11-25). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/argmaxinc-whisperkit-coreml.html
-- cross-encoder/ms-marco-MiniLM-L6-v2: ranked #3 of 460 by Hugging Face downloads among the entries we track; downloads -4.9% since 2026-11-18 (as of 2026-11-25). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/cross-encoder-ms-marco-minilm-l6-v2.html
+- sentence-transformers/all-MiniLM-L6-v2: ranked #1 of 609 by Hugging Face downloads among the entries we track; downloads -3.0% since 2026-12-09 (as of 2026-12-16). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/sentence-transformers-all-minilm-l6-v2.html
+- autogluon/chronos-2: ranked #2 of 609 by Hugging Face downloads among the entries we track; downloads +17.6% since 2026-12-09 (as of 2026-12-16). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/autogluon-chronos-2.html
+- argmaxinc/whisperkit-coreml: ranked #3 of 609 by Hugging Face downloads among the entries we track; downloads -1.0% since 2026-12-09 (as of 2026-12-16). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/argmaxinc-whisperkit-coreml.html
 
-**Repos** — ranked 93 of 93 tracked, as of 2026-11-25:
+**Repos** — ranked 121 of 121 tracked, as of 2026-12-16:
 
-- codecrafters-io/build-your-own-x: ranked #1 of 93 by GitHub stars among the entries we track; stars +0.3% since 2026-11-18 (as of 2026-11-25). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/codecrafters-io-build-your-own-x.html
-- sindresorhus/awesome: ranked #2 of 93 by GitHub stars among the entries we track; stars +0.7% since 2026-11-18 (as of 2026-11-25). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/sindresorhus-awesome.html
-- public-apis/public-apis: ranked #3 of 93 by GitHub stars among the entries we track; stars +0.2% since 2026-11-18 (as of 2026-11-25). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/public-apis-public-apis.html
+- codecrafters-io/build-your-own-x: ranked #1 of 121 by GitHub stars among the entries we track; stars +0.2% since 2026-12-09 (as of 2026-12-16). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/codecrafters-io-build-your-own-x.html
+- sindresorhus/awesome: ranked #2 of 121 by GitHub stars among the entries we track; stars +0.6% since 2026-12-09 (as of 2026-12-16). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/sindresorhus-awesome.html
+- public-apis/public-apis: ranked #3 of 121 by GitHub stars among the entries we track; stars +0.2% since 2026-12-09 (as of 2026-12-16). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/public-apis-public-apis.html
 
-**Latest churn** — 3 new entries, 42 not seen in the latest snapshot, 409 rank moves (between 2026-11-24 and 2026-11-25).
+**Latest churn** — 3 new entries, 36 not seen in the latest snapshot, 123 rank moves (between 2026-12-15 and 2026-12-16).
 
 These numbers are derived from our own snapshots by an automated audit that reconciles the site pages with the JSON endpoints; see https://data.jiangzhang.ca/llms.txt
 
