@@ -1,5 +1,5 @@
 {
- "date": "2026-11-19",
+ "date": "2026-11-20",
  "picks": [
   {
    "source": "github",
@@ -8,8 +8,8 @@
   },
   {
    "source": "huggingface",
-   "title": "higurashi-ai/Haru-4B",
-   "url": "https://huggingface.co/higurashi-ai/Haru-4B"
+   "title": "thinkingmachines/Inkling-2-Mini",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
   },
   {
    "source": "youtube",
@@ -18,8 +18,8 @@
   },
   {
    "source": "siliconvalley",
-   "title": "Weekly Dose of Optimism #219",
-   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-219"
+   "title": "Weekly Dose of Optimism #220",
+   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-220"
   }
  ],
  "stats": {
@@ -28,9 +28,9 @@
    "huggingface": 48,
    "youtube": 20,
    "siliconvalley": 31,
-   "arxiv": 66,
+   "arxiv": 62,
    "hardware": 25,
-   "compass": 150
+   "compass": 141
   },
   "top_orgs": [
    [
@@ -54,11 +54,11 @@
     7
    ],
    [
-    "NVIDIA",
+    "OpenAI",
     5
    ],
    [
-    "OpenAI",
+    "Anthropic",
     5
    ],
    [
@@ -70,11 +70,11 @@
     5
    ],
    [
-    "Google Gemini",
+    "xAI",
     5
    ]
   ],
-  "total": 360
+  "total": 347
  },
  "source": {
   "name": "Signals 4 (Signals API)",
