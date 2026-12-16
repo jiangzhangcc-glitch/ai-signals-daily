@@ -1,5 +1,5 @@
 {
- "date": "2026-11-22",
+ "date": "2026-11-23",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "How many people are psychopaths? - former criminal explains | Larry Lawton and Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=dHQC2Tn5fwU"
+   "title": "The brutality of prison explained by former criminal | Larry Lawton and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=TdjtDZRIvhU"
   },
   {
    "source": "siliconvalley",
@@ -25,21 +25,21 @@
  "stats": {
   "by_source": {
    "github": 20,
-   "huggingface": 49,
+   "huggingface": 50,
    "youtube": 21,
-   "siliconvalley": 23,
-   "arxiv": 62,
+   "siliconvalley": 27,
+   "arxiv": 67,
    "hardware": 25,
-   "compass": 114
+   "compass": 119
   },
   "top_orgs": [
    [
-    "Lex Clips",
+    "The Robot Report",
     15
    ],
    [
-    "The Robot Report",
-    15
+    "Lex Clips",
+    13
    ],
    [
     "AMD News",
@@ -50,7 +50,15 @@
     10
    ],
    [
-    "SZLHOLDINGS",
+    "Qwen",
+    7
+   ],
+   [
+    "Dwarkesh Clips",
+    5
+   ],
+   [
+    "NVIDIA",
     5
    ],
    [
@@ -58,23 +66,15 @@
     5
    ],
    [
-    "Anthropic",
-    5
-   ],
-   [
-    "DeepSeek",
+    "Kimi",
     5
    ],
    [
     "Google Gemini",
     5
-   ],
-   [
-    "Mistral",
-    5
    ]
   ],
-  "total": 314
+  "total": 329
  },
  "source": {
   "name": "Signals 4 (Signals API)",
