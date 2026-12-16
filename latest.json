@@ -1,5 +1,5 @@
 {
- "date": "2026-11-06",
+ "date": "2026-11-07",
  "picks": [
   {
    "source": "github",
@@ -8,8 +8,8 @@
   },
   {
    "source": "huggingface",
-   "title": "moonshotai/Kimi-K3.1-Pro",
-   "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+   "title": "speridlabs/idol",
+   "url": "https://huggingface.co/speridlabs/idol"
   },
   {
    "source": "youtube",
@@ -27,10 +27,10 @@
    "github": 20,
    "huggingface": 48,
    "youtube": 10,
-   "siliconvalley": 31,
+   "siliconvalley": 23,
    "arxiv": 63,
    "hardware": 25,
-   "compass": 141
+   "compass": 151
   },
   "top_orgs": [
    [
@@ -74,7 +74,7 @@
     5
    ]
   ],
-  "total": 338
+  "total": 340
  },
  "source": {
   "name": "Signals 4 (Signals API)",
