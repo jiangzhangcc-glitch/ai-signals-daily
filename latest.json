@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-09-01",
  "picks": [
   {
    "source": "github",
@@ -8,37 +8,54 @@
   },
   {
    "source": "huggingface",
-   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+   "title": "Qwen/Qwen3.8-Flash-Next",
+   "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
   },
   {
    "source": "youtube",
-   "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
-   "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A"
+   "title": "Why Linux will win over MacOS/Windows: Linux is best for AI agents | DHH and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=dja1V5Y9igI"
   },
   {
    "source": "siliconvalley",
-   "title": "Ridicule is a Feature",
-   "url": "https://www.notboring.co/p/ridicule-is-a-feature"
+   "title": "Weekly Dose of Optimism #208",
+   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-208"
   }
  ],
  "stats": {
   "by_source": {
    "github": 20,
-   "huggingface": 48,
-   "youtube": 14,
-   "siliconvalley": 23,
-   "arxiv": 59,
-   "hardware": 10,
-   "compass": 138
+   "huggingface": 49,
+   "youtube": 23,
+   "siliconvalley": 31,
+   "arxiv": 65,
+   "arena": 44,
+   "hardware": 32,
+   "compass": 157
   },
   "top_orgs": [
    [
-    "AMD News",
-    10
+    "Anthropic",
+    20
    ],
    [
     "Google",
+    15
+   ],
+   [
+    "The Robot Report",
+    15
+   ],
+   [
+    "OpenAI",
+    12
+   ],
+   [
+    "Lex Clips",
+    11
+   ],
+   [
+    "AMD News",
     10
    ],
    [
@@ -50,31 +67,15 @@
     7
    ],
    [
-    "OpenAI",
-    5
-   ],
-   [
-    "Anthropic",
-    5
-   ],
-   [
     "DeepSeek",
-    5
+    7
    ],
    [
-    "Kimi",
-    5
-   ],
-   [
-    "Google Gemini",
-    5
-   ],
-   [
-    "xAI",
-    5
+    "VentureBeat AI",
+    7
    ]
   ],
-  "total": 312
+  "total": 421
  },
  "source": {
   "name": "Signals 4 (Signals API)",
