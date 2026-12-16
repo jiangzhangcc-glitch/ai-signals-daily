@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "How AI is becoming dangerous | Daniel Kokotajlo and Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=dSnfvHT0z2w"
+   "title": "The sudden AI shutdown mystery | Daniel Kokotajlo and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=gWs0BiNOwfg"
   },
   {
    "source": "siliconvalley",
@@ -26,11 +26,11 @@
   "by_source": {
    "github": 20,
    "huggingface": 49,
-   "youtube": 18,
-   "siliconvalley": 23,
-   "arxiv": 61,
+   "youtube": 21,
+   "siliconvalley": 31,
+   "arxiv": 62,
    "hardware": 25,
-   "compass": 124
+   "compass": 151
   },
   "top_orgs": [
    [
@@ -39,7 +39,7 @@
    ],
    [
     "Lex Clips",
-    10
+    12
    ],
    [
     "AMD News",
@@ -48,6 +48,14 @@
    [
     "Google",
     10
+   ],
+   [
+    "tablinum",
+    8
+   ],
+   [
+    "Qwen",
+    6
    ],
    [
     "Dwarkesh Clips",
@@ -64,17 +72,9 @@
    [
     "Anthropic",
     5
-   ],
-   [
-    "DeepSeek",
-    5
-   ],
-   [
-    "Kimi",
-    5
    ]
   ],
-  "total": 320
+  "total": 359
  },
  "source": {
   "name": "Signals 4 (Signals API)",
