@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Is there a limit to AI intelligence? | Daniel Kokotajlo and Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=5t9-aNSyfI8"
+   "title": "Why AI Still Can't Be Trusted to Do AI Research – Daniel Kokotajlo & Ege Erdil",
+   "url": "https://www.youtube.com/watch?v=u1dcX788O_Q"
   },
   {
    "source": "siliconvalley",
@@ -27,10 +27,10 @@
    "github": 20,
    "huggingface": 49,
    "youtube": 23,
-   "siliconvalley": 31,
-   "arxiv": 60,
+   "siliconvalley": 27,
+   "arxiv": 61,
    "hardware": 25,
-   "compass": 120
+   "compass": 126
   },
   "top_orgs": [
    [
@@ -58,11 +58,7 @@
     6
    ],
    [
-    "NVIDIA",
-    5
-   ],
-   [
-    "OpenAI",
+    "Anthropic",
     5
    ],
    [
@@ -72,9 +68,13 @@
    [
     "Kimi",
     5
+   ],
+   [
+    "Google Gemini",
+    5
    ]
   ],
-  "total": 328
+  "total": 331
  },
  "source": {
   "name": "Signals 4 (Signals API)",
