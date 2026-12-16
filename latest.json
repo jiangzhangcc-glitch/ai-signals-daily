@@ -1,5 +1,5 @@
 {
- "date": "2026-09-15",
+ "date": "2026-09-16",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "AI Might Build Better AI Before It Can Be a Paralegal",
-   "url": "https://www.youtube.com/watch?v=O9ZU5A3F1wI"
+   "title": "Why AI Struggles to Keep Learning",
+   "url": "https://www.youtube.com/watch?v=Ne5WUNHRSz0"
   },
   {
    "source": "siliconvalley",
@@ -26,17 +26,17 @@
   "by_source": {
    "github": 20,
    "huggingface": 49,
-   "youtube": 16,
+   "youtube": 10,
    "siliconvalley": 31,
-   "arxiv": 61,
+   "arxiv": 64,
    "arena": 47,
    "hardware": 25,
-   "compass": 150
+   "compass": 151
   },
   "top_orgs": [
    [
     "Anthropic",
-    19
+    20
    ],
    [
     "Google",
@@ -55,10 +55,6 @@
     10
    ],
    [
-    "Lex Clips",
-    9
-   ],
-   [
     "Qwen",
     6
    ],
@@ -73,9 +69,13 @@
    [
     "Meta",
     5
+   ],
+   [
+    "NVIDIA",
+    5
    ]
   ],
-  "total": 399
+  "total": 397
  },
  "source": {
   "name": "Signals 4 (Signals API)",
