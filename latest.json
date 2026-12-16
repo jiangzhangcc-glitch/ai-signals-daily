@@ -1,5 +1,5 @@
 {
- "date": "2026-11-23",
+ "date": "2026-11-24",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "The brutality of prison explained by former criminal | Larry Lawton and Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=TdjtDZRIvhU"
+   "title": "Best prison workout routine - former criminal explains | Larry Lawton and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=XKOx4EDRiL8"
   },
   {
    "source": "siliconvalley",
@@ -26,20 +26,20 @@
   "by_source": {
    "github": 20,
    "huggingface": 50,
-   "youtube": 21,
-   "siliconvalley": 27,
-   "arxiv": 67,
+   "youtube": 23,
+   "siliconvalley": 23,
+   "arxiv": 62,
    "hardware": 25,
-   "compass": 119
+   "compass": 150
   },
   "top_orgs": [
    [
-    "The Robot Report",
+    "Lex Clips",
     15
    ],
    [
-    "Lex Clips",
-    13
+    "The Robot Report",
+    15
    ],
    [
     "AMD News",
@@ -55,7 +55,7 @@
    ],
    [
     "Dwarkesh Clips",
-    5
+    6
    ],
    [
     "NVIDIA",
@@ -66,15 +66,15 @@
     5
    ],
    [
-    "Kimi",
+    "DeepSeek",
     5
    ],
    [
-    "Google Gemini",
+    "Kimi",
     5
    ]
   ],
-  "total": 329
+  "total": 353
  },
  "source": {
   "name": "Signals 4 (Signals API)",
