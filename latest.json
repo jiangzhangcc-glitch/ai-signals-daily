@@ -1,5 +1,5 @@
 {
- "date": "2026-11-20",
+ "date": "2026-11-21",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Robberies in GTA 6 - jewelry thief explains | Larry Lawton and Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=13Ryd1dClGI"
+   "title": "Miami was built on drug money - Former criminal explains | Larry Lawton and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=NUsi75Ku0JU"
   },
   {
    "source": "siliconvalley",
@@ -25,12 +25,12 @@
  "stats": {
   "by_source": {
    "github": 20,
-   "huggingface": 48,
+   "huggingface": 49,
    "youtube": 20,
-   "siliconvalley": 31,
+   "siliconvalley": 23,
    "arxiv": 62,
    "hardware": 25,
-   "compass": 141
+   "compass": 151
   },
   "top_orgs": [
    [
@@ -54,6 +54,10 @@
     7
    ],
    [
+    "NVIDIA",
+    5
+   ],
+   [
     "OpenAI",
     5
    ],
@@ -68,13 +72,9 @@
    [
     "Kimi",
     5
-   ],
-   [
-    "xAI",
-    5
    ]
   ],
-  "total": 347
+  "total": 350
  },
  "source": {
   "name": "Signals 4 (Signals API)",
