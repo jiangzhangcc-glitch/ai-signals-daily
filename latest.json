@@ -1,5 +1,5 @@
 {
- "date": "2026-11-21",
+ "date": "2026-11-22",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Miami was built on drug money - Former criminal explains | Larry Lawton and Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=NUsi75Ku0JU"
+   "title": "How many people are psychopaths? - former criminal explains | Larry Lawton and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=dHQC2Tn5fwU"
   },
   {
    "source": "siliconvalley",
@@ -26,11 +26,11 @@
   "by_source": {
    "github": 20,
    "huggingface": 49,
-   "youtube": 20,
+   "youtube": 21,
    "siliconvalley": 23,
    "arxiv": 62,
    "hardware": 25,
-   "compass": 151
+   "compass": 114
   },
   "top_orgs": [
    [
@@ -50,11 +50,7 @@
     10
    ],
    [
-    "Qwen",
-    7
-   ],
-   [
-    "NVIDIA",
+    "SZLHOLDINGS",
     5
    ],
    [
@@ -70,11 +66,15 @@
     5
    ],
    [
-    "Kimi",
+    "Google Gemini",
+    5
+   ],
+   [
+    "Mistral",
     5
    ]
   ],
-  "total": 350
+  "total": 314
  },
  "source": {
   "name": "Signals 4 (Signals API)",
