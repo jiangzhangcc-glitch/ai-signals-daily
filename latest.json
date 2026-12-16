@@ -1,5 +1,5 @@
 {
- "date": "2026-11-04",
+ "date": "2026-11-05",
  "picks": [
   {
    "source": "github",
@@ -8,8 +8,8 @@
   },
   {
    "source": "huggingface",
-   "title": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
-   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+   "title": "moonshotai/Kimi-K3.1-Pro",
+   "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
   },
   {
    "source": "youtube",
@@ -25,12 +25,12 @@
  "stats": {
   "by_source": {
    "github": 20,
-   "huggingface": 49,
-   "youtube": 9,
-   "siliconvalley": 27,
+   "huggingface": 48,
+   "youtube": 10,
+   "siliconvalley": 31,
    "arxiv": 63,
    "hardware": 25,
-   "compass": 151
+   "compass": 139
   },
   "top_orgs": [
    [
@@ -47,7 +47,7 @@
    ],
    [
     "Qwen",
-    6
+    7
    ],
    [
     "NVIDIA",
@@ -66,15 +66,15 @@
     5
    ],
    [
-    "Kimi",
+    "Google Gemini",
     5
    ],
    [
-    "Google Gemini",
+    "xAI",
     5
    ]
   ],
-  "total": 344
+  "total": 336
  },
  "source": {
   "name": "Signals 4 (Signals API)",
