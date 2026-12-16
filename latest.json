@@ -1,5 +1,5 @@
 {
- "date": "2026-10-05",
+ "date": "2026-10-06",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Cortés fought other Spaniards while conquering the Aztecs - Si Sheppard",
-   "url": "https://www.youtube.com/watch?v=3yEg-eQozvU"
+   "title": "Why the Aztecs didn’t kill Cortés when they had the chance — Si Sheppard",
+   "url": "https://www.youtube.com/watch?v=TvKNejVXxqM"
   },
   {
    "source": "siliconvalley",
@@ -27,11 +27,11 @@
    "github": 20,
    "huggingface": 49,
    "youtube": 8,
-   "siliconvalley": 31,
-   "arxiv": 67,
+   "siliconvalley": 23,
+   "arxiv": 58,
    "arena": 46,
    "hardware": 25,
-   "compass": 150
+   "compass": 151
   },
   "top_orgs": [
    [
@@ -75,7 +75,7 @@
     5
    ]
   ],
-  "total": 396
+  "total": 380
  },
  "source": {
   "name": "Signals 4 (Signals API)",
