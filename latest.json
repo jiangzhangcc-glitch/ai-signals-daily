@@ -1,5 +1,5 @@
 {
- "date": "2026-09-21",
+ "date": "2026-09-22",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Diagnosis of Autism: Controversy around diagnosis creep | Andrew Scull and Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=au9u5O3Rk2Q"
+   "title": "Why Punishing an AI’s “Bad Thoughts” Can Backfire - Noam Brown",
+   "url": "https://www.youtube.com/watch?v=rSQzMoDESTY"
   },
   {
    "source": "siliconvalley",
@@ -27,8 +27,8 @@
    "github": 20,
    "huggingface": 49,
    "youtube": 23,
-   "siliconvalley": 29,
-   "arxiv": 72,
+   "siliconvalley": 31,
+   "arxiv": 62,
    "arena": 45,
    "hardware": 25,
    "compass": 150
@@ -36,7 +36,7 @@
   "top_orgs": [
    [
     "Anthropic",
-    19
+    20
    ],
    [
     "Lex Clips",
@@ -68,14 +68,14 @@
    ],
    [
     "DeepSeek",
-    6
+    5
    ],
    [
     "NVIDIA",
     5
    ]
   ],
-  "total": 413
+  "total": 405
  },
  "source": {
   "name": "Signals 4 (Signals API)",
