@@ -1,5 +1,5 @@
 {
- "date": "2026-10-06",
+ "date": "2026-10-07",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Why the Aztecs didn’t kill Cortés when they had the chance — Si Sheppard",
-   "url": "https://www.youtube.com/watch?v=TvKNejVXxqM"
+   "title": "Why the Aztec and Inca emperors cooperated with their captors — Si Sheppard",
+   "url": "https://www.youtube.com/watch?v=dpjf-6wZhSg"
   },
   {
    "source": "siliconvalley",
@@ -26,10 +26,10 @@
   "by_source": {
    "github": 20,
    "huggingface": 49,
-   "youtube": 8,
-   "siliconvalley": 23,
-   "arxiv": 58,
-   "arena": 46,
+   "youtube": 9,
+   "siliconvalley": 31,
+   "arxiv": 64,
+   "arena": 47,
    "hardware": 25,
    "compass": 151
   },
@@ -63,19 +63,19 @@
     7
    ],
    [
+    "francesca9805",
+    5
+   ],
+   [
     "Meta",
     5
    ],
    [
     "NVIDIA",
     5
-   ],
-   [
-    "DeepSeek",
-    5
    ]
   ],
-  "total": 380
+  "total": 396
  },
  "source": {
   "name": "Signals 4 (Signals API)",
