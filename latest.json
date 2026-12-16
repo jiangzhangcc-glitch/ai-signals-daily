@@ -1,5 +1,5 @@
 {
- "date": "2026-09-20",
+ "date": "2026-09-21",
  "picks": [
   {
    "source": "github",
@@ -8,13 +8,13 @@
   },
   {
    "source": "huggingface",
-   "title": "prism-ml/Ternary-Bonsai-2-27B-gguf",
-   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf"
+   "title": "convaiinnovations/laya",
+   "url": "https://huggingface.co/convaiinnovations/laya"
   },
   {
    "source": "youtube",
-   "title": "How drugs and psycho-pharmacology changed mental health | Andrew Scull and Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=izYesrEjyCw"
+   "title": "Diagnosis of Autism: Controversy around diagnosis creep | Andrew Scull and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=au9u5O3Rk2Q"
   },
   {
    "source": "siliconvalley",
@@ -27,9 +27,9 @@
    "github": 20,
    "huggingface": 49,
    "youtube": 23,
-   "siliconvalley": 23,
-   "arxiv": 61,
-   "arena": 47,
+   "siliconvalley": 29,
+   "arxiv": 72,
+   "arena": 45,
    "hardware": 25,
    "compass": 150
   },
@@ -39,11 +39,11 @@
     19
    ],
    [
-    "Google",
-    16
+    "Lex Clips",
+    15
    ],
    [
-    "Lex Clips",
+    "Google",
     15
    ],
    [
@@ -71,11 +71,11 @@
     6
    ],
    [
-    "Meta",
+    "NVIDIA",
     5
    ]
   ],
-  "total": 398
+  "total": 413
  },
  "source": {
   "name": "Signals 4 (Signals API)",
