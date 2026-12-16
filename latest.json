@@ -1,5 +1,5 @@
 {
- "date": "2026-10-04",
+ "date": "2026-10-05",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Cortés took the Aztec Empire by taking its emperor hostage - Si Sheppard",
-   "url": "https://www.youtube.com/watch?v=IeQQFxkE5v4"
+   "title": "Cortés fought other Spaniards while conquering the Aztecs - Si Sheppard",
+   "url": "https://www.youtube.com/watch?v=3yEg-eQozvU"
   },
   {
    "source": "siliconvalley",
@@ -26,9 +26,9 @@
   "by_source": {
    "github": 20,
    "huggingface": 49,
-   "youtube": 7,
-   "siliconvalley": 23,
-   "arxiv": 57,
+   "youtube": 8,
+   "siliconvalley": 31,
+   "arxiv": 67,
    "arena": 46,
    "hardware": 25,
    "compass": 150
@@ -36,7 +36,7 @@
   "top_orgs": [
    [
     "Anthropic",
-    23
+    24
    ],
    [
     "Google",
@@ -56,7 +56,7 @@
    ],
    [
     "Qwen",
-    8
+    7
    ],
    [
     "Dwarkesh Clips",
@@ -75,7 +75,7 @@
     5
    ]
   ],
-  "total": 377
+  "total": 396
  },
  "source": {
   "name": "Signals 4 (Signals API)",
