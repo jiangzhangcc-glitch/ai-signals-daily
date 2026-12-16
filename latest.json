@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Paul Christiano Predicted This AI Failure in 2018",
-   "url": "https://www.youtube.com/watch?v=BLYakfMJ-wE"
+   "title": "AI Will Finish Any Video Game by the End of 2027 – Daniel Kokotajlo & Ege Erdil",
+   "url": "https://www.youtube.com/watch?v=H2_0MOEYgWs"
   },
   {
    "source": "siliconvalley",
@@ -26,11 +26,11 @@
   "by_source": {
    "github": 20,
    "huggingface": 49,
-   "youtube": 22,
-   "siliconvalley": 22,
-   "arxiv": 60,
+   "youtube": 18,
+   "siliconvalley": 23,
+   "arxiv": 59,
    "hardware": 25,
-   "compass": 137
+   "compass": 143
   },
   "top_orgs": [
    [
@@ -39,7 +39,7 @@
    ],
    [
     "Lex Clips",
-    13
+    10
    ],
    [
     "AMD News",
@@ -48,6 +48,10 @@
    [
     "Google",
     10
+   ],
+   [
+    "DistributedAI",
+    8
    ],
    [
     "Qwen",
@@ -68,13 +72,9 @@
    [
     "Anthropic",
     5
-   ],
-   [
-    "DeepSeek",
-    5
    ]
   ],
-  "total": 335
+  "total": 337
  },
  "source": {
   "name": "Signals 4 (Signals API)",
