@@ -1,5 +1,5 @@
 {
- "date": "2026-10-02",
+ "date": "2026-10-03",
  "picks": [
   {
    "source": "github",
@@ -8,13 +8,13 @@
   },
   {
    "source": "huggingface",
-   "title": "convaiinnovations/laya",
-   "url": "https://huggingface.co/convaiinnovations/laya"
+   "title": "Cloudflare/clef",
+   "url": "https://huggingface.co/Cloudflare/clef"
   },
   {
    "source": "youtube",
-   "title": "How 168 Spaniards Captured the Inca Emperor - Si Sheppard",
-   "url": "https://www.youtube.com/watch?v=KbhNeFEqZS4"
+   "title": "Why Spain’s New World Riches Backfired - Si Sheppard",
+   "url": "https://www.youtube.com/watch?v=KO8JE7XK4Gs"
   },
   {
    "source": "siliconvalley",
@@ -27,16 +27,16 @@
    "github": 20,
    "huggingface": 49,
    "youtube": 7,
-   "siliconvalley": 31,
+   "siliconvalley": 23,
    "arxiv": 57,
-   "arena": 47,
+   "arena": 46,
    "hardware": 25,
-   "compass": 151
+   "compass": 150
   },
   "top_orgs": [
    [
     "Anthropic",
-    24
+    23
    ],
    [
     "Google",
@@ -48,7 +48,7 @@
    ],
    [
     "OpenAI",
-    14
+    13
    ],
    [
     "AMD News",
@@ -63,19 +63,19 @@
     7
    ],
    [
-    "ryugyosoft",
-    5
-   ],
-   [
     "Meta",
     5
    ],
    [
     "NVIDIA",
     5
+   ],
+   [
+    "DeepSeek",
+    5
    ]
   ],
-  "total": 387
+  "total": 377
  },
  "source": {
   "name": "Signals 4 (Signals API)",
