@@ -1,5 +1,5 @@
 {
- "date": "2026-11-13",
+ "date": "2026-11-14",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Are autonomous killer drones used in Ukraine war? | Military Analysis - Lex Fridman Podcast",
-   "url": "https://www.youtube.com/watch?v=ncz5aYl385k"
+   "title": "AI Can Do Everything…Except This",
+   "url": "https://www.youtube.com/watch?v=x7iwI6WfWS0"
   },
   {
    "source": "siliconvalley",
@@ -25,21 +25,17 @@
  "stats": {
   "by_source": {
    "github": 20,
-   "huggingface": 48,
-   "youtube": 19,
-   "siliconvalley": 23,
+   "huggingface": 47,
+   "youtube": 12,
+   "siliconvalley": 27,
    "arxiv": 60,
    "hardware": 25,
-   "compass": 147
+   "compass": 137
   },
   "top_orgs": [
    [
     "The Robot Report",
     15
-   ],
-   [
-    "Lex Clips",
-    14
    ],
    [
     "AMD News",
@@ -50,8 +46,12 @@
     10
    ],
    [
+    "Phoonnx",
+    8
+   ],
+   [
     "Qwen",
-    7
+    6
    ],
    [
     "NVIDIA",
@@ -66,15 +66,15 @@
     5
    ],
    [
-    "Kimi",
+    "Google Gemini",
     5
    ],
    [
-    "Google Gemini",
+    "xAI",
     5
    ]
   ],
-  "total": 342
+  "total": 328
  },
  "source": {
   "name": "Signals 4 (Signals API)",
