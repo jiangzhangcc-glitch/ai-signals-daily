@@ -1,5 +1,5 @@
 {
- "date": "2026-10-11",
+ "date": "2026-10-12",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "channel @lexfridman unavailable",
-   "url": "https://www.youtube.com/@lexfridman"
+   "title": "DeepSeek Solved AI’s Memory Problem",
+   "url": "https://www.youtube.com/watch?v=4fLVq6HJsKc"
   },
   {
    "source": "siliconvalley",
@@ -26,17 +26,17 @@
   "by_source": {
    "github": 20,
    "huggingface": 48,
-   "youtube": 10,
-   "siliconvalley": 23,
-   "arxiv": 62,
+   "youtube": 11,
+   "siliconvalley": 31,
+   "arxiv": 68,
    "arena": 47,
    "hardware": 25,
-   "compass": 149
+   "compass": 150
   },
   "top_orgs": [
    [
     "Anthropic",
-    22
+    24
    ],
    [
     "Google",
@@ -75,7 +75,7 @@
     5
    ]
   ],
-  "total": 384
+  "total": 400
  },
  "source": {
   "name": "Signals 4 (Signals API)",
