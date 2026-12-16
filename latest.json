@@ -1,5 +1,5 @@
 {
- "date": "2026-10-16",
+ "date": "2026-10-17",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Trillion dollars of compute: Secret to NVIDIA success | Lex Fridman and Jensen Huang in Taiwan",
-   "url": "https://www.youtube.com/watch?v=3Y4amw0KI8A"
+   "title": "The best street food in Taiwan with Jensen Huang | Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=LpH9BnXDEf0"
   },
   {
    "source": "siliconvalley",
@@ -26,20 +26,20 @@
   "by_source": {
    "github": 20,
    "huggingface": 49,
-   "youtube": 20,
-   "siliconvalley": 31,
+   "youtube": 23,
+   "siliconvalley": 23,
    "arxiv": 60,
    "hardware": 25,
-   "compass": 151
+   "compass": 148
   },
   "top_orgs": [
    [
-    "The Robot Report",
+    "Lex Clips",
     15
    ],
    [
-    "Lex Clips",
-    11
+    "The Robot Report",
+    15
    ],
    [
     "AMD News",
@@ -51,11 +51,11 @@
    ],
    [
     "Qwen",
-    8
+    7
    ],
    [
     "Dwarkesh Clips",
-    7
+    6
    ],
    [
     "NVIDIA",
@@ -70,11 +70,11 @@
     5
    ],
    [
-    "DeepSeek",
+    "Google Gemini",
     5
    ]
   ],
-  "total": 356
+  "total": 348
  },
  "source": {
   "name": "Signals 4 (Signals API)",
