@@ -1,5 +1,5 @@
 {
- "date": "2026-10-20",
+ "date": "2026-10-21",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Gemini 4 Argon Is Not What I Expected",
-   "url": "https://www.youtube.com/watch?v=LWxX6vvHfrc"
+   "title": "channel @lexfridman unavailable",
+   "url": "https://www.youtube.com/@lexfridman"
   },
   {
    "source": "siliconvalley",
@@ -26,17 +26,13 @@
   "by_source": {
    "github": 20,
    "huggingface": 49,
-   "youtube": 20,
-   "siliconvalley": 23,
-   "arxiv": 55,
+   "youtube": 9,
+   "siliconvalley": 31,
+   "arxiv": 65,
    "hardware": 25,
-   "compass": 151
+   "compass": 150
   },
   "top_orgs": [
-   [
-    "Lex Clips",
-    15
-   ],
    [
     "The Robot Report",
     15
@@ -72,9 +68,13 @@
    [
     "DeepSeek",
     5
+   ],
+   [
+    "Kimi",
+    5
    ]
   ],
-  "total": 343
+  "total": 349
  },
  "source": {
   "name": "Signals 4 (Signals API)",
