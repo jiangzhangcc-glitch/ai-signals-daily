@@ -1,5 +1,5 @@
 {
- "date": "2026-10-07",
+ "date": "2026-10-08",
  "picks": [
   {
    "source": "github",
@@ -8,13 +8,13 @@
   },
   {
    "source": "huggingface",
-   "title": "Cloudflare/clef",
-   "url": "https://huggingface.co/Cloudflare/clef"
+   "title": "autotrust/JEV-27B-VL",
+   "url": "https://huggingface.co/autotrust/JEV-27B-VL"
   },
   {
    "source": "youtube",
-   "title": "Why the Aztec and Inca emperors cooperated with their captors — Si Sheppard",
-   "url": "https://www.youtube.com/watch?v=dpjf-6wZhSg"
+   "title": "Why the Maya were harder to conquer than the Aztecs — Si Sheppard",
+   "url": "https://www.youtube.com/watch?v=rGjIBv-nAQw"
   },
   {
    "source": "siliconvalley",
@@ -31,7 +31,7 @@
    "arxiv": 64,
    "arena": 47,
    "hardware": 25,
-   "compass": 151
+   "compass": 150
   },
   "top_orgs": [
    [
@@ -48,7 +48,7 @@
    ],
    [
     "OpenAI",
-    13
+    12
    ],
    [
     "AMD News",
@@ -63,19 +63,19 @@
     7
    ],
    [
-    "francesca9805",
-    5
-   ],
-   [
     "Meta",
     5
    ],
    [
     "NVIDIA",
     5
+   ],
+   [
+    "DeepSeek",
+    5
    ]
   ],
-  "total": 396
+  "total": 395
  },
  "source": {
   "name": "Signals 4 (Signals API)",
