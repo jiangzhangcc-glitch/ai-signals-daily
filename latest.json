@@ -1,5 +1,5 @@
 {
- "date": "2026-10-28",
+ "date": "2026-10-29",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "channel @lexfridman unavailable",
-   "url": "https://www.youtube.com/@lexfridman"
+   "title": "The $1 trillion dollar problem - Navier Stokes expert explains | Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=BkxiZgoW2B4"
   },
   {
    "source": "siliconvalley",
@@ -26,8 +26,8 @@
   "by_source": {
    "github": 20,
    "huggingface": 49,
-   "youtube": 10,
-   "siliconvalley": 31,
+   "youtube": 21,
+   "siliconvalley": 23,
    "arxiv": 62,
    "hardware": 25,
    "compass": 149
@@ -36,6 +36,10 @@
    [
     "The Robot Report",
     15
+   ],
+   [
+    "Lex Clips",
+    13
    ],
    [
     "AMD News",
@@ -47,7 +51,15 @@
    ],
    [
     "Qwen",
-    7
+    6
+   ],
+   [
+    "Dwarkesh Clips",
+    6
+   ],
+   [
+    "storytold",
+    5
    ],
    [
     "NVIDIA",
@@ -60,21 +72,9 @@
    [
     "Anthropic",
     5
-   ],
-   [
-    "DeepSeek",
-    5
-   ],
-   [
-    "Kimi",
-    5
-   ],
-   [
-    "Google Gemini",
-    5
    ]
   ],
-  "total": 346
+  "total": 349
  },
  "source": {
   "name": "Signals 4 (Signals API)",
