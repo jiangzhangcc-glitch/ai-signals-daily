@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Why AI lies to humans | Daniel Kokotajlo and Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=Vdsm7SLrrOw"
+   "title": "Who will win AI race? | Daniel Kokotajlo and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=ydvlHMp1RSE"
   },
   {
    "source": "siliconvalley",
@@ -27,10 +27,10 @@
    "github": 20,
    "huggingface": 50,
    "youtube": 24,
-   "siliconvalley": 31,
+   "siliconvalley": 23,
    "arxiv": 61,
    "hardware": 25,
-   "compass": 140
+   "compass": 150
   },
   "top_orgs": [
    [
@@ -66,15 +66,15 @@
     5
    ],
    [
-    "DeepSeek",
+    "Anthropic",
     5
    ],
    [
-    "Kimi",
+    "DeepSeek",
     5
    ]
   ],
-  "total": 351
+  "total": 353
  },
  "source": {
   "name": "Signals 4 (Signals API)",
