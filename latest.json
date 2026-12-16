@@ -1,5 +1,5 @@
 {
- "date": "2026-11-14",
+ "date": "2026-11-15",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "AI Can Do Everything…Except This",
-   "url": "https://www.youtube.com/watch?v=x7iwI6WfWS0"
+   "title": "Putin vs Zelenskyy - military analysis of each as wartime leaders | Russia-Ukraine War",
+   "url": "https://www.youtube.com/watch?v=Y_DQCiuqjtE"
   },
   {
    "source": "siliconvalley",
@@ -26,13 +26,17 @@
   "by_source": {
    "github": 20,
    "huggingface": 47,
-   "youtube": 12,
-   "siliconvalley": 27,
+   "youtube": 18,
+   "siliconvalley": 23,
    "arxiv": 60,
    "hardware": 25,
-   "compass": 137
+   "compass": 149
   },
   "top_orgs": [
+   [
+    "Lex Clips",
+    15
+   ],
    [
     "The Robot Report",
     15
@@ -46,12 +50,8 @@
     10
    ],
    [
-    "Phoonnx",
-    8
-   ],
-   [
     "Qwen",
-    6
+    7
    ],
    [
     "NVIDIA",
@@ -62,19 +62,19 @@
     5
    ],
    [
+    "Anthropic",
+    5
+   ],
+   [
     "DeepSeek",
     5
    ],
    [
-    "Google Gemini",
-    5
-   ],
-   [
-    "xAI",
+    "Kimi",
     5
    ]
   ],
-  "total": 328
+  "total": 342
  },
  "source": {
   "name": "Signals 4 (Signals API)",
