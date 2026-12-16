@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "What AI Will Be Able to Do by the End of 2027",
-   "url": "https://www.youtube.com/watch?v=aJ6pj3ogzSo"
+   "title": "How Much Is AI Already Speeding Up AI Research?",
+   "url": "https://www.youtube.com/watch?v=hKb32JAqZwc"
   },
   {
    "source": "siliconvalley",
@@ -26,20 +26,20 @@
   "by_source": {
    "github": 20,
    "huggingface": 48,
-   "youtube": 23,
-   "siliconvalley": 23,
-   "arxiv": 64,
+   "youtube": 19,
+   "siliconvalley": 31,
+   "arxiv": 68,
    "hardware": 25,
-   "compass": 122
+   "compass": 138
   },
   "top_orgs": [
    [
-    "Lex Clips",
+    "The Robot Report",
     15
    ],
    [
-    "The Robot Report",
-    15
+    "Lex Clips",
+    10
    ],
    [
     "AMD News",
@@ -66,15 +66,15 @@
     5
    ],
    [
-    "DeepSeek",
+    "Anthropic",
     5
    ],
    [
-    "Google Gemini",
+    "Kimi",
     5
    ]
   ],
-  "total": 325
+  "total": 349
  },
  "source": {
   "name": "Signals 4 (Signals API)",
