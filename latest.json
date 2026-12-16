@@ -1,5 +1,5 @@
 {
- "date": "2026-10-27",
+ "date": "2026-10-28",
  "picks": [
   {
    "source": "github",
@@ -25,12 +25,12 @@
  "stats": {
   "by_source": {
    "github": 20,
-   "huggingface": 48,
+   "huggingface": 49,
    "youtube": 10,
    "siliconvalley": 31,
-   "arxiv": 68,
+   "arxiv": 62,
    "hardware": 25,
-   "compass": 139
+   "compass": 149
   },
   "top_orgs": [
    [
@@ -48,10 +48,6 @@
    [
     "Qwen",
     7
-   ],
-   [
-    "storytold",
-    5
    ],
    [
     "NVIDIA",
@@ -72,9 +68,13 @@
    [
     "Kimi",
     5
+   ],
+   [
+    "Google Gemini",
+    5
    ]
   ],
-  "total": 341
+  "total": 346
  },
  "source": {
   "name": "Signals 4 (Signals API)",
