@@ -1,5 +1,5 @@
 {
- "date": "2026-09-27",
+ "date": "2026-09-28",
  "picks": [
   {
    "source": "github",
@@ -13,30 +13,30 @@
   },
   {
    "source": "youtube",
-   "title": "When Japan Started a War and Counted on America to End It - Sarah Paine",
-   "url": "https://www.youtube.com/watch?v=iGVtd2wTz_s"
+   "title": "The Gulf War Worked Because America Knew What It Wanted - Sarah Paine",
+   "url": "https://www.youtube.com/watch?v=zIw08QsdY-4"
   },
   {
    "source": "siliconvalley",
-   "title": "Weekly Dose of Optimism #212",
-   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-212"
+   "title": "Airbound: As We May Move",
+   "url": "https://www.notboring.co/p/airbound-as-we-may-move"
   }
  ],
  "stats": {
   "by_source": {
    "github": 20,
    "huggingface": 50,
-   "youtube": 16,
-   "siliconvalley": 23,
-   "arxiv": 60,
+   "youtube": 11,
+   "siliconvalley": 31,
+   "arxiv": 65,
    "arena": 50,
    "hardware": 25,
-   "compass": 150
+   "compass": 151
   },
   "top_orgs": [
    [
     "Anthropic",
-    21
+    23
    ],
    [
     "Google",
@@ -59,10 +59,6 @@
     8
    ],
    [
-    "Lex Clips",
-    8
-   ],
-   [
     "Dwarkesh Clips",
     6
    ],
@@ -73,9 +69,13 @@
    [
     "Meta",
     5
+   ],
+   [
+    "NVIDIA",
+    5
    ]
   ],
-  "total": 394
+  "total": 403
  },
  "source": {
   "name": "Signals 4 (Signals API)",
