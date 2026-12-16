@@ -1,5 +1,5 @@
 {
- "date": "2026-11-11",
+ "date": "2026-11-12",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Russia's bombing campaign in Ukraine explained by military analyst | Lex Fridman Podcast",
-   "url": "https://www.youtube.com/watch?v=wlbYWsTYFFY"
+   "title": "How Russia uses jet-powered drones | Russia-Ukraine War - Military Analysis",
+   "url": "https://www.youtube.com/watch?v=5_M0ZGpvHaQ"
   },
   {
    "source": "siliconvalley",
@@ -26,8 +26,8 @@
   "by_source": {
    "github": 20,
    "huggingface": 48,
-   "youtube": 11,
-   "siliconvalley": 31,
+   "youtube": 16,
+   "siliconvalley": 23,
    "arxiv": 62,
    "hardware": 25,
    "compass": 150
@@ -44,6 +44,10 @@
    [
     "Google",
     10
+   ],
+   [
+    "Lex Clips",
+    9
    ],
    [
     "Qwen",
@@ -68,13 +72,9 @@
    [
     "Google Gemini",
     5
-   ],
-   [
-    "xAI",
-    5
    ]
   ],
-  "total": 347
+  "total": 344
  },
  "source": {
   "name": "Signals 4 (Signals API)",
