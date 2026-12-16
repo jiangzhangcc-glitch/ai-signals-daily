@@ -1,5 +1,5 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "AI Will Finish Any Video Game by the End of 2027 – Daniel Kokotajlo & Ege Erdil",
-   "url": "https://www.youtube.com/watch?v=H2_0MOEYgWs"
+   "title": "The AI agent swarm that hacked Hugging Face: What actually happened | Lex Fridman Podcast",
+   "url": "https://www.youtube.com/watch?v=q_3Up2cPk5E"
   },
   {
    "source": "siliconvalley",
@@ -25,21 +25,16 @@
  "stats": {
   "by_source": {
    "github": 20,
-   "huggingface": 49,
-   "youtube": 18,
-   "siliconvalley": 23,
-   "arxiv": 59,
+   "huggingface": 50,
+   "youtube": 16,
+   "siliconvalley": 27,
    "hardware": 25,
-   "compass": 143
+   "compass": 151
   },
   "top_orgs": [
    [
     "The Robot Report",
     15
-   ],
-   [
-    "Lex Clips",
-    10
    ],
    [
     "AMD News",
@@ -50,7 +45,7 @@
     10
    ],
    [
-    "DistributedAI",
+    "Lex Clips",
     8
    ],
    [
@@ -72,9 +67,13 @@
    [
     "Anthropic",
     5
+   ],
+   [
+    "DeepSeek",
+    5
    ]
   ],
-  "total": 337
+  "total": 289
  },
  "source": {
   "name": "Signals 4 (Signals API)",
