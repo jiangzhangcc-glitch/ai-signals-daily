@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "picks": [
   {
    "source": "github",
@@ -13,24 +13,24 @@
   },
   {
    "source": "youtube",
-   "title": "Why AI Still Can't Be Trusted to Do AI Research – Daniel Kokotajlo & Ege Erdil",
-   "url": "https://www.youtube.com/watch?v=u1dcX788O_Q"
+   "title": "What Happens When You Give an AI Money and Freedom? – Daniel Kokotajlo & Ege Erdil",
+   "url": "https://www.youtube.com/watch?v=JGa-NbwbxI8"
   },
   {
    "source": "siliconvalley",
-   "title": "The Shape of Cars to Come",
-   "url": "https://www.notboring.co/p/the-shape-of-cars-to-come"
+   "title": "Weekly Dose of Optimism #223",
+   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-223"
   }
  ],
  "stats": {
   "by_source": {
    "github": 20,
-   "huggingface": 49,
+   "huggingface": 48,
    "youtube": 23,
-   "siliconvalley": 27,
-   "arxiv": 61,
+   "siliconvalley": 31,
+   "arxiv": 64,
    "hardware": 25,
-   "compass": 126
+   "compass": 151
   },
   "top_orgs": [
    [
@@ -51,11 +51,19 @@
    ],
    [
     "Qwen",
-    8
+    7
    ],
    [
     "Dwarkesh Clips",
     6
+   ],
+   [
+    "NVIDIA",
+    5
+   ],
+   [
+    "OpenAI",
+    5
    ],
    [
     "Anthropic",
@@ -64,17 +72,9 @@
    [
     "DeepSeek",
     5
-   ],
-   [
-    "Kimi",
-    5
-   ],
-   [
-    "Google Gemini",
-    5
    ]
   ],
-  "total": 331
+  "total": 362
  },
  "source": {
   "name": "Signals 4 (Signals API)",
