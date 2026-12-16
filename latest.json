@@ -1,5 +1,5 @@
 {
- "date": "2026-10-22",
+ "date": "2026-10-23",
  "picks": [
   {
    "source": "github",
@@ -13,20 +13,20 @@
   },
   {
    "source": "youtube",
-   "title": "Gemini 4 Argon Is Not What I Expected",
-   "url": "https://www.youtube.com/watch?v=LWxX6vvHfrc"
+   "title": "There Aren’t Enough Machines to 10x AI Chips",
+   "url": "https://www.youtube.com/watch?v=_cr6GwaaRws"
   },
   {
    "source": "siliconvalley",
-   "title": "Weekly Dose of Optimism #215",
-   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-215"
+   "title": "Weekly Dose of Optimism #216",
+   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-216"
   }
  ],
  "stats": {
   "by_source": {
    "github": 20,
    "huggingface": 49,
-   "youtube": 10,
+   "youtube": 11,
    "siliconvalley": 31,
    "arxiv": 64,
    "hardware": 25,
@@ -46,12 +46,16 @@
     10
    ],
    [
+    "Lex Clips",
+    8
+   ],
+   [
     "Qwen",
     7
    ],
    [
-    "black-forest-labs",
-    5
+    "Attila115",
+    7
    ],
    [
     "NVIDIA",
@@ -59,10 +63,6 @@
    ],
    [
     "OpenAI",
-    5
-   ],
-   [
-    "Anthropic",
     5
    ],
    [
@@ -74,7 +74,7 @@
     5
    ]
   ],
-  "total": 349
+  "total": 350
  },
  "source": {
   "name": "Signals 4 (Signals API)",
