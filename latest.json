@@ -1,5 +1,5 @@
 {
- "date": "2026-10-09",
+ "date": "2026-10-10",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Could the Aztecs and Inca have beaten the Spanish? - Si Sheppard",
-   "url": "https://www.youtube.com/watch?v=W5AzhHqawpU"
+   "title": "Why the conquistadors thought they could win — Si Sheppard",
+   "url": "https://www.youtube.com/watch?v=3ZmX6Kog8sQ"
   },
   {
    "source": "siliconvalley",
@@ -26,17 +26,17 @@
   "by_source": {
    "github": 20,
    "huggingface": 48,
-   "youtube": 9,
-   "siliconvalley": 31,
+   "youtube": 17,
+   "siliconvalley": 23,
    "arxiv": 62,
    "arena": 47,
    "hardware": 25,
-   "compass": 150
+   "compass": 149
   },
   "top_orgs": [
    [
     "Anthropic",
-    24
+    23
    ],
    [
     "Google",
@@ -48,7 +48,7 @@
    ],
    [
     "OpenAI",
-    13
+    12
    ],
    [
     "AMD News",
@@ -56,7 +56,7 @@
    ],
    [
     "Qwen",
-    7
+    8
    ],
    [
     "Dwarkesh Clips",
@@ -75,7 +75,7 @@
     5
    ]
   ],
-  "total": 392
+  "total": 391
  },
  "source": {
   "name": "Signals 4 (Signals API)",
