@@ -1,5 +1,5 @@
 {
- "date": "2026-11-08",
+ "date": "2026-11-09",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "OpenAI's Astra Just Opened The Black Box Of AI",
-   "url": "https://www.youtube.com/watch?v=GJ6PMUm5oTA"
+   "title": "Was Robert Moses a Hero or a Villain? - Robert Caro",
+   "url": "https://www.youtube.com/watch?v=HqQYah4tXS4"
   },
   {
    "source": "siliconvalley",
@@ -26,11 +26,11 @@
   "by_source": {
    "github": 20,
    "huggingface": 48,
-   "youtube": 10,
+   "youtube": 17,
    "siliconvalley": 23,
-   "arxiv": 63,
+   "arxiv": 62,
    "hardware": 25,
-   "compass": 141
+   "compass": 150
   },
   "top_orgs": [
    [
@@ -46,8 +46,16 @@
     10
    ],
    [
+    "Lex Clips",
+    9
+   ],
+   [
     "Qwen",
     7
+   ],
+   [
+    "Dwarkesh Clips",
+    6
    ],
    [
     "NVIDIA",
@@ -62,19 +70,11 @@
     5
    ],
    [
-    "DeepSeek",
-    5
-   ],
-   [
     "Kimi",
-    5
-   ],
-   [
-    "Google Gemini",
     5
    ]
   ],
-  "total": 330
+  "total": 345
  },
  "source": {
   "name": "Signals 4 (Signals API)",
