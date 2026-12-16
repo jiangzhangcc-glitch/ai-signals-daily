@@ -1,5 +1,5 @@
 {
- "date": "2026-10-12",
+ "date": "2026-10-13",
  "picks": [
   {
    "source": "github",
@@ -13,20 +13,20 @@
   },
   {
    "source": "youtube",
-   "title": "DeepSeek Solved AI’s Memory Problem",
-   "url": "https://www.youtube.com/watch?v=4fLVq6HJsKc"
+   "title": "OpenAI’s New AI Is Doing Things We Barely Understand",
+   "url": "https://www.youtube.com/watch?v=z_sXLlLVUls"
   },
   {
    "source": "siliconvalley",
-   "title": "Weekly Dose of Optimism #214",
-   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-214"
+   "title": "Runway: Learning From Watching the World",
+   "url": "https://www.notboring.co/p/runway-learning-from-watching-the"
   }
  ],
  "stats": {
   "by_source": {
    "github": 20,
-   "huggingface": 48,
-   "youtube": 11,
+   "huggingface": 49,
+   "youtube": 12,
    "siliconvalley": 31,
    "arxiv": 68,
    "arena": 47,
@@ -75,7 +75,7 @@
     5
    ]
   ],
-  "total": 400
+  "total": 402
  },
  "source": {
   "name": "Signals 4 (Signals API)",
