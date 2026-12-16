@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "50% chance AI fully controls humans by 2028: Point of no return | Daniel Kokotajlo and Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=IXFsnJFEql8"
+   "title": "US vs China: Mutually-assured destruction with AI | Daniel Kokotajlo and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=snqi_5MrcYE"
   },
   {
    "source": "siliconvalley",
@@ -27,10 +27,10 @@
    "github": 20,
    "huggingface": 50,
    "youtube": 24,
-   "siliconvalley": 23,
+   "siliconvalley": 27,
    "arxiv": 61,
    "hardware": 25,
-   "compass": 141
+   "compass": 132
   },
   "top_orgs": [
    [
@@ -51,7 +51,7 @@
    ],
    [
     "Qwen",
-    9
+    8
    ],
    [
     "Dwarkesh Clips",
@@ -62,19 +62,19 @@
     5
    ],
    [
-    "OpenAI",
-    5
-   ],
-   [
     "Anthropic",
     5
    ],
    [
     "DeepSeek",
     5
+   ],
+   [
+    "Google Gemini",
+    5
    ]
   ],
-  "total": 344
+  "total": 339
  },
  "source": {
   "name": "Signals 4 (Signals API)",
