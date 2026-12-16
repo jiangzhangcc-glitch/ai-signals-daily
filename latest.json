@@ -1,5 +1,5 @@
 {
- "date": "2026-09-26",
+ "date": "2026-09-27",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "How Japan's invasion of China led to Pearl Harbor - Sarah Paine",
-   "url": "https://www.youtube.com/watch?v=e_nSyHSmOmo"
+   "title": "When Japan Started a War and Counted on America to End It - Sarah Paine",
+   "url": "https://www.youtube.com/watch?v=iGVtd2wTz_s"
   },
   {
    "source": "siliconvalley",
@@ -26,7 +26,7 @@
   "by_source": {
    "github": 20,
    "huggingface": 50,
-   "youtube": 21,
+   "youtube": 16,
    "siliconvalley": 23,
    "arxiv": 60,
    "arena": 50,
@@ -51,15 +51,15 @@
     15
    ],
    [
-    "Lex Clips",
-    13
-   ],
-   [
     "AMD News",
     10
    ],
    [
     "Qwen",
+    8
+   ],
+   [
+    "Lex Clips",
     8
    ],
    [
@@ -75,7 +75,7 @@
     5
    ]
   ],
-  "total": 399
+  "total": 394
  },
  "source": {
   "name": "Signals 4 (Signals API)",
