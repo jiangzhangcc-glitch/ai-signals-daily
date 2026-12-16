@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "picks": [
   {
    "source": "github",
@@ -8,33 +8,38 @@
   },
   {
    "source": "huggingface",
-   "title": "thinkingmachines/Inkling-2-Mini",
-   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+   "title": "Amazon-FMR/Ergo",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo"
   },
   {
    "source": "youtube",
-   "title": "The AI agent swarm that hacked Hugging Face: What actually happened | Lex Fridman Podcast",
-   "url": "https://www.youtube.com/watch?v=q_3Up2cPk5E"
+   "title": "How AI is becoming dangerous | Daniel Kokotajlo and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=dSnfvHT0z2w"
   },
   {
    "source": "siliconvalley",
-   "title": "Weekly Dose of Optimism #221",
-   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-221"
+   "title": "My Essay on Michael Levin in LIFE",
+   "url": "https://www.notboring.co/p/my-essay-on-michael-levin-in-life"
   }
  ],
  "stats": {
   "by_source": {
    "github": 20,
-   "huggingface": 50,
-   "youtube": 16,
-   "siliconvalley": 27,
+   "huggingface": 49,
+   "youtube": 18,
+   "siliconvalley": 23,
+   "arxiv": 61,
    "hardware": 25,
-   "compass": 151
+   "compass": 124
   },
   "top_orgs": [
    [
     "The Robot Report",
     15
+   ],
+   [
+    "Lex Clips",
+    10
    ],
    [
     "AMD News",
@@ -43,14 +48,6 @@
    [
     "Google",
     10
-   ],
-   [
-    "Lex Clips",
-    8
-   ],
-   [
-    "Qwen",
-    7
    ],
    [
     "Dwarkesh Clips",
@@ -71,9 +68,13 @@
    [
     "DeepSeek",
     5
+   ],
+   [
+    "Kimi",
+    5
    ]
   ],
-  "total": 289
+  "total": 320
  },
  "source": {
   "name": "Signals 4 (Signals API)",
