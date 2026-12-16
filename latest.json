@@ -1,5 +1,5 @@
 {
- "date": "2026-09-28",
+ "date": "2026-09-29",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "The Gulf War Worked Because America Knew What It Wanted - Sarah Paine",
-   "url": "https://www.youtube.com/watch?v=zIw08QsdY-4"
+   "title": "Why Great Powers Keep Losing to Insurgencies - Sarah Paine",
+   "url": "https://www.youtube.com/watch?v=6tVCx8AMH38"
   },
   {
    "source": "siliconvalley",
@@ -26,10 +26,10 @@
   "by_source": {
    "github": 20,
    "huggingface": 50,
-   "youtube": 11,
-   "siliconvalley": 31,
-   "arxiv": 65,
-   "arena": 50,
+   "youtube": 7,
+   "siliconvalley": 27,
+   "arxiv": 60,
+   "arena": 48,
    "hardware": 25,
    "compass": 151
   },
@@ -40,15 +40,15 @@
    ],
    [
     "Google",
-    17
-   ],
-   [
-    "OpenAI",
-    15
+    16
    ],
    [
     "The Robot Report",
     15
+   ],
+   [
+    "OpenAI",
+    14
    ],
    [
     "AMD News",
@@ -75,7 +75,7 @@
     5
    ]
   ],
-  "total": 403
+  "total": 388
  },
  "source": {
   "name": "Signals 4 (Signals API)",
