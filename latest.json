@@ -1,5 +1,5 @@
 {
- "date": "2026-10-24",
+ "date": "2026-10-25",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Do Chip Fabs Even Need Clean Rooms?",
-   "url": "https://www.youtube.com/watch?v=5rpevwB36Jk"
+   "title": "channel @lexfridman unavailable",
+   "url": "https://www.youtube.com/@lexfridman"
   },
   {
    "source": "siliconvalley",
@@ -26,11 +26,11 @@
   "by_source": {
    "github": 20,
    "huggingface": 48,
-   "youtube": 7,
+   "youtube": 9,
    "siliconvalley": 23,
    "arxiv": 64,
    "hardware": 25,
-   "compass": 141
+   "compass": 151
   },
   "top_orgs": [
    [
@@ -74,7 +74,7 @@
     5
    ]
   ],
-  "total": 328
+  "total": 340
  },
  "source": {
   "name": "Signals 4 (Signals API)",
