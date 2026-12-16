@@ -1,5 +1,5 @@
 {
- "date": "2026-11-15",
+ "date": "2026-11-16",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Putin vs Zelenskyy - military analysis of each as wartime leaders | Russia-Ukraine War",
-   "url": "https://www.youtube.com/watch?v=Y_DQCiuqjtE"
+   "title": "US war against China or Russia: Why military experts are wrong | Lex Fridman Podcast",
+   "url": "https://www.youtube.com/watch?v=uixy3VTzYok"
   },
   {
    "source": "siliconvalley",
@@ -27,10 +27,10 @@
    "github": 20,
    "huggingface": 47,
    "youtube": 18,
-   "siliconvalley": 23,
-   "arxiv": 60,
+   "siliconvalley": 31,
+   "arxiv": 64,
    "hardware": 25,
-   "compass": 149
+   "compass": 111
   },
   "top_orgs": [
    [
@@ -51,7 +51,7 @@
    ],
    [
     "Qwen",
-    7
+    6
    ],
    [
     "NVIDIA",
@@ -70,11 +70,11 @@
     5
    ],
    [
-    "Kimi",
+    "Cohere",
     5
    ]
   ],
-  "total": 342
+  "total": 316
  },
  "source": {
   "name": "Signals 4 (Signals API)",
