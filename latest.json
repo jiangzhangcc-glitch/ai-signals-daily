@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "How AI could kill all humans | Daniel Kokotajlo and Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=MKX3kSzLhKw"
+   "title": "Is there a limit to AI intelligence? | Daniel Kokotajlo and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=5t9-aNSyfI8"
   },
   {
    "source": "siliconvalley",
@@ -25,12 +25,12 @@
  "stats": {
   "by_source": {
    "github": 20,
-   "huggingface": 50,
-   "youtube": 24,
-   "siliconvalley": 27,
-   "arxiv": 59,
+   "huggingface": 49,
+   "youtube": 23,
+   "siliconvalley": 31,
+   "arxiv": 60,
    "hardware": 25,
-   "compass": 151
+   "compass": 120
   },
   "top_orgs": [
    [
@@ -66,15 +66,15 @@
     5
    ],
    [
-    "Anthropic",
+    "DeepSeek",
     5
    ],
    [
-    "DeepSeek",
+    "Kimi",
     5
    ]
   ],
-  "total": 356
+  "total": 328
  },
  "source": {
   "name": "Signals 4 (Signals API)",
