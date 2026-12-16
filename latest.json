@@ -1,5 +1,5 @@
 {
- "date": "2026-09-25",
+ "date": "2026-09-26",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "What the Hugging Face Incident Reveals About AI Alignment - Noam Brown",
-   "url": "https://www.youtube.com/watch?v=Z88ZUZB2VWs"
+   "title": "How Japan's invasion of China led to Pearl Harbor - Sarah Paine",
+   "url": "https://www.youtube.com/watch?v=e_nSyHSmOmo"
   },
   {
    "source": "siliconvalley",
@@ -26,12 +26,12 @@
   "by_source": {
    "github": 20,
    "huggingface": 50,
-   "youtube": 23,
-   "siliconvalley": 29,
+   "youtube": 21,
+   "siliconvalley": 23,
    "arxiv": 60,
-   "arena": 48,
+   "arena": 50,
    "hardware": 25,
-   "compass": 151
+   "compass": 150
   },
   "top_orgs": [
    [
@@ -40,11 +40,7 @@
    ],
    [
     "Google",
-    16
-   ],
-   [
-    "Lex Clips",
-    15
+    17
    ],
    [
     "OpenAI",
@@ -53,6 +49,10 @@
    [
     "The Robot Report",
     15
+   ],
+   [
+    "Lex Clips",
+    13
    ],
    [
     "AMD News",
@@ -75,7 +75,7 @@
     5
    ]
   ],
-  "total": 406
+  "total": 399
  },
  "source": {
   "name": "Signals 4 (Signals API)",
