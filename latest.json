@@ -1,5 +1,5 @@
 {
- "date": "2026-11-25",
+ "date": "2026-12-16",
  "picks": [
   {
    "source": "github",
@@ -8,39 +8,31 @@
   },
   {
    "source": "huggingface",
-   "title": "thinkingmachines/Inkling-2-Mini",
-   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
    "source": "youtube",
-   "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
-   "url": "https://www.youtube.com/watch?v=hwWlEuI359w"
+   "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+   "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A"
   },
   {
    "source": "siliconvalley",
-   "title": "Weekly Dose of Optimism #220",
-   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-220"
+   "title": "Ridicule is a Feature",
+   "url": "https://www.notboring.co/p/ridicule-is-a-feature"
   }
  ],
  "stats": {
   "by_source": {
    "github": 20,
-   "huggingface": 50,
-   "youtube": 24,
+   "huggingface": 48,
+   "youtube": 14,
    "siliconvalley": 23,
-   "arxiv": 62,
-   "hardware": 25,
-   "compass": 140
+   "arxiv": 59,
+   "hardware": 10,
+   "compass": 138
   },
   "top_orgs": [
-   [
-    "Lex Clips",
-    15
-   ],
-   [
-    "The Robot Report",
-    15
-   ],
    [
     "AMD News",
     10
@@ -55,14 +47,14 @@
    ],
    [
     "Dwarkesh Clips",
-    6
-   ],
-   [
-    "NVIDIA",
-    5
+    7
    ],
    [
     "OpenAI",
+    5
+   ],
+   [
+    "Anthropic",
     5
    ],
    [
@@ -72,9 +64,17 @@
    [
     "Kimi",
     5
+   ],
+   [
+    "Google Gemini",
+    5
+   ],
+   [
+    "xAI",
+    5
    ]
   ],
-  "total": 344
+  "total": 312
  },
  "source": {
   "name": "Signals 4 (Signals API)",
