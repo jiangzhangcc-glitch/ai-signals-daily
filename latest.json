@@ -1,5 +1,5 @@
 {
- "date": "2026-10-29",
+ "date": "2026-10-30",
  "picks": [
   {
    "source": "github",
@@ -13,33 +13,33 @@
   },
   {
    "source": "youtube",
-   "title": "The $1 trillion dollar problem - Navier Stokes expert explains | Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=BkxiZgoW2B4"
+   "title": "Computation in nature: Slime mold, fruit flies, and turbulence | Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=pwMVSUXk_7Q"
   },
   {
    "source": "siliconvalley",
-   "title": "Weekly Dose of Optimism #216",
-   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-216"
+   "title": "Weekly Dose of Optimism #217",
+   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-217"
   }
  ],
  "stats": {
   "by_source": {
    "github": 20,
    "huggingface": 49,
-   "youtube": 21,
+   "youtube": 23,
    "siliconvalley": 23,
-   "arxiv": 62,
+   "arxiv": 60,
    "hardware": 25,
-   "compass": 149
+   "compass": 151
   },
   "top_orgs": [
    [
-    "The Robot Report",
+    "Lex Clips",
     15
    ],
    [
-    "Lex Clips",
-    13
+    "The Robot Report",
+    15
    ],
    [
     "AMD News",
@@ -51,14 +51,10 @@
    ],
    [
     "Qwen",
-    6
+    7
    ],
    [
     "Dwarkesh Clips",
-    6
-   ],
-   [
-    "storytold",
     5
    ],
    [
@@ -72,9 +68,13 @@
    [
     "Anthropic",
     5
+   ],
+   [
+    "DeepSeek",
+    5
    ]
   ],
-  "total": 349
+  "total": 351
  },
  "source": {
   "name": "Signals 4 (Signals API)",
