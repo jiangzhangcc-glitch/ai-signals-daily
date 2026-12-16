@@ -1,5 +1,5 @@
 {
- "date": "2026-09-16",
+ "date": "2026-09-17",
  "picks": [
   {
    "source": "github",
@@ -8,13 +8,13 @@
   },
   {
    "source": "huggingface",
-   "title": "deepseek-ai/DeepSeek-V4.1-Flash",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+   "title": "Edge0/Edge0-35B-A3B-preview",
+   "url": "https://huggingface.co/Edge0/Edge0-35B-A3B-preview"
   },
   {
    "source": "youtube",
-   "title": "Why AI Struggles to Keep Learning",
-   "url": "https://www.youtube.com/watch?v=Ne5WUNHRSz0"
+   "title": "Crisis in psychiatry - historian of psychiatry explains | Andrew Scull and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=cqCqKtgCCV0"
   },
   {
    "source": "siliconvalley",
@@ -26,9 +26,9 @@
   "by_source": {
    "github": 20,
    "huggingface": 49,
-   "youtube": 10,
+   "youtube": 11,
    "siliconvalley": 31,
-   "arxiv": 64,
+   "arxiv": 59,
    "arena": 47,
    "hardware": 25,
    "compass": 151
@@ -63,19 +63,19 @@
     6
    ],
    [
+    "Lex Clips",
+    5
+   ],
+   [
     "Dwarkesh Clips",
     5
    ],
    [
     "Meta",
     5
-   ],
-   [
-    "NVIDIA",
-    5
    ]
   ],
-  "total": 397
+  "total": 393
  },
  "source": {
   "name": "Signals 4 (Signals API)",
