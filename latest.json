@@ -1,5 +1,5 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "What 500 Conquistadors Teach Us About AI Takeover",
-   "url": "https://www.youtube.com/watch?v=QiRfsFjJBDY"
+   "title": "Paul Christiano Predicted This AI Failure in 2018",
+   "url": "https://www.youtube.com/watch?v=BLYakfMJ-wE"
   },
   {
    "source": "siliconvalley",
@@ -26,20 +26,20 @@
   "by_source": {
    "github": 20,
    "huggingface": 49,
-   "youtube": 24,
+   "youtube": 22,
    "siliconvalley": 22,
    "arxiv": 60,
    "hardware": 25,
-   "compass": 150
+   "compass": 137
   },
   "top_orgs": [
    [
-    "Lex Clips",
+    "The Robot Report",
     15
    ],
    [
-    "The Robot Report",
-    15
+    "Lex Clips",
+    13
    ],
    [
     "AMD News",
@@ -66,15 +66,15 @@
     5
    ],
    [
-    "DeepSeek",
+    "Anthropic",
     5
    ],
    [
-    "Kimi",
+    "DeepSeek",
     5
    ]
   ],
-  "total": 350
+  "total": 335
  },
  "source": {
   "name": "Signals 4 (Signals API)",
