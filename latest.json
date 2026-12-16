@@ -1,5 +1,5 @@
 {
- "date": "2026-11-12",
+ "date": "2026-11-13",
  "picks": [
   {
    "source": "github",
@@ -13,29 +13,33 @@
   },
   {
    "source": "youtube",
-   "title": "How Russia uses jet-powered drones | Russia-Ukraine War - Military Analysis",
-   "url": "https://www.youtube.com/watch?v=5_M0ZGpvHaQ"
+   "title": "Are autonomous killer drones used in Ukraine war? | Military Analysis - Lex Fridman Podcast",
+   "url": "https://www.youtube.com/watch?v=ncz5aYl385k"
   },
   {
    "source": "siliconvalley",
-   "title": "Of Miracles and Moats",
-   "url": "https://www.notboring.co/p/of-miracles-and-moats"
+   "title": "Weekly Dose of Optimism #219",
+   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-219"
   }
  ],
  "stats": {
   "by_source": {
    "github": 20,
    "huggingface": 48,
-   "youtube": 16,
+   "youtube": 19,
    "siliconvalley": 23,
-   "arxiv": 62,
+   "arxiv": 60,
    "hardware": 25,
-   "compass": 150
+   "compass": 147
   },
   "top_orgs": [
    [
     "The Robot Report",
     15
+   ],
+   [
+    "Lex Clips",
+    14
    ],
    [
     "AMD News",
@@ -44,10 +48,6 @@
    [
     "Google",
     10
-   ],
-   [
-    "Lex Clips",
-    9
    ],
    [
     "Qwen",
@@ -74,7 +74,7 @@
     5
    ]
   ],
-  "total": 344
+  "total": 342
  },
  "source": {
   "name": "Signals 4 (Signals API)",
