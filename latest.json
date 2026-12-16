@@ -1,5 +1,5 @@
 {
- "date": "2026-10-17",
+ "date": "2026-10-18",
  "picks": [
   {
    "source": "github",
@@ -8,13 +8,13 @@
   },
   {
    "source": "huggingface",
-   "title": "google/embeddinggemma-2",
-   "url": "https://huggingface.co/google/embeddinggemma-2"
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
   },
   {
    "source": "youtube",
-   "title": "The best street food in Taiwan with Jensen Huang | Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=LpH9BnXDEf0"
+   "title": "Why Russia’s Tsar Lost Control - Sarah Paine",
+   "url": "https://www.youtube.com/watch?v=GbV0Aiw7_RU"
   },
   {
    "source": "siliconvalley",
@@ -26,11 +26,11 @@
   "by_source": {
    "github": 20,
    "huggingface": 49,
-   "youtube": 23,
+   "youtube": 22,
    "siliconvalley": 23,
    "arxiv": 60,
    "hardware": 25,
-   "compass": 148
+   "compass": 151
   },
   "top_orgs": [
    [
@@ -58,23 +58,23 @@
     6
    ],
    [
+    "storytold",
+    5
+   ],
+   [
+    "black-forest-labs",
+    5
+   ],
+   [
     "NVIDIA",
     5
    ],
    [
     "OpenAI",
     5
-   ],
-   [
-    "Anthropic",
-    5
-   ],
-   [
-    "Google Gemini",
-    5
    ]
   ],
-  "total": 348
+  "total": 350
  },
  "source": {
   "name": "Signals 4 (Signals API)",
