@@ -1,5 +1,5 @@
 {
- "date": "2026-10-10",
+ "date": "2026-10-11",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Why the conquistadors thought they could win — Si Sheppard",
-   "url": "https://www.youtube.com/watch?v=3ZmX6Kog8sQ"
+   "title": "channel @lexfridman unavailable",
+   "url": "https://www.youtube.com/@lexfridman"
   },
   {
    "source": "siliconvalley",
@@ -26,7 +26,7 @@
   "by_source": {
    "github": 20,
    "huggingface": 48,
-   "youtube": 17,
+   "youtube": 10,
    "siliconvalley": 23,
    "arxiv": 62,
    "arena": 47,
@@ -36,7 +36,7 @@
   "top_orgs": [
    [
     "Anthropic",
-    23
+    22
    ],
    [
     "Google",
@@ -48,7 +48,7 @@
    ],
    [
     "OpenAI",
-    12
+    13
    ],
    [
     "AMD News",
@@ -57,10 +57,6 @@
    [
     "Qwen",
     8
-   ],
-   [
-    "Dwarkesh Clips",
-    7
    ],
    [
     "Meta",
@@ -73,9 +69,13 @@
    [
     "DeepSeek",
     5
+   ],
+   [
+    "Kimi",
+    5
    ]
   ],
-  "total": 391
+  "total": 384
  },
  "source": {
   "name": "Signals 4 (Signals API)",
