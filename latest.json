@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "picks": [
   {
    "source": "github",
@@ -8,38 +8,38 @@
   },
   {
    "source": "huggingface",
-   "title": "Amazon-FMR/Ergo",
-   "url": "https://huggingface.co/Amazon-FMR/Ergo"
+   "title": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
    "source": "youtube",
-   "title": "The sudden AI shutdown mystery | Daniel Kokotajlo and Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=gWs0BiNOwfg"
+   "title": "Why AI lies to humans | Daniel Kokotajlo and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=Vdsm7SLrrOw"
   },
   {
    "source": "siliconvalley",
-   "title": "My Essay on Michael Levin in LIFE",
-   "url": "https://www.notboring.co/p/my-essay-on-michael-levin-in-life"
+   "title": "Weekly Dose of Optimism #222",
+   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-222"
   }
  ],
  "stats": {
   "by_source": {
    "github": 20,
-   "huggingface": 49,
-   "youtube": 21,
+   "huggingface": 50,
+   "youtube": 24,
    "siliconvalley": 31,
-   "arxiv": 62,
+   "arxiv": 61,
    "hardware": 25,
-   "compass": 151
+   "compass": 140
   },
   "top_orgs": [
    [
-    "The Robot Report",
+    "Lex Clips",
     15
    ],
    [
-    "Lex Clips",
-    12
+    "The Robot Report",
+    15
    ],
    [
     "AMD News",
@@ -50,16 +50,12 @@
     10
    ],
    [
-    "tablinum",
+    "Qwen",
     8
    ],
    [
-    "Qwen",
-    6
-   ],
-   [
     "Dwarkesh Clips",
-    6
+    7
    ],
    [
     "NVIDIA",
@@ -70,11 +66,15 @@
     5
    ],
    [
-    "Anthropic",
+    "DeepSeek",
+    5
+   ],
+   [
+    "Kimi",
     5
    ]
   ],
-  "total": 359
+  "total": 351
  },
  "source": {
   "name": "Signals 4 (Signals API)",
