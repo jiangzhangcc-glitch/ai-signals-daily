@@ -1,5 +1,5 @@
 {
- "date": "2026-09-14",
+ "date": "2026-09-15",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Why So Many AI Models Sound Like Claude",
-   "url": "https://www.youtube.com/watch?v=cu8JoThq88A"
+   "title": "AI Might Build Better AI Before It Can Be a Paralegal",
+   "url": "https://www.youtube.com/watch?v=O9ZU5A3F1wI"
   },
   {
    "source": "siliconvalley",
@@ -26,9 +26,9 @@
   "by_source": {
    "github": 20,
    "huggingface": 49,
-   "youtube": 23,
-   "siliconvalley": 25,
-   "arxiv": 64,
+   "youtube": 16,
+   "siliconvalley": 31,
+   "arxiv": 61,
    "arena": 47,
    "hardware": 25,
    "compass": 150
@@ -36,15 +36,11 @@
   "top_orgs": [
    [
     "Anthropic",
-    20
+    19
    ],
    [
     "Google",
     16
-   ],
-   [
-    "Lex Clips",
-    15
    ],
    [
     "The Robot Report",
@@ -52,11 +48,15 @@
    ],
    [
     "OpenAI",
-    13
+    14
    ],
    [
     "AMD News",
     10
+   ],
+   [
+    "Lex Clips",
+    9
    ],
    [
     "Qwen",
@@ -75,7 +75,7 @@
     5
    ]
   ],
-  "total": 403
+  "total": 399
  },
  "source": {
   "name": "Signals 4 (Signals API)",
