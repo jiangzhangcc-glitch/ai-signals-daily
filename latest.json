@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "What Happens When You Give an AI Money and Freedom? – Daniel Kokotajlo & Ege Erdil",
-   "url": "https://www.youtube.com/watch?v=JGa-NbwbxI8"
+   "title": "What AI Will Be Able to Do by the End of 2027",
+   "url": "https://www.youtube.com/watch?v=aJ6pj3ogzSo"
   },
   {
    "source": "siliconvalley",
@@ -27,10 +27,10 @@
    "github": 20,
    "huggingface": 48,
    "youtube": 23,
-   "siliconvalley": 31,
+   "siliconvalley": 23,
    "arxiv": 64,
    "hardware": 25,
-   "compass": 151
+   "compass": 111
   },
   "top_orgs": [
    [
@@ -58,10 +58,6 @@
     6
    ],
    [
-    "NVIDIA",
-    5
-   ],
-   [
     "OpenAI",
     5
    ],
@@ -72,9 +68,13 @@
    [
     "DeepSeek",
     5
+   ],
+   [
+    "Kimi",
+    5
    ]
   ],
-  "total": 362
+  "total": 314
  },
  "source": {
   "name": "Signals 4 (Signals API)",
