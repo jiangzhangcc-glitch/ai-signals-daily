@@ -1,5 +1,5 @@
 {
- "date": "2026-11-17",
+ "date": "2026-11-18",
  "picks": [
   {
    "source": "github",
@@ -8,13 +8,13 @@
   },
   {
    "source": "huggingface",
-   "title": "MiniMaxAI/MiniMax-H3-Image",
-   "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+   "title": "higurashi-ai/Haru-4B",
+   "url": "https://huggingface.co/higurashi-ai/Haru-4B"
   },
   {
    "source": "youtube",
-   "title": "OpenAI's New Breakthrough Is... Utter Chaos",
-   "url": "https://www.youtube.com/watch?v=gl2U4fGTr6g"
+   "title": "America’s AI Lead Over China Is 12 Hours Not 12 Months – Paul Christiano",
+   "url": "https://www.youtube.com/watch?v=6BxzNgQGj6E"
   },
   {
    "source": "siliconvalley",
@@ -26,11 +26,11 @@
   "by_source": {
    "github": 20,
    "huggingface": 48,
-   "youtube": 18,
-   "siliconvalley": 23,
-   "arxiv": 60,
+   "youtube": 19,
+   "siliconvalley": 31,
+   "arxiv": 54,
    "hardware": 25,
-   "compass": 150
+   "compass": 151
   },
   "top_orgs": [
    [
@@ -62,19 +62,19 @@
     5
    ],
    [
+    "Anthropic",
+    5
+   ],
+   [
     "DeepSeek",
     5
    ],
    [
     "Kimi",
     5
-   ],
-   [
-    "Google Gemini",
-    5
    ]
   ],
-  "total": 344
+  "total": 348
  },
  "source": {
   "name": "Signals 4 (Signals API)",
