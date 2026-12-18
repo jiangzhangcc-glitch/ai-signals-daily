@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "I Gave OpenAI #skydive 60 Seconds to Win at #Chess 💀",
-   "url": "https://www.youtube.com/shorts/gIoe21F4L6c"
+   "title": "Meta is back with Muse Video 2!!!",
+   "url": "https://www.youtube.com/watch?v=f7b-dgFK7D8"
   },
   {
    "source": "siliconvalley",
@@ -26,19 +26,15 @@
   "by_source": {
    "github": 50,
    "huggingface": 48,
-   "youtube": 35,
-   "siliconvalley": 59,
-   "arxiv": 61,
-   "hardware": 25,
-   "compass": 132
+   "youtube": 36,
+   "siliconvalley": 67,
+   "arxiv": 53,
+   "hardware": 10,
+   "compass": 97
   },
   "top_orgs": [
    [
     "Lex Clips",
-    15
-   ],
-   [
-    "The Robot Report",
     15
    ],
    [
@@ -52,10 +48,6 @@
    [
     "Google",
     10
-   ],
-   [
-    "Qwen",
-    7
    ],
    [
     "Two Minute Papers",
@@ -72,9 +64,17 @@
    [
     "Anthropic",
     5
+   ],
+   [
+    "DeepSeek",
+    5
+   ],
+   [
+    "Kimi",
+    5
    ]
   ],
-  "total": 410
+  "total": 361
  },
  "source": {
   "name": "Signals 4 (Signals API)",
