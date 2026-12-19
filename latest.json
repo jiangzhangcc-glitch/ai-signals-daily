@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "picks": [
   {
    "source": "github",
@@ -13,13 +13,13 @@
   },
   {
    "source": "youtube",
-   "title": "Meta is back with Muse Video 2!!!",
-   "url": "https://www.youtube.com/watch?v=f7b-dgFK7D8"
+   "title": "An 8-Year-Old Built a #Game With Just Her Voice (#OpenAI #Skydive)",
+   "url": "https://www.youtube.com/shorts/HtK75gD2d4I"
   },
   {
    "source": "siliconvalley",
-   "title": "Ridicule is a Feature",
-   "url": "https://www.notboring.co/p/ridicule-is-a-feature"
+   "title": "Weekly Dose of Optimism #224",
+   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-224"
   }
  ],
  "stats": {
@@ -27,10 +27,10 @@
    "github": 50,
    "huggingface": 48,
    "youtube": 36,
-   "siliconvalley": 67,
+   "siliconvalley": 43,
    "arxiv": 53,
-   "hardware": 10,
-   "compass": 97
+   "hardware": 25,
+   "compass": 142
   },
   "top_orgs": [
    [
@@ -38,8 +38,12 @@
     15
    ],
    [
+    "The Robot Report",
+    15
+   ],
+   [
     "Dwarkesh Clips",
-    13
+    12
    ],
    [
     "AMD News",
@@ -68,13 +72,9 @@
    [
     "DeepSeek",
     5
-   ],
-   [
-    "Kimi",
-    5
    ]
   ],
-  "total": 361
+  "total": 397
  },
  "source": {
   "name": "Signals 4 (Signals API)",
