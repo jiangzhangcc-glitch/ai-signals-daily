@@ -14,6 +14,7 @@ Every day a machine writes one Markdown file here with that day's picks plus col
 - [`CITATION.cff`](CITATION.cff) · [`LICENSE`](LICENSE) — cite it / CC BY 4.0
 
 ## Days published
+- [2026-12-19](data/2026-12-19.md)
 - [2026-12-18](data/2026-12-18.md)
 - [2026-12-17](data/2026-12-17.md)
 - [2026-12-16](data/2026-12-16.md)
@@ -126,19 +127,19 @@ Every day a machine writes one Markdown file here with that day's picks plus col
 
 ## Standings (computed from our own daily snapshots)
 
-**Models** — ranked 622 of 3630 tracked, as of 2026-12-18:
+**Models** — ranked 626 of 3655 tracked, as of 2026-12-19:
 
-- sentence-transformers/all-MiniLM-L6-v2: ranked #1 of 622 by Hugging Face downloads among the entries we track; downloads -3.5% since 2026-12-11 (as of 2026-12-18). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/sentence-transformers-all-minilm-l6-v2.html
-- autogluon/chronos-2: ranked #2 of 622 by Hugging Face downloads among the entries we track; downloads +17.3% since 2026-12-11 (as of 2026-12-18). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/autogluon-chronos-2.html
-- argmaxinc/whisperkit-coreml: ranked #3 of 622 by Hugging Face downloads among the entries we track; downloads -0.9% since 2026-12-11 (as of 2026-12-18). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/argmaxinc-whisperkit-coreml.html
+- sentence-transformers/all-MiniLM-L6-v2: ranked #1 of 626 by Hugging Face downloads among the entries we track; downloads -3.8% since 2026-12-12 (as of 2026-12-19). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/sentence-transformers-all-minilm-l6-v2.html
+- autogluon/chronos-2: ranked #2 of 626 by Hugging Face downloads among the entries we track; downloads +16.6% since 2026-12-12 (as of 2026-12-19). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/autogluon-chronos-2.html
+- argmaxinc/whisperkit-coreml: ranked #3 of 626 by Hugging Face downloads among the entries we track; downloads -1.1% since 2026-12-12 (as of 2026-12-19). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/argmaxinc-whisperkit-coreml.html
 
-**Repos** — ranked 152 of 152 tracked, as of 2026-12-18:
+**Repos** — ranked 154 of 154 tracked, as of 2026-12-19:
 
-- codecrafters-io/build-your-own-x: ranked #1 of 152 by GitHub stars among the entries we track; stars +0.2% since 2026-12-11 (as of 2026-12-18). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/codecrafters-io-build-your-own-x.html
-- sindresorhus/awesome: ranked #2 of 152 by GitHub stars among the entries we track; stars +0.6% since 2026-12-11 (as of 2026-12-18). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/sindresorhus-awesome.html
-- public-apis/public-apis: ranked #3 of 152 by GitHub stars among the entries we track; stars +0.2% since 2026-12-11 (as of 2026-12-18). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/public-apis-public-apis.html
+- codecrafters-io/build-your-own-x: ranked #1 of 154 by GitHub stars among the entries we track; stars +0.2% since 2026-12-12 (as of 2026-12-19). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/codecrafters-io-build-your-own-x.html
+- sindresorhus/awesome: ranked #2 of 154 by GitHub stars among the entries we track; stars +0.6% since 2026-12-12 (as of 2026-12-19). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/sindresorhus-awesome.html
+- public-apis/public-apis: ranked #3 of 154 by GitHub stars among the entries we track; stars +0.2% since 2026-12-12 (as of 2026-12-19). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/public-apis-public-apis.html
 
-**Latest churn** — 4 new entries, 36 not seen in the latest snapshot, 463 rank moves (between 2026-12-17 and 2026-12-18).
+**Latest churn** — 3 new entries, 34 not seen in the latest snapshot, 513 rank moves (between 2026-12-18 and 2026-12-19).
 
 These numbers are derived from our own snapshots by an automated audit that reconciles the site pages with the JSON endpoints; see https://data.jiangzhang.ca/llms.txt
 
