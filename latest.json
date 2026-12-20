@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "picks": [
   {
    "source": "github",
@@ -26,11 +26,11 @@
   "by_source": {
    "github": 50,
    "huggingface": 48,
-   "youtube": 36,
-   "siliconvalley": 43,
+   "youtube": 35,
+   "siliconvalley": 50,
    "arxiv": 53,
    "hardware": 25,
-   "compass": 142
+   "compass": 128
   },
   "top_orgs": [
    [
@@ -43,7 +43,7 @@
    ],
    [
     "Dwarkesh Clips",
-    12
+    11
    ],
    [
     "AMD News",
@@ -54,6 +54,14 @@
     10
    ],
    [
+    "Qwen",
+    7
+   ],
+   [
+    "Xylolabs",
+    6
+   ],
+   [
     "Two Minute Papers",
     5
    ],
@@ -62,19 +70,11 @@
     5
    ],
    [
-    "OpenAI",
-    5
-   ],
-   [
     "Anthropic",
-    5
-   ],
-   [
-    "DeepSeek",
     5
    ]
   ],
-  "total": 397
+  "total": 389
  },
  "source": {
   "name": "Signals 4 (Signals API)",
