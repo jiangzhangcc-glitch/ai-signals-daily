@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "An 8-Year-Old Built a #Game With Just Her Voice (#OpenAI #Skydive)",
-   "url": "https://www.youtube.com/shorts/HtK75gD2d4I"
+   "title": "What AI still can't do in programming - Claude Code creator explains | Anthropic Engineering Team",
+   "url": "https://www.youtube.com/watch?v=37hJ8Eb8fx4"
   },
   {
    "source": "siliconvalley",
@@ -25,12 +25,12 @@
  "stats": {
   "by_source": {
    "github": 50,
-   "huggingface": 48,
-   "youtube": 35,
-   "siliconvalley": 50,
-   "arxiv": 53,
+   "huggingface": 49,
+   "youtube": 34,
+   "siliconvalley": 58,
+   "arxiv": 67,
    "hardware": 25,
-   "compass": 128
+   "compass": 123
   },
   "top_orgs": [
    [
@@ -43,7 +43,7 @@
    ],
    [
     "Dwarkesh Clips",
-    11
+    10
    ],
    [
     "AMD News",
@@ -58,10 +58,6 @@
     7
    ],
    [
-    "Xylolabs",
-    6
-   ],
-   [
     "Two Minute Papers",
     5
    ],
@@ -70,11 +66,15 @@
     5
    ],
    [
-    "Anthropic",
+    "OpenAI",
+    5
+   ],
+   [
+    "DeepSeek",
     5
    ]
   ],
-  "total": 389
+  "total": 406
  },
  "source": {
   "name": "Signals 4 (Signals API)",
