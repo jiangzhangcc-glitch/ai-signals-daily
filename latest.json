@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "picks": [
   {
    "source": "github",
@@ -8,13 +8,13 @@
   },
   {
    "source": "huggingface",
-   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
    "source": "youtube",
-   "title": "What AI still can't do in programming - Claude Code creator explains | Anthropic Engineering Team",
-   "url": "https://www.youtube.com/watch?v=37hJ8Eb8fx4"
+   "title": "What is programming? - Claude Code creator explains | Anthropic Engineering Team and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=Gr9V7Dn0FME"
   },
   {
    "source": "siliconvalley",
@@ -26,24 +26,16 @@
   "by_source": {
    "github": 50,
    "huggingface": 49,
-   "youtube": 34,
-   "siliconvalley": 58,
-   "arxiv": 67,
-   "hardware": 25,
-   "compass": 123
+   "youtube": 33,
+   "siliconvalley": 49,
+   "arxiv": 62,
+   "hardware": 10,
+   "compass": 147
   },
   "top_orgs": [
    [
     "Lex Clips",
     15
-   ],
-   [
-    "The Robot Report",
-    15
-   ],
-   [
-    "Dwarkesh Clips",
-    10
    ],
    [
     "AMD News",
@@ -52,6 +44,10 @@
    [
     "Google",
     10
+   ],
+   [
+    "Dwarkesh Clips",
+    9
    ],
    [
     "Qwen",
@@ -70,11 +66,15 @@
     5
    ],
    [
+    "Anthropic",
+    5
+   ],
+   [
     "DeepSeek",
     5
    ]
   ],
-  "total": 406
+  "total": 400
  },
  "source": {
   "name": "Signals 4 (Signals API)",
