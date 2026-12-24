@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "How AI swarms solve hard problems | Anthropic Engineering & Claude Code Team and Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=e7MRM8HnXQM"
+   "title": "Can AI be conscious? | Anthropic Engineering & Claude Code Team and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=HoMTjGnYY_s"
   },
   {
    "source": "siliconvalley",
@@ -27,10 +27,10 @@
    "github": 50,
    "huggingface": 49,
    "youtube": 34,
-   "siliconvalley": 50,
-   "arxiv": 59,
+   "siliconvalley": 49,
+   "arxiv": 62,
    "hardware": 10,
-   "compass": 126
+   "compass": 151
   },
   "top_orgs": [
    [
@@ -54,11 +54,15 @@
     7
    ],
    [
-    "Two Minute Papers",
+    "1littlecoder",
     5
    ],
    [
     "NVIDIA",
+    5
+   ],
+   [
+    "OpenAI",
     5
    ],
    [
@@ -68,13 +72,9 @@
    [
     "DeepSeek",
     5
-   ],
-   [
-    "Kimi",
-    5
    ]
   ],
-  "total": 378
+  "total": 405
  },
  "source": {
   "name": "Signals 4 (Signals API)",
