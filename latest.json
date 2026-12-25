@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "picks": [
   {
    "source": "github",
@@ -8,13 +8,13 @@
   },
   {
    "source": "huggingface",
-   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+   "title": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
   },
   {
    "source": "youtube",
-   "title": "Can AI be conscious? | Anthropic Engineering & Claude Code Team and Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=HoMTjGnYY_s"
+   "title": "Can AI write beautiful code? | Anthropic Engineering & Claude Code Team and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=z0RHNAbhOTk"
   },
   {
    "source": "siliconvalley",
@@ -25,12 +25,12 @@
  "stats": {
   "by_source": {
    "github": 50,
-   "huggingface": 49,
-   "youtube": 34,
-   "siliconvalley": 49,
-   "arxiv": 62,
+   "huggingface": 48,
+   "youtube": 33,
+   "siliconvalley": 57,
+   "arxiv": 65,
    "hardware": 10,
-   "compass": 151
+   "compass": 150
   },
   "top_orgs": [
    [
@@ -47,14 +47,14 @@
    ],
    [
     "Dwarkesh Clips",
-    9
+    8
    ],
    [
     "Qwen",
     7
    ],
    [
-    "1littlecoder",
+    "Two Minute Papers",
     5
    ],
    [
@@ -66,15 +66,15 @@
     5
    ],
    [
-    "Anthropic",
+    "DeepSeek",
     5
    ],
    [
-    "DeepSeek",
+    "Kimi",
     5
    ]
   ],
-  "total": 405
+  "total": 413
  },
  "source": {
   "name": "Signals 4 (Signals API)",
