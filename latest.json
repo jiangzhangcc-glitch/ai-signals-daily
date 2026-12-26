@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "picks": [
   {
    "source": "github",
@@ -13,24 +13,24 @@
   },
   {
    "source": "youtube",
-   "title": "Can AI write beautiful code? | Anthropic Engineering & Claude Code Team and Lex Fridman",
-   "url": "https://www.youtube.com/watch?v=z0RHNAbhOTk"
+   "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "url": "https://www.youtube.com/shorts/i7cGwjQCk64"
   },
   {
    "source": "siliconvalley",
-   "title": "Weekly Dose of Optimism #224",
-   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-224"
+   "title": "Weekly Dose of Optimism #225",
+   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-225"
   }
  ],
  "stats": {
   "by_source": {
    "github": 50,
    "huggingface": 48,
-   "youtube": 33,
-   "siliconvalley": 57,
+   "youtube": 32,
+   "siliconvalley": 64,
    "arxiv": 65,
    "hardware": 10,
-   "compass": 150
+   "compass": 96
   },
   "top_orgs": [
    [
@@ -46,11 +46,11 @@
     10
    ],
    [
-    "Dwarkesh Clips",
-    8
+    "Qwen",
+    7
    ],
    [
-    "Qwen",
+    "Dwarkesh Clips",
     7
    ],
    [
@@ -66,15 +66,15 @@
     5
    ],
    [
-    "DeepSeek",
+    "Anthropic",
     5
    ],
    [
-    "Kimi",
+    "DeepSeek",
     5
    ]
   ],
-  "total": 413
+  "total": 365
  },
  "source": {
   "name": "Signals 4 (Signals API)",
