@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-   "url": "https://www.youtube.com/shorts/i7cGwjQCk64"
+   "title": "Is Claude too cautious? - The frustration of false positives | Anthropic Engineering Team",
+   "url": "https://www.youtube.com/watch?v=mCEm4Kvfp4U"
   },
   {
    "source": "siliconvalley",
@@ -25,12 +25,12 @@
  "stats": {
   "by_source": {
    "github": 50,
-   "huggingface": 48,
+   "huggingface": 49,
    "youtube": 32,
-   "siliconvalley": 64,
+   "siliconvalley": 48,
    "arxiv": 65,
    "hardware": 10,
-   "compass": 96
+   "compass": 150
   },
   "top_orgs": [
    [
@@ -74,7 +74,7 @@
     5
    ]
   ],
-  "total": 365
+  "total": 404
  },
  "source": {
   "name": "Signals 4 (Signals API)",
