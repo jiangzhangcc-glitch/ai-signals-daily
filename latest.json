@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "picks": [
   {
    "source": "github",
@@ -8,13 +8,13 @@
   },
   {
    "source": "huggingface",
-   "title": "zai-org/GLM-5.4",
-   "url": "https://huggingface.co/zai-org/GLM-5.4"
+   "title": "TelegramMessenger/TinyASR",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR"
   },
   {
    "source": "youtube",
-   "title": "Traditional X-Mas Stream",
-   "url": "https://www.youtube.com/watch?v=lLYHbagSFko"
+   "title": "Why Coding Is Easier for AI Than Opening Mushrooms - Sergey Levine",
+   "url": "https://www.youtube.com/watch?v=6Bsq6qfI0NQ"
   },
   {
    "source": "siliconvalley",
@@ -28,13 +28,17 @@
    "huggingface": 49,
    "youtube": 31,
    "siliconvalley": 48,
-   "arxiv": 65,
-   "hardware": 10,
-   "compass": 83
+   "arxiv": 66,
+   "hardware": 25,
+   "compass": 146
   },
   "top_orgs": [
    [
     "Lex Clips",
+    15
+   ],
+   [
+    "The Robot Report",
     15
    ],
    [
@@ -46,6 +50,10 @@
     10
    ],
    [
+    "Qwen",
+    7
+   ],
+   [
     "Dwarkesh Clips",
     6
    ],
@@ -54,7 +62,7 @@
     5
    ],
    [
-    "Anthropic",
+    "OpenAI",
     5
    ],
    [
@@ -62,19 +70,11 @@
     5
    ],
    [
-    "Meta AI",
+    "Kimi",
     5
-   ],
-   [
-    "Mistral",
-    5
-   ],
-   [
-    "Two Minute Papers",
-    4
    ]
   ],
-  "total": 336
+  "total": 415
  },
  "source": {
   "name": "Signals 4 (Signals API)",
