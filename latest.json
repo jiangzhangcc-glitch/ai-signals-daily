@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Why Coding Is Easier for AI Than Opening Mushrooms - Sergey Levine",
-   "url": "https://www.youtube.com/watch?v=6Bsq6qfI0NQ"
+   "title": "The Real Reason AI Got So Good - Sergey Levine",
+   "url": "https://www.youtube.com/watch?v=DGKz9rUsQRs"
   },
   {
    "source": "siliconvalley",
@@ -26,11 +26,11 @@
   "by_source": {
    "github": 50,
    "huggingface": 49,
-   "youtube": 31,
-   "siliconvalley": 48,
-   "arxiv": 66,
+   "youtube": 29,
+   "siliconvalley": 56,
+   "arxiv": 61,
    "hardware": 25,
-   "compass": 146
+   "compass": 103
   },
   "top_orgs": [
    [
@@ -58,23 +58,23 @@
     6
    ],
    [
-    "NVIDIA",
-    5
-   ],
-   [
     "OpenAI",
     5
    ],
    [
-    "DeepSeek",
+    "Anthropic",
     5
    ],
    [
     "Kimi",
     5
+   ],
+   [
+    "Google Gemini",
+    5
    ]
   ],
-  "total": 415
+  "total": 373
  },
  "source": {
   "name": "Signals 4 (Signals API)",
