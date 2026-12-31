@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "The Real Reason AI Got So Good - Sergey Levine",
-   "url": "https://www.youtube.com/watch?v=DGKz9rUsQRs"
+   "title": "Claude Users Never Said Yes To This",
+   "url": "https://www.youtube.com/watch?v=wcggb08BiX4"
   },
   {
    "source": "siliconvalley",
@@ -26,11 +26,11 @@
   "by_source": {
    "github": 50,
    "huggingface": 49,
-   "youtube": 29,
-   "siliconvalley": 56,
-   "arxiv": 61,
+   "youtube": 30,
+   "siliconvalley": 48,
+   "arxiv": 63,
    "hardware": 25,
-   "compass": 103
+   "compass": 110
   },
   "top_orgs": [
    [
@@ -55,26 +55,26 @@
    ],
    [
     "Dwarkesh Clips",
-    6
+    7
+   ],
+   [
+    "NVIDIA",
+    5
    ],
    [
     "OpenAI",
     5
    ],
    [
-    "Anthropic",
+    "DeepSeek",
     5
    ],
    [
     "Kimi",
     5
-   ],
-   [
-    "Google Gemini",
-    5
    ]
   ],
-  "total": 373
+  "total": 375
  },
  "source": {
   "name": "Signals 4 (Signals API)",
