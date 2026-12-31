@@ -14,6 +14,7 @@ Every day a machine writes one Markdown file here with that day's picks plus col
 - [`CITATION.cff`](CITATION.cff) · [`LICENSE`](LICENSE) — cite it / CC BY 4.0
 
 ## Days published
+- [2026-12-31](data/2026-12-31.md)
 - [2026-12-30](data/2026-12-30.md)
 - [2026-12-29](data/2026-12-29.md)
 - [2026-12-28](data/2026-12-28.md)
@@ -138,19 +139,19 @@ Every day a machine writes one Markdown file here with that day's picks plus col
 
 ## Standings (computed from our own daily snapshots)
 
-**Models** — ranked 713 of 4015 tracked, as of 2026-12-30:
+**Models** — ranked 722 of 4046 tracked, as of 2026-12-31:
 
-- sentence-transformers/all-MiniLM-L6-v2: ranked #1 of 713 by Hugging Face downloads among the entries we track; downloads -6.2% since 2026-12-23 (as of 2026-12-30). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/sentence-transformers-all-minilm-l6-v2.html
-- autogluon/chronos-2: ranked #2 of 713 by Hugging Face downloads among the entries we track; downloads -4.6% since 2026-12-23 (as of 2026-12-30). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/autogluon-chronos-2.html
-- argmaxinc/whisperkit-coreml: ranked #3 of 713 by Hugging Face downloads among the entries we track; downloads -0.1% since 2026-12-23 (as of 2026-12-30). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/argmaxinc-whisperkit-coreml.html
+- sentence-transformers/all-MiniLM-L6-v2: ranked #1 of 722 by Hugging Face downloads among the entries we track; downloads -6.3% since 2026-12-24 (as of 2026-12-31). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/sentence-transformers-all-minilm-l6-v2.html
+- autogluon/chronos-2: ranked #2 of 722 by Hugging Face downloads among the entries we track; downloads -3.9% since 2026-12-24 (as of 2026-12-31). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/autogluon-chronos-2.html
+- argmaxinc/whisperkit-coreml: ranked #3 of 722 by Hugging Face downloads among the entries we track; downloads -0.8% since 2026-12-24 (as of 2026-12-31). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/models/argmaxinc-whisperkit-coreml.html
 
-**Repos** — ranked 172 of 172 tracked, as of 2026-12-30:
+**Repos** — ranked 173 of 173 tracked, as of 2026-12-31:
 
-- codecrafters-io/build-your-own-x: ranked #1 of 172 by GitHub stars among the entries we track; stars +0.3% since 2026-12-23 (as of 2026-12-30). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/codecrafters-io-build-your-own-x.html
-- sindresorhus/awesome: ranked #2 of 172 by GitHub stars among the entries we track; stars +0.7% since 2026-12-23 (as of 2026-12-30). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/sindresorhus-awesome.html
-- morluto/rea: ranked #3 of 172 by GitHub stars among the entries we track; stars +1.5% since 2026-12-23 (as of 2026-12-30). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/morluto-rea.html
+- codecrafters-io/build-your-own-x: ranked #1 of 173 by GitHub stars among the entries we track; stars +0.3% since 2026-12-24 (as of 2026-12-31). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/codecrafters-io-build-your-own-x.html
+- sindresorhus/awesome: ranked #2 of 173 by GitHub stars among the entries we track; stars +0.7% since 2026-12-24 (as of 2026-12-31). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/sindresorhus-awesome.html
+- morluto/rea: ranked #3 of 173 by GitHub stars among the entries we track; stars +1.6% since 2026-12-24 (as of 2026-12-31). Source: Signals 4 (Signals API) — https://data.jiangzhang.ca/signals4/t/repos/morluto-rea.html
 
-**Latest churn** — 6 new entries, 35 not seen in the latest snapshot, 701 rank moves (between 2026-12-29 and 2026-12-30).
+**Latest churn** — 2 new entries, 38 not seen in the latest snapshot, 440 rank moves (between 2026-12-30 and 2026-12-31).
 
 These numbers are derived from our own snapshots by an automated audit that reconciles the site pages with the JSON endpoints; see https://data.jiangzhang.ca/llms.txt
 
