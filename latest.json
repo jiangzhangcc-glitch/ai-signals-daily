@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "picks": [
   {
    "source": "github",
@@ -13,8 +13,8 @@
   },
   {
    "source": "youtube",
-   "title": "Claude Users Never Said Yes To This",
-   "url": "https://www.youtube.com/watch?v=wcggb08BiX4"
+   "title": "NSA hacker on how they spy on people | Bruce Schneier and Lex Fridman",
+   "url": "https://www.youtube.com/watch?v=Yhj1oBJfQ2c"
   },
   {
    "source": "siliconvalley",
@@ -25,12 +25,12 @@
  "stats": {
   "by_source": {
    "github": 50,
-   "huggingface": 49,
-   "youtube": 30,
-   "siliconvalley": 48,
-   "arxiv": 63,
+   "huggingface": 48,
+   "youtube": 29,
+   "siliconvalley": 40,
+   "arxiv": 60,
    "hardware": 25,
-   "compass": 110
+   "compass": 117
   },
   "top_orgs": [
    [
@@ -70,11 +70,11 @@
     5
    ],
    [
-    "Kimi",
+    "Google Gemini",
     5
    ]
   ],
-  "total": 375
+  "total": 369
  },
  "source": {
   "name": "Signals 4 (Signals API)",
